@@ -24,7 +24,7 @@ COURSE PROJECT
 </p>
 
 <p align="center">
-    <strong>Informe de la TB1</strong>
+    <strong>Informe del Trabajo Final</strong>
 </p>
 
 <p align="center">
@@ -45,12 +45,12 @@ COURSE PROJECT
             <th style="text-align:center;">Código</th>
         </tr>
         <tr>
-            <td>Ruiz Huisa, Daniel Elias </td>
-            <td>u202210764</td>
+            <td>Mansilla Rivero, Carlos Marcelo</td>
+            <td>u202414510</td>
         </tr>
         <tr>
-            <td>Masilla Rivero, Carlos Marcelo</td>
-            <td>u202414510</td>
+            <td>Ruiz Huisa, Daniel Elias </td>
+            <td>u202210764</td>
         </tr>
         <tr>
             <td>Uribe Linares, Francisco </td>
@@ -93,6 +93,7 @@ COURSE PROJECT
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
 - [Contenido](#contenido)
 - [Objetivos SMART](#objetivos-smart)
+- [Objetivos SMART](#objetivos-smart-1)
 - [Capítulo I: Presentación](#capítulo-i-presentación)
   - [1.1. Startup Profile](#11-startup-profile)
     - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
@@ -371,6 +372,8 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
 
 <div style="page-break-after: always;">
 # Objetivos SMART
+# Objetivos SMART
+
 <table>
   <thead>
     <tr>
@@ -417,66 +420,27 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
       <td>
         <p><b>Obtener experiencia profesional en desarrollo de software</b></p>
         <ul>
-          <li>
-            <b>S (Específico):</b> Obtener una oportunidad laboral como practicante
-            preprofesional o desarrollador junior en un área relacionada con desarrollo
-            frontend, backend o desarrollo de aplicaciones.
-          </li>
-          <li>
-            <b>M (Medible):</b> Conseguir al menos una experiencia laboral formal relacionada
-            con Ingeniería de Software y mantener actualizado un portafolio con proyectos que
-            demuestren mis conocimientos técnicos.
-          </li>
-          <li>
-            <b>A (Alcanzable):</b> Mejorar mi CV y portafolio, continuar desarrollando proyectos
-            académicos y personales, fortalecer mis conocimientos técnicos y participar
-            periódicamente en procesos de selección para puestos de practicante o desarrollador junior.
-          </li>
-          <li>
-            <b>R (Relevante):</b> Obtener experiencia profesional me permitirá aplicar los
-            conocimientos adquiridos durante la carrera en proyectos reales y desarrollar las
-            competencias necesarias para consolidar mi perfil como Ingeniero de Software.
-          </li>
-          <li>
-            <b>T (Temporal):</b> Alcanzar este objetivo antes de finalizar el año 2027.
-          </li>
+          <li><b>S (Específico):</b> Obtener una oportunidad laboral como practicante preprofesional o desarrollador junior en un área relacionada con desarrollo frontend, backend o desarrollo de aplicaciones.</li>
+          <li><b>M (Medible):</b> Conseguir al menos una experiencia laboral formal relacionada con Ingeniería de Software y mantener actualizado un portafolio con proyectos que demuestren mis conocimientos técnicos.</li>
+          <li><b>A (Alcanzable):</b> Mejorar mi CV y portafolio, continuar desarrollando proyectos académicos y personales, fortalecer mis conocimientos técnicos y participar periódicamente en procesos de selección para puestos de practicante o desarrollador junior.</li>
+          <li><b>R (Relevante):</b> Obtener experiencia profesional me permitirá aplicar los conocimientos adquiridos durante la carrera en proyectos reales y desarrollar las competencias necesarias para consolidar mi perfil como Ingeniero de Software.</li>
+          <li><b>T (Temporal):</b> Alcanzar este objetivo antes de finalizar el año 2027.</li>
         </ul>
       </td>
       <td>
         <p><b>Consolidar un perfil profesional Full Stack</b></p>
         <ul>
-          <li>
-            <b>S (Específico):</b> Fortalecer mis conocimientos en desarrollo frontend y backend,
-            complementándolos con tecnologías para el desarrollo de aplicaciones web y móviles.
-          </li>
-          <li>
-            <b>M (Medible):</b> Desarrollar y publicar al menos tres proyectos funcionales en
-            GitHub que utilicen diferentes tecnologías y demuestren conocimientos de frontend,
-            backend, bases de datos y buenas prácticas de desarrollo.
-          </li>
-          <li>
-            <b>A (Alcanzable):</b> Continuar aprendiendo mediante cursos, documentación,
-            proyectos universitarios y proyectos personales, aplicando progresivamente nuevas
-            tecnologías en soluciones funcionales.
-          </li>
-          <li>
-            <b>R (Relevante):</b> Contar con conocimientos en distintas áreas del desarrollo de
-            software ampliará mis oportunidades profesionales y me permitirá comprender el ciclo
-            completo de construcción de una solución tecnológica.
-          </li>
-          <li>
-            <b>T (Temporal):</b> Contar con los tres proyectos publicados y documentados antes
-            de diciembre de 2027.
-          </li>
+          <li><b>S (Específico):</b> Fortalecer mis conocimientos en desarrollo frontend y backend, complementándolos con tecnologías para el desarrollo de aplicaciones web y móviles.</li>
+          <li><b>M (Medible):</b> Desarrollar y publicar al menos tres proyectos funcionales en GitHub que utilicen diferentes tecnologías y demuestren conocimientos de frontend, backend, bases de datos y buenas prácticas de desarrollo.</li>
+          <li><b>A (Alcanzable):</b> Continuar aprendiendo mediante cursos, documentación, proyectos universitarios y proyectos personales, aplicando progresivamente nuevas tecnologías en soluciones funcionales.</li>
+          <li><b>R (Relevante):</b> Contar con conocimientos en distintas áreas del desarrollo de software ampliará mis oportunidades profesionales y me permitirá comprender el ciclo completo de construcción de una solución tecnológica.</li>
+          <li><b>T (Temporal):</b> Contar con los tres proyectos publicados y documentados antes de diciembre de 2027.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li><b>Revisión:</b> Trimestral</li>
-          <li><b>Evidencia:</b> GitHub</li>
-          <li><b>Evidencia:</b> Portafolio personal</li>
-          <li><b>Evidencia:</b> CV actualizado</li>
-          <li><b>Evidencia:</b> Contrato o constancia de prácticas</li>
+          <li><b>Evidencia:</b> GitHub, Portafolio personal, CV actualizado, Contrato o constancia de prácticas</li>
         </ul>
       </td>
     </tr>
@@ -487,20 +451,20 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
         <p><b>Conseguir experiencia profesional como desarrollador de software</b></p>
         <ul>
           <li><b>S (Específico):</b> Conseguir una oportunidad de prácticas preprofesionales en el área de desarrollo de software, enfocándome en el desarrollo backend o full stack, para aplicar mis conocimientos y fortalecer mis habilidades técnicas.</li>
-          <li><b>M (Medible):</b> Obtener al menos una experiencia de prácticas preprofesionales y contar con un portafolio en GitHub que incluya tres proyectos funcionales que demuestren mis conocimientos de programación y desarrollo de aplicaciones</li>
+          <li><b>M (Medible):</b> Obtener al menos una experiencia de prácticas preprofesionales y contar con un portafolio en GitHub que incluya tres proyectos funcionales que demuestren mis conocimientos de programación y desarrollo de aplicaciones.</li>
           <li><b>A (Alcanzable):</b> Continuar desarrollando proyectos personales y universitarios, reforzar mis conocimientos en lenguajes de programación y frameworks, mejorar mi nivel de inglés y postular constantemente a oportunidades de prácticas.</li>
           <li><b>R (Relevante):</b> Adquirir experiencia profesional me permitirá aplicar los conocimientos obtenidos durante la carrera, desarrollar habilidades en proyectos reales y fortalecer mi perfil para desempeñarme como ingeniero de software.</li>
           <li><b>T (Temporal):</b> Conseguir una oportunidad de prácticas preprofesionales y completar mi portafolio de proyectos antes de finalizar el año 2027.</li>
         </ul>
       </td>
       <td>
-        <p><b>[Título breve del Objetivo 2]</b></p>
+        <p><b>Especialización en Desarrollo Backend y Arquitectura en la Nube</b></p>
         <ul>
-          <li><b>S (Específico):</b> [Descripción del objetivo profesional]</li>
-          <li><b>M (Medible):</b> [Indicador de éxito]</li>
-          <li><b>A (Alcanzable):</b> [Plan de acción]</li>
-          <li><b>R (Relevante):</b> [Importancia para su carrera]</li>
-          <li><b>T (Temporal):</b> [Plazo de cumplimiento]</li>
+          <li><b>S (Específico):</b> Fortalecer mis competencias en el diseño e implementación de microservicios y APIs RESTful con Java/Spring Boot, bases de datos relacionales y despliegue en entornos cloud.</li>
+          <li><b>M (Medible):</b> Completar al menos dos certificaciones o cursos especializados en arquitectura backend/cloud y desplegar dos servicios funcionales documentados con OpenAPI y pruebas automatizadas en GitHub.</li>
+          <li><b>A (Alcanzable):</b> Dedicar 6 horas semanales al estudio práctico de patrones de arquitectura (DDD, seguridad JWT y contenedores), aprovechando la experiencia adquirida durante el desarrollo del proyecto SafeWork.</li>
+          <li><b>R (Relevante):</b> Me permitirá diferenciarme en el mercado laboral como desarrollador backend capaz de construir sistemas escalables, seguros y listos para producción.</li>
+          <li><b>T (Temporal):</b> Obtener las certificaciones y publicar los proyectos desplegados dentro de los 8 meses posteriores a la culminación del ciclo académico.</li>
         </ul>
       </td>
       <td>
@@ -538,7 +502,7 @@ Nuestra visión es convertirnos en la herramienta líder en gestión de segurida
 
 
 ## 1.2. Solution Profile
-SafeWork empezo como una aplicación web diseñada para mejorar la gestión de la seguridad laboral en fábricas, almacenes y construcciones. Ahora cambiamos a un enfoque movil, mucho mas versatil e inmediato. El aplicativo debe permitir que los trabajadores reporten incidentes con su telefono, evitando retrasos o la pérdida de información en papeleo. La plataforma asigna responsables de seguimiento, envía notificaciones inmediatas y facilita el monitoreo de cada caso hasta su resolución. Con esto, se garantiza mayor transparencia, rapidez y trazabilidad en los procesos de seguridad. SafeWork contribuye a reducir riesgos, fomentar una cultura de prevención y brindar a las empresas una base de datos útil para analizar y prevenir futuros incidentes.
+La aplicación móvil nativa en Android de SafeWork centraliza el reporte y seguimiento de incidentes laborales mediante una interfaz intuitiva, captura estructurada de evidencias y trazabilidad por estados en tiempo real, permitiendo que los trabajadores operativos y responsables de Seguridad y Salud en el Trabajo (SST) actúen de forma oportuna y auditable desde cualquier zona operativa.
 ### 1.2.1. Antecedentes y problemática
 
 ##### **¿Cuál es el problema? (What)**
