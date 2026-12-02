@@ -143,9 +143,6 @@
     - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-      - [Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales ($n = 3$)](#segmento-objetivo-1-personal-encargado-de-la-tramitación-de-accidentes-e-incidentes-laborales-n--3)
-      - [Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales ($n = 3$)](#segmento-objetivo-2-trabajadores-afectados-por-accidentes-o-incidentes-laborales-n--3)
-      - [Conclusiones consolidadas de ambos segmentos](#conclusiones-consolidadas-de-ambos-segmentos)
   - [2.3. Needfinding](#23-needfinding)
     - [2.3.1. User Personas](#231-user-personas)
     - [2.3.2. User Task Matrix](#232-user-task-matrix)
@@ -154,64 +151,17 @@
     - [2.3.5. Big Picture EventStorming](#235-big-picture-eventstorming)
     - [2.3.6. Ubiquitous Language](#236-ubiquitous-language)
   - [2.4. Requirements specification](#24-requirements-specification)
-    - [2.4.1. To-Be Scenario Mapping](#241-to-be-scenario-mapping)
-      - [Escenario To-Be 1: Reporte In-Situ y Seguimiento por parte del Trabajador (`WORKER`)](#escenario-to-be-1-reporte-in-situ-y-seguimiento-por-parte-del-trabajador-worker)
-      - [Escenario To-Be 2: Recepción, Asignación y Cierre por parte del Personal SST (`EMPLOYER`)](#escenario-to-be-2-recepción-asignación-y-cierre-por-parte-del-personal-sst-employer)
-    - [2.4.2. User Stories](#242-user-stories)
-    - [2.4.3. Impact Mapping](#243-impact-mapping)
-    - [2.4.4. Impact Mapping](#244-impact-mapping)
-    - [2.4.5. Product Backlog](#245-product-backlog)
+    - [2.4.1. User Stories](#241-user-stories)
+    - [2.4.2. Impact Mapping](#242-impact-mapping)
+    - [2.4.3. Product Backlog](#243-product-backlog)
   - [2.5. Strategic-Level Domain-Driven Design](#25-strategic-level-domain-driven-design)
-        - [2.5.1. EventStorming](#251-eventstorming)
-          - [2.5.1.1. Candidate Context Discovery](#2511-candidate-context-discovery)
-          - [2.5.1.2. Domain Message Flows Modeling](#2512-domain-message-flows-modeling)
-          - [Escenario 1: Reporte In-Situ de Incidente o Accidente](#escenario-1-reporte-in-situ-de-incidente-o-accidente)
-          - [Descripción del Flujo](#descripción-del-flujo)
-          - [Justificación Arquitectónica](#justificación-arquitectónica)
-          - [Escenario 2: Asignación de Responsable y Gestión de Tareas de Mitigación](#escenario-2-asignación-de-responsable-y-gestión-de-tareas-de-mitigación)
-          - [Descripción del Flujo](#descripción-del-flujo-1)
-          - [Justificación Arquitectónica](#justificación-arquitectónica-1)
-          - [Escenario 3: Actualización de Estado, Resolución y Cierre del Caso](#escenario-3-actualización-de-estado-resolución-y-cierre-del-caso)
-          - [Descripción del Flujo](#descripción-del-flujo-2)
-          - [Justificación Arquitectónica](#justificación-arquitectónica-2)
-          - [2.5.1.3. Bounded Context Canvases](#2513-bounded-context-canvases)
-        - [2.5.2. Context Mapping](#252-context-mapping)
-        - [2.5.3. Software Architecture](#253-software-architecture)
-          - [2.5.3.1. Software Architecture Context Level Diagrams](#2531-software-architecture-context-level-diagrams)
-          - [2.5.3.2. Software Architecture Container Level Diagrams](#2532-software-architecture-container-level-diagrams)
-          - [2.5.3.3. Software Architecture Deployment Diagrams](#2533-software-architecture-deployment-diagrams)
+    - [2.5.1. EventStorming](#251-eventstorming)
+    - [2.5.2. Context Mapping](#252-context-mapping)
+    - [2.5.3. Software Architecture](#253-software-architecture)
   - [2.6. Tactical-Level Domain-Driven Design](#26-tactical-level-domain-driven-design)
     - [2.6.1. Bounded Context: Identity and Access Management (IAM)](#261-bounded-context-identity-and-access-management-iam)
-      - [2.6.1.1. Ubiquitous Language](#2611-ubiquitous-language)
-      - [2.6.1.2. Domain Model Elements (Tactical Patterns)](#2612-domain-model-elements-tactical-patterns)
-      - [2.6.1.3. Bounded Context Component Diagram](#2613-bounded-context-component-diagram)
-      - [2.6.1.4. Bounded Context Domain Layer Class Diagram](#2614-bounded-context-domain-layer-class-diagram)
-      - [2.6.1.5. Bounded Context Database Design Diagram](#2615-bounded-context-database-design-diagram)
     - [2.6.2. Bounded Context: Incident Management](#262-bounded-context-incident-management)
-      - [2.6.2.1. Ubiquitous Language](#2621-ubiquitous-language)
-      - [2.6.2.2. Domain Model Elements (Tactical Patterns)](#2622-domain-model-elements-tactical-patterns)
-      - [2.6.2.3. Bounded Context Component Diagram](#2623-bounded-context-component-diagram)
-      - [2.6.2.4. Bounded Context Domain Layer Class Diagram](#2624-bounded-context-domain-layer-class-diagram)
-      - [2.6.2.5. Bounded Context Database Design Diagram](#2625-bounded-context-database-design-diagram)
-    - [2.6.3. Bounded Context: Assignment Management](#263-bounded-context-assignment-management)
-      - [2.6.3.1. Ubiquitous Language](#2631-ubiquitous-language)
-      - [2.6.3.2. Domain Model Elements (Tactical Patterns)](#2632-domain-model-elements-tactical-patterns)
-      - [2.6.3.3. Bounded Context Component Diagram](#2633-bounded-context-component-diagram)
-      - [2.6.3.4. Bounded Context Domain Layer Class Diagram](#2634-bounded-context-domain-layer-class-diagram)
-      - [2.6.3.5. Bounded Context Database Design Diagram](#2635-bounded-context-database-design-diagram)
-    - [2.6.4. Bounded Context: Analytics Management](#264-bounded-context-analytics-management)
-      - [2.6.4.1. Ubiquitous Language](#2641-ubiquitous-language)
-      - [2.6.4.2. Domain Model Elements (Tactical Patterns)](#2642-domain-model-elements-tactical-patterns)
-      - [2.6.4.3. Bounded Context Component Diagram](#2643-bounded-context-component-diagram)
-      - [2.6.4.4. Bounded Context Domain Layer Class Diagram](#2644-bounded-context-domain-layer-class-diagram)
-      - [2.6.4.5. Bounded Context Database Design Diagram](#2645-bounded-context-database-design-diagram)
-    - [2.6.5. Bounded Context: Inquiries Management](#265-bounded-context-inquiries-management)
-      - [2.6.5.1. Ubiquitous Language](#2651-ubiquitous-language)
-      - [2.6.5.2. Domain Model Elements (Tactical Patterns)](#2652-domain-model-elements-tactical-patterns)
-      - [2.6.5.3. Bounded Context Component Diagram](#2653-bounded-context-component-diagram)
-      - [2.6.5.4. Bounded Context Domain Layer Class Diagram](#2654-bounded-context-domain-layer-class-diagram)
-      - [2.6.5.5. Bounded Context Database Design Diagram](#2655-bounded-context-database-design-diagram)
-  - [](#)
+    - [2.6.3. Bounded Context: Notification Management](#263-bounded-context-notification-management)
 - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
   - [3.1. Product design](#31-product-design)
     - [3.1.1. Style Guidelines](#311-style-guidelines)
@@ -738,1155 +688,1649 @@ Ambos segmentos participan en un mismo proceso de atención, con operaciones dif
 
 # Capítulo II: Requirements Development and Software Solution Design
 
+En este capítulo se presentan los resultados de la investigación del dominio, los requisitos y las decisiones de diseño de SafeWork. Se conserva la investigación de descubrimiento realizada por el equipo y se distingue el diseño inicial de su refinamiento a la entrega TB2. Los productos de la solución son la Landing Page, el servicio REST de Spring Boot, la aplicación Android nativa y la aplicación Flutter. Los resultados de validación de la aplicación construida se documentan en el capítulo IV.
+
 ## 2.1. Competidores
 
-Los competidores que hemos identificado para SafeWork son los siguientes:
-CetAPP GO: Solución móvil especializada en la gestión de seguridad, salud y medio ambiente (HSE), con enfoque en grandes corporaciones. Destaca por su escalabilidad, rendimiento y operación sin instalación.
-Laus: Plataforma integral para la gestión de Seguridad y Salud en el Trabajo (SST), orientada al cumplimiento normativo y automatización de procesos como capacitaciones, reportes de incidentes y control de equipos de protección.
-Work Wallet: Aplicación todo-en-uno para la gestión digital de procesos de seguridad laboral, que incluye reportes de accidentes, auditorías, permisos de trabajo y control de personal, con enfoque en flexibilidad y personalización
+Para el análisis competitivo se mantienen los tres competidores identificados inicialmente. Se contrastaron sus propuestas con la información pública de sus proveedores, consultada el 2 de diciembre de 2026. La comparación no equivale a una auditoría técnica ni a una prueba de usabilidad de los productos competidores.
+
+* **CetApp GO:** solución modular para la gestión de seguridad, salud y ambiente, con registros desde dispositivos móviles y herramientas de observaciones, evidencias y gestión de campo (CetApp GO, s. f.).
+* **LAUS:** solución de gestión de SST de origen peruano que digitaliza procesos preventivos y de seguimiento, con módulos especializados y acceso web y móvil (LAUS, s. f.).
+* **Work Wallet:** plataforma de seguridad y salud laboral que ofrece módulos de incidentes, auditorías y otros procesos de seguridad, con acceso desde dispositivos móviles (Work Wallet, s. f.).
 
 ### 2.1.1. Análisis competitivo
 
-<table>
-  <tr>
-    <th colspan="6">Competitive Analysis Landscape</th>
-  </tr>
+**Competitive Analysis Landscape**
 
-  <tr>
-    <th>¿Por qué llevar a cabo este análisis?</th>
-    <th colspan="5">
-      Con el objetivo de identificar las ventajas competitivas de SafeWork ante los competidores y definir las estrategias competitivas frente al mercado de seguridad en el trabajo.
-    </th>
-  </tr>
+**¿Por qué llevar a cabo este análisis?** Identificar las fortalezas y limitaciones de SafeWork frente a soluciones digitales del dominio SST, y determinar oportunidades de diferenciación mediante la gestión móvil colaborativa de incidentes. Para facilitar la lectura y evitar que el PDF mezcle columnas, el Landscape se organiza en cuatro tablas que mantienen las mismas soluciones y criterios de la plantilla oficial.
 
-  <tr>
-    <th rowspan="4">Perfil</th>
-    <th></th>
-    <th>SafeWork <img src="assets/Cap-2/SafeWorkLogoNoBackground.png" alt="SafeWork" width="60"></th>
-    <th>CetApp GO <img src="assets/Cap-2/CetApp-GO.png" alt="CetApp GO" width="60"></th>
-    <th>Laus <img src="assets/Cap-2/Laus.png" alt="Laus" width="60"></th>
-    <th>Work Wallet <img src="assets/Cap-2/WorkWallet.png" alt="Work Wallet" width="60"></th>
-  </tr>
+**Perfil — Overview, ventaja competitiva y valor**
 
-  <tr>
-    <td><b>Overview</b></td>
-    <td>
-      Aplicación móvil nativa en Android (complementada con una Landing Page informativa) que centraliza el reporte, asignación, seguimiento y cierre de incidentes laborales en tiempo real para empresas medianas y pequeñas.
-    </td>
-    <td>
-      Herramienta digital de gestión de Seguridad y Salud en el Trabajo (SST), utilizada para registrar, investigar y hacer seguimiento de incidentes laborales.
-    </td>
-    <td>
-      Software especializado en prevención de riesgos laborales y gestión de salud ocupacional, con módulos de formación, inspecciones y auditorías.
-    </td>
-    <td>
-      Plataforma internacional enfocada en comunicación de seguridad y gestión de incidentes en el lugar de trabajo. Incluye reportes en tiempo real, auditorías y checklists móviles.
-    </td>
-  </tr>
+| Criterio | SafeWork <br><img src="assets/Cap-2/SafeWorkLogoNoBackground.png" alt="SafeWork" width="60"> | CetApp GO <br><img src="assets/Cap-2/CetApp-GO.png" alt="CetApp GO" width="60"> | LAUS <br><img src="assets/Cap-2/Laus.png" alt="LAUS" width="60"> | Work Wallet <br><img src="assets/Cap-2/WorkWallet.png" alt="Work Wallet" width="60"> |
+| :--- | :--- | :--- | :--- | :--- |
+| Overview | Solución móvil Android nativa y Flutter con API REST compartida para reportar, asignar, atender y revisar incidentes. | Solución modular HSE para gestionar registros y actividades de seguridad en campo. | Plataforma SST con módulos preventivos y de gestión. | Plataforma de seguridad laboral con módulos de reportes, auditorías y gestión operativa. |
+| Ventaja competitiva | Propuesta enfocada en el ciclo colaborativo del incidente, membresías por empresa y dos clientes móviles. | Modularidad y cobertura de procesos HSE. | Orientación al mercado latinoamericano y amplitud de módulos SST. | Cobertura de procesos de seguridad y experiencia móvil, con funciones de trabajo sin conexión publicitadas para reportes. |
+| ¿Qué valor ofrece a los clientes? | Seguimiento de responsables, evidencias, resoluciones, historial y notificaciones in-app. | Registro digital de información de seguridad en campo y consolidación de procesos. | Organización de información SST y apoyo a la gestión de prevención y cumplimiento. | Registro y seguimiento de incidentes y otros procesos de seguridad en una misma solución. |
 
-  <tr>
-    <td><b>Ventaja competitiva</b></td>
-    <td>
-      Simplicidad, accesibilidad y costos bajos enfocados en PYMEs, permitiendo reportes y trazabilidad en tiempo real sin requerir grandes infraestructuras.
-    </td>
-    <td>
-      Adaptación sólida al marco normativo de seguridad local e integración orientada a la gestión documental exigida por las normativas de la región.
-    </td>
-    <td>
-      Solución integral de prevención de riesgos que combina de forma robusta la formación, las inspecciones y la gestión avanzada de incidentes.
-    </td>
-    <td>
-      Fuerte enfoque en la experiencia móvil, comunicación instantánea y reportes en tiempo real para operaciones dinámicas a gran escala.
-    </td>
-  </tr>
+**Perfil de Marketing**
 
-  <tr>
-    <td><b>¿Qué valor ofrece a los clientes?</b></td>
-    <td>
-      Permite a trabajadores y responsables registrar y dar seguimiento en tiempo real a los incidentes, con reportes claros y exportables. Accesible y económico frente a soluciones internacionales.
-    </td>
-    <td>
-      Cumplimiento con normativa nacional de SST, mayor formalización de los procesos y reducción del papeleo.
-    </td>
-    <td>
-      Ofrece una solución integral de prevención, combinando gestión de incidentes con capacitación y control de cumplimiento.
-    </td>
-    <td>
-      Accesibilidad móvil y comunicación inmediata, lo que agiliza la reacción en incidentes y refuerza la cultura de seguridad.
-    </td>
-  </tr>
+| Criterio | SafeWork | CetApp GO | LAUS | Work Wallet |
+| :--- | :--- | :--- | :--- | :--- |
+| Mercado objetivo | Empresas de manufactura, logística y construcción; trabajadores y personal SST en Perú. | Profesionales independientes y organizaciones de diferentes tamaños, según sus planes. | Empresas latinoamericanas de diversas industrias que necesitan gestionar SST. | Organizaciones con operaciones en campo y necesidades de gestión de seguridad laboral. |
+| Estrategias de marketing | Propuesta: Landing Page informativa, demostración móvil y pilotos con organizaciones objetivo. | Promoción de soluciones, planes y funcionalidades HSE a través de su sitio. | Comunicación de beneficios por módulos, información comercial y solicitud de demostraciones. | Presentación de módulos, casos y beneficios de su plataforma en canales digitales. |
 
-  <tr>
-    <th rowspan="2">Perfil de Marketing</th>
-    <td><b>Mercado Objetivo</b></td>
-    <td>
-      Empresas medianas o pequeñas, especialmente de manufactura, logística y construcción que requieren cumplir con normativas de seguridad sin grandes costos.
-    </td>
-    <td>
-      Empresas nacionales que deben cumplir con la Ley de Seguridad y Salud en el Trabajo en Perú y Latinoamérica.
-    </td>
-    <td>
-      Corporaciones y empresas con alta exposición a riesgos laborales, interesadas en centralizar prevención, formación y control.
-    </td>
-    <td>
-      Empresas globales que buscan mejorar la comunicación interna en seguridad y reducir incidentes mediante apps móviles.
-    </td>
-  </tr>
+**Perfil de Producto**
 
-  <tr>
-    <td><b>Estrategias de Marketing</b></td>
-    <td>
-      Alianzas con gremios empresariales, campañas educativas en LinkedIn y webinars sobre SST accesible.
-    </td>
-    <td>
-      Posicionamiento a través de consultoras en SST y capacitaciones empresariales.
-    </td>
-    <td>
-      Marketing institucional, presencia en ferias de seguridad laboral, venta directa a grandes clientes.
-    </td>
-    <td>
-      Campañas digitales en mercados internacionales, uso de casos de éxito en grandes organizaciones.
-    </td>
-  </tr>
+| Criterio | SafeWork | CetApp GO | LAUS | Work Wallet |
+| :--- | :--- | :--- | :--- | :--- |
+| Productos y servicios | Android nativo, Flutter, backend REST y Landing Page. Reporte con ubicación, evidencia opcional, membresías, asignación, revisión, cierre e historial. | Módulos HSE, registro en campo con fotografías y comentarios, gestión de observaciones y otros procesos. | Plataforma web y móvil con funciones de prevención, gestión SST y salud ocupacional. | Reporte de incidentes, auditorías, inducciones y otros módulos de seguridad. |
+| Precios y costos | MVP académico; modelo comercial B2B y planes escalonados propuestos, sin tarifas comercialmente validadas. | Planes diferenciados publicados por el proveedor; no se realiza comparación monetaria homogénea. | Precio sujeto a tamaño, usuarios gestores y módulos requeridos. | Oferta comercial por plataforma y módulos; no se dispone de una cotización comparable para la organización objetivo. |
+| Canales de distribución (Web y/o Móvil) | Landing Page web; APK Android nativo y Flutter probados en Android; API REST pública. | Sitio web, portal y aplicación móvil Android publicada. | Sitio web, plataforma web y aplicaciones móviles Android/iOS anunciadas. | Sitio web y aplicaciones móviles Android/iOS publicadas. |
 
-  <tr>
-    <th rowspan="3">Perfil de Producto</th>
-    <td><b>Productos & Servicios</b></td>
-    <td>
-      Registro digital de incidentes y accidentes laborales. Panel de seguimiento para responsables de seguridad. Historial de casos por trabajador y por área. Sistema de asignación de responsables y seguimiento de casos. Opción de reportes anónimos. Dashboard de indicadores de seguridad.
-    </td>
-    <td>
-      Registro y notificación de accidentes e incidentes en cumplimiento con normativas locales. Módulos de investigación y análisis de causas. Gestión documental para SST (informes, actas, auditorías). Generación de indicadores y estadísticas de seguridad. Integración con capacitaciones en seguridad.
-    </td>
-    <td>
-      Gestión integral de prevención de riesgos laborales. Módulo de inspecciones y auditorías internas. Capacitación online para trabajadores. Registro de incidentes y enfermedades ocupacionales. Herramientas de cumplimiento normativo internacional.
-    </td>
-    <td>
-      Reporte de incidentes en tiempo real desde dispositivos móviles. Auditorías y checklists digitales. Comunicación instantánea entre trabajadores y responsables vía app. Módulo de inducción digital para trabajadores nuevos. Herramientas de análisis de tendencias en seguridad.
-    </td>
-  </tr>
+**Análisis SWOT**
 
-  <tr>
-    <td><b>Precios & Costos</b></td>
-    <td>
-      Modelo SaaS accesible, con planes escalonados según número de usuarios y nivel de funcionalidad.
-    </td>
-    <td>
-      Suscripción por licencia anual, con precios adaptados al tamaño de la empresa.
-    </td>
-    <td>
-      Modelo de licencias empresariales con costo elevado, diseñado para corporaciones.
-    </td>
-    <td>
-      Planes por suscripción mensual, con precios diferenciados según cantidad de usuarios activos.
-    </td>
-  </tr>
+Los siguientes enunciados constituyen una interpretación estratégica del equipo, no resultados medidos de desempeño, costos o satisfacción de usuarios competidores.
 
-  <tr>
-    <td><b>Canales de distribución (Web y/o Móvil)</b></td>
-    <td>Aplicación móvil nativa en Android y </td>
-    <td>Landing Page web responsiva</td>
-    <td>Aplicacion movil con version en flutter</td>
-  </tr>
+| Criterio | SafeWork | CetApp GO | LAUS | Work Wallet |
+| :--- | :--- | :--- | :--- | :--- |
+| Fortalezas | Foco en el flujo de incidentes, historial de acciones, incorporación por membresías y API común para los dos clientes. | Cobertura modular HSE y opciones para distintos tamaños de organización. | Experiencia en SST latinoamericana y módulos especializados. | Amplitud de procesos de seguridad y opciones móviles, incluido soporte offline anunciado. |
+| Debilidades | Alcance académico, adopción no medida, operaciones dependientes de conectividad y configuración externa de correo/push pendiente de validación. | Su amplitud modular puede exigir una evaluación y configuración mayor que la de una herramienta centrada exclusivamente en incidentes. | La selección de módulos y configuración requiere analizar las necesidades de cada organización. | Una organización que solo necesite reportar incidentes puede requerir una selección de funcionalidades dentro de una oferta amplia. |
+| Oportunidades | Validar una adopción inicial en empresas peruanas que utilizan registros fragmentados. | Ampliar adopción en organizaciones que digitalizan procesos HSE. | Profundizar la adopción en empresas latinoamericanas que sustituyen registros manuales. | Extender soluciones de trabajo en campo y gestión de contratistas. |
+| Amenazas | Competidores maduros, resistencia al cambio, conectividad variable y exigencias de protección de datos. | Competencia de soluciones locales más enfocadas en determinados recorridos. | Competidores que ofrecen soluciones simplificadas o especializadas. | Competidores adaptados a mercados y necesidades locales. |
 
-  <tr>
-    <th rowspan="4">Análisis SWOT</th>
-    <td><b>Fortalezas</b></td>
-    <td>
-      Simplicidad y accesibilidad para PYMEs, costos bajos, enfoque local amigable.
-    </td>
-    <td>
-      Adaptación al marco normativo peruano y latinoamericano, experiencia sólida en SST.
-    </td>
-    <td>
-      Solución muy completa e integral que combina formación, prevención e incidentes.
-    </td>
-    <td>
-      Fuerte enfoque móvil, diseño multiplataforma y comunicación instantánea fluida.
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>Debilidades</b></td>
-    <td>
-      Base de usuarios inicial limitada y falta de reputación consolidada en el mercado.
-    </td>
-    <td>
-      Interfaz más técnica, orientada a especialistas y menos intuitiva para el trabajador promedio.
-    </td>
-    <td>
-      Costo elevado, accesible principalmente para empresas grandes o corporaciones.
-    </td>
-    <td>
-      Dependencia estricta de conectividad móvil y mayor curva de aprendizaje para usuarios operativos.
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>Oportunidades</b></td>
-    <td>
-      Creciente necesidad de digitalizar reportes y cumplir normativas de forma económica en PYMEs.
-    </td>
-    <td>
-      Alta demanda continua de cumplimiento legal obligatorio en empresas medianas de la región.
-    </td>
-    <td>
-      Expansión constante en corporaciones multinacionales con altos presupuestos de prevención.
-    </td>
-    <td>
-      Auge global del trabajo remoto, esquemas híbridos y digitalización avanzada de la SST.
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>Amenazas</b></td>
-    <td>
-      Presencia de competidores internacionales robustos y cambios regulatorios imprevistos.
-    </td>
-    <td>
-      Aparición constante de nuevas soluciones locales orientadas a ser más fáciles de usar.
-    </td>
-    <td>
-      Pérdida paulatina de atractivo comercial frente a alternativas de software más económicas.
-    </td>
-    <td>
-      Competencia directa de apps locales adaptadas de manera específica al marco legal de cada país.
-    </td>
-  </tr>
-</table>
-
+**Fuentes de la comparación:** [CetApp GO — soluciones](https://cetappgo.com/soluciones/), [planes](https://cetappgo.com/planes/) y [Google Play](https://play.google.com/store/apps/details?hl=es&id=com.cetap.cetappgo); [LAUS — plataforma](https://www.lausapp.com/), [preguntas frecuentes](https://www.lausapp.com/preguntas-frecuentes) y [App Store](https://apps.apple.com/pe/app/laus-app/id1521181252); [Work Wallet — Incident Reporting](https://www.work-wallet.com/modules/incident-reporting/), [módulos](https://www.work-wallet.com/faqs/what-is-included-with-work-wallets-health-and-safety-software/) y [Google Play](https://play.google.com/store/apps/details?id=com.workwallet). Los precios y capacidades no comprobados mediante una prueba directa se presentan como información comercial o como hipótesis, no como ventajas demostradas de SafeWork.
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
-**SafeWork** aplicará una estrategia de diferenciación enfocada en la simplicidad de uso y en la adaptación al contexto local de seguridad laboral, destacando por su sistema de reportes inmediatos, trazabilidad clara de casos y generación automática de informes. Frente a competidores como CetApp GO, Laus y Work Wallet, SafeWork se posiciona como una solución ágil, accesible y diseñada para pequeñas y medianas empresas, donde el cumplimiento normativo y la prevención de riesgos son críticos, pero los recursos suelen ser limitados.
+SafeWork propone una diferenciación basada en la claridad del recorrido operativo y en la trazabilidad de cada incidente, dirigida inicialmente a trabajadores y responsables SST de empresas peruanas. La solución no busca replicar todos los módulos de los competidores: prioriza el registro, la asignación y reasignación, la atención, los comentarios, la presentación de una resolución y su revisión antes del cierre.
 
-El valor de SafeWork está en ofrecer una plataforma ligera y directa, con un flujo de reporte optimizado, lo que reduce los tiempos de respuesta y minimiza la subnotificación de incidentes. Además, integra un chat interno para comunicación rápida, lo cual no está plenamente desarrollado en soluciones competidoras.
-
-Aprovechará las debilidades de otros sistemas como su alta complejidad, precios elevados o la poca adaptación a la realidad de las PYMEs locales. Para mitigar amenazas como la resistencia al cambio tecnológico o la competencia de grandes soluciones internacionales, SafeWork implementará capacitaciones digitales simples, un modelo de precios accesible y un acompañamiento continuo al cliente, reforzando la confianza y el uso sostenido de la herramienta.
+Las tácticas propuestas son: demostrar los recorridos principales desde ambos clientes móviles; comunicar el alcance desde la Landing Page; validar con los dos segmentos la facilidad de incorporación a una empresa, reporte y seguimiento; y utilizar los hallazgos para priorizar mejoras posteriores. El modelo comercial de planes accesibles, las capacitaciones de incorporación y el acompañamiento al cliente se mantienen como hipótesis de negocio. No se afirma una reducción de accidentes, un menor precio que la competencia, un chat en tiempo real ni informes automáticos para auditoría sin evidencia que lo demuestre.
 
 ## 2.2. Entrevistas
+
+Las entrevistas de esta sección pertenecen a la investigación de descubrimiento del problema. Se conservan los seis registros y sus evidencias originales; no corresponden a entrevistas de validación de las aplicaciones construidas. La cantidad documentada es de tres participantes por segmento. Los perfiles y resultados se interpretan como hallazgos exploratorios de la muestra, no como estimaciones representativas de toda la población objetivo.
+
 ### 2.2.1. Diseño de entrevistas
 
 **Segmento objetivo 1: Personal encargado de la tramitación de accidentes e incidentes laborales**
 
 * ¿Cuál es tu nombre completo?
-
 * ¿Cuántos años tienes?
-
 * ¿En dónde vives?
-
 * ¿Cuál es tu cargo dentro de la empresa?
-
 * ¿Cada cuánto tiempo recibes reportes de incidentes laborales?
-
 * ¿Qué medios utilizan actualmente para registrar y dar seguimiento a los incidentes?
-
 * ¿Qué problemas encuentras en el proceso actual de reporte y documentación de incidentes?
-
 * ¿Has tenido casos en los que los reportes se pierden o llegan tarde? ¿Qué consecuencias generó?
-
 * ¿Qué características crees que debería tener una herramienta digital para ayudarte a gestionar incidentes de manera más eficiente?
-
 * ¿Te resultaría útil que la plataforma genere reportes automáticos y consolidados para auditorías o inspecciones?
-
 * ¿Qué tan importante es para ti poder asignar responsables y dar seguimiento en tiempo real a la resolución de un incidente?
 
 **Segmento objetivo 2: Trabajadores afectados por accidentes o incidentes laborales**
 
 * ¿Cuál es tu nombre completo?
-
 * ¿Cuántos años tienes?
-
 * ¿En dónde vives?
-
 * ¿En qué área o puesto trabajas actualmente?
-
 * ¿Has tenido algún accidente o incidente laboral en tu centro de trabajo? ¿Cómo lo reportaste?
-
 * ¿Qué tan fácil o difícil fue reportarlo en ese momento?
-
 * ¿Alguna vez sentiste que tu reporte no fue atendido o quedó sin seguimiento?
-
 * ¿Qué tanto confías en el proceso actual que tiene tu empresa para registrar y resolver incidentes laborales?
-
 * ¿Qué tan importante sería para ti contar con una plataforma donde pudieras reportar un incidente de forma rápida y saber el estado de tu caso en tiempo real?
-
 * ¿Qué información te gustaría poder registrar en un reporte digital (fotos, ubicación, descripción, testigos, etc.)?
-
 * ¿Crees que una plataforma así te daría más confianza de que tu seguridad y bienestar están siendo tomados en serio?
-
 * ¿Qué temores o preocupaciones tendrías al usar una herramienta digital para reportar incidentes?
 
+El instrumento original se orientó a datos de identificación, ocupación, medios actuales, dificultades, necesidades y percepción de una posible solución. No se atribuyen a las sesiones preguntas demográficas o de preferencias adicionales que no figuran en el instrumento registrado.
 
 ### 2.2.2. Registro de entrevistas
 
-**Segmento objetivo \#1: Personal encargado de la tramitación de accidentes e incidentes laborales** 
+**Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales**
 
-Entrevistado N°1: Mario André Cacho Seminario
+Entrevistado N.° 1: Mario André Cacho Seminario (nombre consignado en el registro original)
 
-* Sexo: Masculino  
-* Edad: 34 años  
-* Ubicación en la que vive: Santiago de Chile
+* Sexo: Masculino.
+* Edad: 34 años.
+* Ubicación en la que vive: Santiago de Chile.
+* Instante en el que inicia: 0:00.
+* Duración: 3:24.
 
-Acerca de la entrevista:
+Resumen original, con el participante identificado por su posición en el registro: debido a que en su puesto de trabajo se realizan informes manuales en papel, en ocasiones estos formularios llegan incompletos, dañados o sin datos que permitan realizar un seguimiento correcto. También se han presentado casos de pérdida de informes, lo que ocasiona problemas de coordinación y riesgos por falta de resolución de los problemas.
 
-* Instante en el que inicia: 0:00
-* Duración: 3:24
+![Entrevista del primer participante del segmento SST](assets/Cap-2/EntrevistaSeg1Miguel.png)
 
-Resumen:
+Entrevistado N.° 2: Nicole Requena Saiwa
 
-Para Miguel, debido a que en su puesto de trabajo se realizan estos informes de manera manual en papel, tienen problemas debido a que en ocasiones estos formularios llegan incompletos, con el papel dañado o sin ciertos datos que no permiten realizar un correcto seguimiento, además a tenido varios casos en los que se pierden los informes lo que lleva a faltas de coordinación e incluso a más riesgos en un futuro ya que los problemas no son solucionados como deberían.
+* Sexo: Femenino.
+* Edad: 27 años.
+* Ubicación en la que vive: Ciudad de Arequipa.
+* Instante en el que inicia: 3:33.
+* Duración: 2:53.
 
-![imgs](assets/Cap-2/EntrevistaSeg1Miguel.png)
+Resumen: en el puesto de trabajo de Nicole se utilizan métodos tradicionales para completar formularios de incidentes, como papel o hojas de Excel. Considera difícil consolidar todos los datos porque los informes llegan incompletos o se pierden antes de ser terminados. Considera que una aplicación similar a SafeWork podría ayudarle en su posición.
 
-Entrevistado N°2: Nicole Requena Saiwa
+![Entrevista de Nicole](assets/Cap-2/EntrevistaSeg1Nicole.png)
 
-* Sexo: Femenino   
-* Edad: 27 años  
-* Ubicación en la que vive: Ciudad de Arequipa
+Entrevistado N.° 3: Luis Alberto Paredes
 
-Acerca de la entrevista:
+* Sexo: Masculino.
+* Edad: 24 años.
+* Ubicación en la que vive: San Martín de Porres.
+* Instante en el que inicia: 6:29.
+* Duración: 4:55.
 
-* Instante en el que inicia: 3:33
-* Duración: 2:53
+Resumen: Luis Alberto es asistente de seguridad en una empresa de construcción. Recibe reportes de accidentes laborales casi semanalmente, principalmente casos pequeños. Utilizan Excel o WhatsApp para reportar los incidentes. Los reportes no siempre llegan completos, lo que dificulta el seguimiento. Considera que una aplicación como SafeWork podría ayudarle en su área de trabajo.
 
-Resumen:
+![Entrevista de Luis](assets/Cap-2/EntrevistaSeg1Luis.png)
 
-En el puesto de trabajo de Nicole, utilizan métodos tradicionales para completar los formularios de incidentes como a mano en una hoja de papel o en ocasiones dentro de hojas de excel. Considera que es difícil consolidar todos los datos para el informe ya que muchas veces estos informes llegan incompletos o son perdidos antes de ser terminados. Finalmente cree que una aplicación similar a SafeWork podría ayudarle mucho en su posición. 
+**Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales**
 
-![imgs](assets/Cap-2/EntrevistaSeg1Nicole.png)
+Entrevistado N.° 1: Mario André Cacho Seminario
 
-Entrevistado N°3: Luis Alberto Paredes
+* Sexo: Masculino.
+* Edad: 22 años.
+* Ubicación en la que vive: Lima, Surco.
+* Instante en el que inicia: 11:29.
+* Duración: 3:20.
 
-* Sexo: Masculino  
-* Edad: 24  
-* Ubicación en la que vive: San Martín de Porres
+Resumen: para Mario, tras sufrir un pequeño accidente durante su jornada laboral, lo más complicado fue realizar el reporte porque el sistema presentaba fallas y demoraba en responder, dificultando la carga de información. Considera útil una herramienta como SafeWork cuando el servicio de su empresa presenta problemas.
 
-Acerca de la entrevista:
+![Entrevista de Mario](assets/Cap-2/EntrevistaSeg2Mario.png)
 
-* Instante en el que inicia: 6:29 
-* Duración: 4:55
+Entrevistado N.° 2: Sebastián De Las Casas Latour
 
-Luis Alberto es un asistente de seguridad en una empresa de construcción y comenta que recibe reportes de accidentes laborales casi semanalmente, la mayoría de estos siendo casos pequeños. En su empresa, utilizan excel o medios comunicativos como WhatsApp para reportar estos incidentes. Considera que tienen problemas ya que los reportes no siempre llegan completos lo que lleva a un difícil seguimiento. Cree que una aplicación como SafeWork si le ayudaria bastante en su área de trabajo.
+* Sexo: Masculino.
+* Edad: 21 años.
+* Ubicación en la que vive: Lima, Surco.
+* Instante en el que inicia: 14:52.
+* Duración: 5:26.
 
-![imgs](assets/Cap-2/EntrevistaSeg1Luis.png)
+Resumen: Sebastián considera que una plataforma que permita organizar y seguir incidentes o accidentes sería útil ante un problema similar en el futuro. Si bien la empresa gestionó correctamente su reporte, señala que una herramienta como SafeWork podría hacer más rápido el proceso, orientar sobre qué hacer y mantener un registro para el seguimiento.
 
-**Segmento objetivo \#2: Trabajadores afectados por accidentes o incidentes laborales**
+![Entrevista de Sebastián](assets/Cap-2/EntrevistaSeg2Sebastian.png)
 
-Entrevistada N°1: Mario André Cacho Seminario
+Entrevistado N.° 3: Diego Alarcon Rivas
 
-* Sexo: Masculino  
-* Edad: 22  
-* Ubicación en la que vive: Lima, Surco
+* Sexo: Masculino.
+* Edad: 22 años.
+* Ubicación en la que vive: San Juan de Lurigancho.
+* Instante en el que inicia: 20:22.
+* Duración: 5:10.
 
-Acerca de la entrevista:
+Resumen: Diego trabaja en almacenamiento como ayudante de logística y ha sufrido accidentes en ese puesto. En su trabajo registran los incidentes y accidentes en cuadernos. Debido a que no existía un formato claro, le resultó difícil completar el registro con la información que consideraba importante. Considera que SafeWork podría ayudar a mantener una lista de incidentes y realizar su seguimiento.
 
-* Instante en el que inicia: 11:29
-* Duración: 3:20
+![Entrevista de Diego](assets/Cap-2/EntrevistaSeg2Diego.png)
 
-Resumen:  
-Para Mario, cuando pasó por este pequeño accidente durante sus horas de trabajo, lo más complicado para él fue realizar el reporte ya que el sistema presentaba fallas y se demoraba en responder, por ello se le fue difícil subir la información para su reporte. Considera además que una plataforma como SafeWork podría ser muy útil cuando no puedes depender de solo el servicio que tiene tu empresa ya que en ocasiones pueden ocurrir problemas como le ocurrió a él.
+**Video consolidado de las entrevistas de descubrimiento:** [Video registrado por el equipo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202223990_upc_edu_pe/EXompS5DmExMneyAoAHRKAgBHiOofaiA4tbpoGPA-7fmFQ?e=NXfew1). [Enlace alternativo del registro original](https://upcedupe-my.sharepoint.com/personal/u202223990_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202223990_upc_edu_pe%2FDocuments%2Fupc-pre-202520-1asi0729-7349-SafeWork-needfinding-sprint-1%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3a8e9694-9835-42b7-a44b-12e8189e3111).
 
-![imgs](assets/Cap-2/EntrevistaSeg2Mario.png)
-
-Entrevistado N°2: Sebastián De Las Casas Latour
-
-* Sexo: Masculino  
-* Edad: 21  
-* Ubicación en la que vive: Lima, Surco
-
-Acerca de la entrevista:
-
-* Instante en el que inicia: 14:52  
-* Duración: 5:26
-
-Resumen:
-
-Para Sebastián una plataforma que le permita organizar y mantener un seguimiento de los incidentes o accidentes podría ser de gran ayuda en caso pase por un problema similar en un futuro. Si bien considera que no tuvo problemas al reportar los incidentes ya que la empresa lo manejo de una manera correcta, indica que si hubiera tenido una herramienta similar a SafeWork, el proceso hubiera sido más rápido, no se habría encontrado confundido de qué hacer cuando sufrió el accidente y podría tener un registro de lo que ocurre en caso se tenga que realizar algún seguimiento.
-
-![imgs](assets/Cap-2/EntrevistaSeg2Sebastian.png)
-
-Entrevistado N°3: Diego Alarcon Rivas
-
-* Sexo: Masculino  
-* Edad: 22  
-* Ubicación en la que vive: San Juan de Lurigancho
-
-Acerca de la entrevista:
-
-* Instante en el que inicia: 20:22
-* Duración: 5:10
-
-Resumen:
-
-Diego trabaja actualmente en el área de almacenamiento, es un ayudante de logística y si ha tenido accidentes anteriormente en este puesto. En su trabajo anotan los incidentes/accidentes que ocurren en los cuadernos para llevar un seguimiento simple de los problemas que ocurren. Debido a que no había un formato claro para el reporte, se le complicó llenar con la información que consideraba importante. Considera que SafeWork podría ayudar bastante en su puesto de trabajo para llevar una lista de los incidentes y poder seguirlos correctamente.
-
-![imgs](assets/Cap-2/EntrevistaSeg2Diego.png)
-
-El video completo de las entrevistas puede ser visualizado en el siguiente link: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202223990_upc_edu_pe/EXompS5DmExMneyAoAHRKAgBHiOofaiA4tbpoGPA-7fmFQ?e=NXfew1 [https://upcedupe-my.sharepoint.com/personal/u202223990_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202223990_upc_edu_pe%2FDocuments%2Fupc-pre-202520-1asi0729-7349-SafeWork-needfinding-sprint-1%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3a8e9694-9835-42b7-a44b-12e8189e3111]
+**Nota de control del registro:** el primer registro SST presenta una discrepancia entre el nombre consignado y el nombre «Miguel» utilizado en su resumen y archivo de captura; además, el mismo nombre consignado aparece con otra edad en el segundo segmento. Se conservan los datos registrados y se requiere contrastar ambos cuadros del video antes de certificar la identidad de los participantes. El enlace original corresponde a una etapa previa del proyecto; se debe confirmar que es la evidencia de descubrimiento autorizada para esta entrega y que el docente puede acceder a ella. El primer registro procede de Santiago de Chile y no representa directamente el ámbito geográfico peruano inicialmente priorizado. No se ha completado información de estado civil, preferencias tecnológicas u otras variables no registradas en los resúmenes.
 
 ### 2.2.3. Análisis de entrevistas
 
-De acuerdo con la información recopilada en las entrevistas realizadas a ambos segmentos (3 participantes por segmento, $N = 6$), se consolidaron los hallazgos cuantitativos y cualitativos de cada grupo:
+A partir de los resúmenes existentes (tres registros por segmento, seis registros en total), se identifican los siguientes hallazgos. Las frecuencias se calculan a partir de los casos documentados; con una muestra de tres registros por segmento, cada caso representa aproximadamente 33,3 puntos porcentuales. No se realizan inferencias poblacionales. La interpretación queda condicionada a la verificación de identidad y del video indicada anteriormente.
 
 #### Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales ($n = 3$)
 
-| Indicador / Hallazgo identificado | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
+| Indicador / hallazgo | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
 | :--- | :---: | :---: | :--- |
-| Uso de métodos manuales o informales (papel, Excel o WhatsApp) | 3 / 3 | **100.0 %** | Miguel (papel), Nicole (papel y Excel) y Luis (Excel y WhatsApp) |
-| Reportes que llegan incompletos o sin datos clave para el seguimiento | 3 / 3 | **100.0 %** | Los tres entrevistados reportan vacíos de información en los registros |
-| Extravío o deterioro físico de formularios antes de consolidar informes | 2 / 3 | **66.7 %** | Miguel (formularios dañados/perdidos) y Nicole (pérdida antes de cierre) |
-| Percepción positiva de adopción de una app móvil centralizada (SafeWork) | 3 / 3 | **100.0 %** | Coinciden en que agilizaría la trazabilidad y consolidación de casos |
+| Uso de métodos manuales o informales (papel, Excel o WhatsApp) | 3/3 | 100,0 % | Primer registro SST: papel; Nicole: papel y Excel; Luis: Excel y WhatsApp. |
+| Reportes incompletos o sin datos clave | 3/3 | 100,0 % | Los tres resúmenes describen vacíos de información. |
+| Pérdida o deterioro de formularios | 2/3 | 66,7 % | Primer registro SST y Nicole. |
+| Utilidad percibida explícitamente de una aplicación similar a SafeWork | 2/3 | 66,7 % | Nicole y Luis; el primer resumen describe el problema, pero no consigna una valoración explícita de la aplicación. |
 
-**Síntesis cualitativa del Segmento #1:**
-* **Uso de métodos informales:** Se emplean Excel, WhatsApp o formularios en papel para recibir y procesar reportes, lo que fragmenta la operación.
-* **Reportes incompletos y pérdida de información:** Los formularios físicos o archivos dispersos se extravían, se dañan o llegan sin datos obligatorios, complicando las acciones preventivas y auditorías.
-* **Valor percibido de SafeWork:** El 100 % coincide en que una aplicación móvil centralizada garantizaría reportes estructurados, completos y trazables en tiempo real.
-
----
+**Síntesis cualitativa:** los registros muestran problemas asociados con la fragmentación de información, los reportes incompletos y la pérdida de formularios. Se identifica una oportunidad de estructurar el reporte y facilitar la coordinación de responsables. La opinión favorable de dos participantes no demuestra que el producto final reduzca los tiempos de atención.
 
 #### Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales ($n = 3$)
 
-| Indicador / Hallazgo identificado | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
+| Indicador / hallazgo | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
 | :--- | :---: | :---: | :--- |
-| Dificultades o lentitud para registrar el reporte en el momento del evento | 2 / 3 | **66.7 %** | Mario (fallas y lentitud del sistema) y Diego (falta de formato claro) |
-| Uso de registros rudimentarios o dependientes de terceros | 2 / 3 | **66.7 %** | Diego (cuadernos en almacén) y Sebastián (gestión interna sin registro propio) |
-| Falta de guía clara sobre los pasos inmediatos tras ocurrir el incidente | 2 / 3 | **66.7 %** | Sebastián (confusión inicial) y Diego (desconocimiento de qué datos anotar) |
-| Percepción positiva sobre contar con una app móvil con trazabilidad en tiempo real | 3 / 3 | **100.0 %** | Mario, Sebastián y Diego destacan la rapidez y el seguimiento del estado |
+| Dificultades o lentitud de registro | 2/3 | 66,7 % | Mario: fallas y demora; Diego: falta de formato claro. |
+| Uso de registro manual rudimentario explícitamente documentado | 1/3 | 33,3 % | Diego: cuadernos en almacén. Sebastián describe gestión interna, pero su resumen no identifica el medio empleado. |
+| Falta de claridad sobre los pasos o información que debe registrarse | 2/3 | 66,7 % | Sebastián: confusión inicial; Diego: desconocimiento de los datos a anotar. |
+| Utilidad percibida de una aplicación de registro y seguimiento | 3/3 | 100,0 % | Mario, Sebastián y Diego. |
 
-**Síntesis cualitativa del Segmento #2:**
-* **Fallas técnicas y falta de estandarización:** Los canales actuales presentan demoras o carecen de un formato guiado en el momento crítico del accidente.
-* **Necesidad de accesibilidad y seguimiento:** Los trabajadores valoran poder registrar un incidente desde su teléfono móvil en pocos pasos y consultar en tiempo real el estado de atención de su caso.
+**Síntesis cualitativa:** los trabajadores describen situaciones en las que la falta de orientación o los problemas técnicos dificultan el reporte. Valoran contar con un registro claro y la posibilidad de seguimiento. Se trata de expectativas de utilidad y no de resultados de interacción con la aplicación final.
 
 #### Conclusiones consolidadas de ambos segmentos
-El personal SST enfrenta desorganización, extravío de evidencias y sobrecarga operativa al consolidar reportes manuales. Por su parte, los trabajadores operativos experimentan incertidumbre y demoras al no contar con una herramienta móvil inmediata y confiable. SafeWork responde directamente a ambos segmentos mediante una aplicación móvil nativa en Android que estandariza la captura en campo y mantiene trazabilidad transparente de cada caso desde su apertura hasta su cierre.
 
+Los hallazgos de descubrimiento sustentan las necesidades de registro estructurado, trazabilidad, coordinación de responsables y consulta de estado. Las aplicaciones Android y Flutter de SafeWork, conectadas a una API REST común, responden a estas necesidades en el alcance funcional desarrollado. La Landing Page comunica el modelo de negocio. Los resultados de las pruebas técnicas y las sesiones de validación de usuarios se presentan por separado en el capítulo IV.
 
 ## 2.3. Needfinding
 
-Se presentan en esta sección los resultados del análisis de la información recolectada de los segmentos objetivos.
+Se presentan los artefactos de análisis elaborados inicialmente por el equipo a partir de la investigación. Las motivaciones, problemas y necesidades sirven para priorizar los requisitos; no todos los deseos identificados corresponden a funcionalidades ya implementadas.
 
-**Segmento objetivo \#1: Personal encargado de la tramitación de accidentes e incidentes laborales** 
+**Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales**
 
-* Motivaciones Principales:  
-- Garantizar un registro completo y confiable de los incidentes laborales.
+* **Motivaciones:** garantizar registros completos y confiables, reducir la carga administrativa, mejorar el seguimiento, contribuir a la prevención y apoyar el cumplimiento de las obligaciones SST.
+* **Problemas:** reportes incompletos; medios informales como WhatsApp, papel o Excel; información extraviada o dañada; dificultad de consolidación y falta de trazabilidad.
+* **Necesidades:** registro digital centralizado, campos obligatorios, consulta de reportes previos, información organizada para informes e interfaz comprensible. La generación automática de informes sigue siendo una necesidad identificada y no una funcionalidad acreditada del MVP.
 
-- Reducir la carga administrativa que generan los reportes manuales.
-  
-- Mejorar el seguimiento de los casos para prevenir futuros accidentes.
-   
-- Cumplir con las normativas de seguridad y salud en el trabajo.
+**Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales**
 
-* Problemas Identificados:  
-- Reportes incompletos que dificultan el análisis posterior.
-  
-- Uso de medios informales (WhatsApp, papel, Excel) que generan desorden.
-  
-- Pérdida de información por documentos extraviados o dañados.
-  
-- Dificultad en consolidar datos para elaborar informes y reportes oficiales.
-  
-- Falta de trazabilidad en los procesos de gestión de incidentes.
-
-* Necesidades para una solución móvil ideal:
-- Un sistema digital centralizado y seguro para registrar los incidentes.
-  
-- Formularios estructurados que obliguen a completar todos los campos necesarios.
-  
-- Posibilidad de almacenar y consultar reportes anteriores de forma organizada.
-  
-- Herramientas para consolidar automáticamente los datos y generar informes.
-  
-- Interfaz simple y accesible para que todo el personal pueda usarla fácilmente.
-
-**Segmento objetivo \#2: Trabajadores afectados por accidentes o incidentes laborales**
-
-* Motivaciones Principales:  
-- Reportar rápidamente un accidente/incidente para recibir ayuda inmediata.
-
-- Garantizar que su caso sea atendido y no quede olvidado en trámites internos.
-
-- Tener claridad y orientación sobre qué hacer en el momento del accidente.
-
-- Mantener un registro personal de los accidentes/incidentes sufridos.
-
-- Confiar en que su información será tratada de forma segura y transparente.
-
-* Problemas Identificados:  
-- Sistemas internos de la empresa que presentan fallas técnicas o lentitud al momento de reportar (ejemplo Mario).
-
-- Falta de claridad sobre los pasos a seguir después de un accidente (ejemplo Sebastián).
-
-- Procesos burocráticos que generan demora en la atención.
-
-- Ausencia de un registro personal accesible de los casos.
-
-- Dependencia total de las áreas internas de la empresa, lo que genera vulnerabilidad cuando fallan sus sistemas.
-
-* Necesidades para una solución móvil ideal:
-- Interfaz simple y rápida que permita registrar un reporte en pocos pasos.
-
-- Guía paso a paso para que el trabajador sepa qué hacer en cada situación.
-
-- Confiabilidad técnica (sin fallas, carga ligera y disponible directamente desde la aplicación móvil Android).
-
-- Funcionalidad de seguimiento en tiempo real para ver el estado del caso.
-
-- Historial de reportes accesible en el perfil del usuario.
-
-- Seguridad de datos que brinde confianza en el manejo de la información sensible.
+* **Motivaciones:** reportar rápidamente, recibir atención, conocer el seguimiento, contar con orientación y conservar un registro accesible de los casos.
+* **Problemas:** fallas o demoras en sistemas internos, falta de claridad tras un accidente, procesos burocráticos, ausencia de un registro accesible y dependencia de canales internos.
+* **Necesidades:** formulario sencillo, instrucciones comprensibles, acceso desde dispositivos móviles, consulta del estado e historial, y tratamiento autorizado de la información. El uso del producto requiere conectividad para las operaciones de negocio; no se afirma funcionamiento offline.
 
 ### 2.3.1. User Personas
 
-A partir de los patrones hallados en las entrevistas y el análisis demográfico, se definieron dos *User Personas* representativos de los perfiles operativos y de supervisión de SafeWork:
+Los patrones observados en las entrevistas orientaron la construcción de dos arquetipos. Carla Méndez representa a quienes coordinan la atención de incidentes; José Ramírez representa al trabajador que necesita reportar y conocer el seguimiento de un caso. Se conservan las fichas originales como artefactos de descubrimiento. Las características subjetivas no respaldadas expresamente por los resúmenes se interpretan como hipótesis de diseño.
 
-**User Persona del Personal encargado de la tramitación de accidentes e incidentes laborales:** 
-![imgs](assets/Cap-2/CarlaMendez-UserPersona.png)
+**User Persona del personal encargado de la tramitación de accidentes e incidentes laborales:**
 
-**User Persona del Trabajador afectado por accidentes o incidentes laborales:**  
-![imgs](assets/Cap-2/JoseRamirez-UserPersona.png)
+![Carla Méndez - User Persona](assets/Cap-2/CarlaMendez-UserPersona.png)
+
+**User Persona del trabajador afectado por accidentes o incidentes laborales:**
+
+![José Ramírez - User Persona](assets/Cap-2/JoseRamirez-UserPersona.png)
 
 ### 2.3.2. User Task Matrix
 
-En esta se presenta el user task matrix, herramienta centrada en los segmentos objetivos que nos permitirá identificar las tareas y objetivos claves de los usuarios.
+La matriz identifica las tareas que Carla Méndez y José Ramírez realizan independientemente de la existencia de SafeWork. Se conservan las valoraciones originales como apreciaciones de diseño, no como frecuencias medidas mediante observación. La tarea duplicada «Revisar reportes de trabajadores», con valoraciones contradictorias, se consolida en la primera fila registrada; la otra valoración histórica queda sin utilizar hasta que el equipo confirme a qué tarea correspondía.
 
-| USER TASK  | Carla Méndez |  | José Ramírez |  |
-| ----- | :---: | :---: | :---: | :---: |
-|  | **Frequency** | **Importance** | **Frequency** | **Importance** |
+| User Task | Carla Méndez — Frequency | Carla Méndez — Importance | José Ramírez — Frequency | José Ramírez — Importance |
+| :--- | :---: | :---: | :---: | :---: |
 | Registrar un accidente o incidente | Always | High | Sometimes | High |
 | Revisar reportes de trabajadores | Often | High | Rarely | Medium |
-| Revisar reportes de trabajadores | Always | High | Often | High |
 | Generar informes para auditorías o gerencia | Often | High | Never | Low |
 | Acceder al historial de incidentes pasados | Often | Medium | Sometimes | Medium |
-| Recibir notificaciones sobre actualizaciones de casos | Always | High | Always | High |
-| Subir evidencia (fotos, documentos, videos) | Sometimes | High | Often | High |
+| Enterarse de actualizaciones de casos | Always | High | Always | High |
+| Recopilar y entregar evidencia (fotos, documentos, videos) | Sometimes | High | Often | High |
 | Consultar medidas correctivas aplicadas | Often | High | Sometimes | High |
-| Comunicarme con responsables (supervisor, médico laboral, etc.) | Often | High | Sometimes | High |
-| Reportar condiciones inseguras (antes que un accidente ocurra) | Sometimes | High | Often | High |
+| Comunicarse con responsables (supervisor, médico laboral, etc.) | Often | High | Sometimes | High |
+| Reportar condiciones inseguras | Sometimes | High | Often | High |
 
-**Análisis de la matriz de tareas:** Se observa una clara complementariedad operativa entre ambos perfiles. Mientras **José Ramírez (Trabajador)** concentra su alta frecuencia e importancia en el reporte inmediato de incidentes, condiciones inseguras y consulta de alertas sobre el avance de su caso, **Carla Méndez (Personal SST)** prioriza la revisión continua de reportes entrantes, la asignación de responsables, el seguimiento de medidas correctivas y la consolidación de información para auditorías.
+**Análisis:** ambos perfiles requieren comunicar incidentes, conservar información y conocer la atención. Carla prioriza revisar reportes, coordinar responsables y consultar medidas correctivas, mientras José necesita registrar hechos, entregar evidencia y enterarse del progreso. Estas tareas orientan los recorridos de reporte, gestión colaborativa y seguimiento implementados en los clientes móviles. Se deben contrastar las valoraciones con los registros de investigación para confirmar su frecuencia e importancia.
 
 ### 2.3.3. User Journey Mapping
 
-Los siguientes mapas de experiencia detallan las fases, puntos de contacto, emociones y oportunidades de mejora de ambos segmentos desde la ocurrencia del incidente hasta su cierre:
+Los mapas As-Is representan las etapas y puntos de contacto de cada persona antes de utilizar SafeWork. Permiten explorar las oportunidades de mejora desde la ocurrencia de un incidente hasta su seguimiento, sin confundir el proceso actual de los segmentos con los recorridos propuestos de la solución.
 
-**User Journey Mapping Personal encargado de la tramitación de accidentes e incidentes laborales:**  
-![imgs](assets/Cap-2/JourneyMap1.jpg)
+**User Journey Mapping del personal encargado de la tramitación de accidentes e incidentes laborales:**
 
-**User Journey Mapping Trabajador afectado por accidentes o incidentes laborales:**  
-![imgs](assets/Cap-2/JourneyMap2.jpg)
+![Journey Map de Carla Méndez](assets/Cap-2/JourneyMap1.jpg)
+
+**User Journey Mapping del trabajador afectado por accidentes o incidentes laborales:**
+
+![Journey Map de José Ramírez](assets/Cap-2/JourneyMap2.jpg)
 
 ### 2.3.4. Empathy Mapping
 
-Los mapas de empatía sintetizan lo que piensan, sienten, ven, dicen y hacen ambos perfiles frente a la gestión de seguridad laboral en su entorno diario:
+Los mapas de empatía organizan las apreciaciones del equipo sobre lo que los perfiles piensan, sienten, ven, dicen y hacen ante el proceso de gestión de incidentes. En el perfil SST se destacan la carga de coordinación y la preocupación por la información incompleta; en el perfil trabajador, la necesidad de orientación y visibilidad del seguimiento. Se conservan los artefactos originales.
 
-**Empathy mapping de Personal encargado de la tramitación de accidentes e incidentes laborales:**  
-![imgs](assets/Cap-2/EmpathyMap1.png)
+**Empathy Mapping del personal encargado de la tramitación de accidentes e incidentes laborales:**
 
-**Empathy mapping de Trabajador afectado por accidentes o incidentes laborales:**
+![Empathy Map de Carla Méndez](assets/Cap-2/EmpathyMap1.png)
 
-![imgs](assets/Cap-2/EmpathyMap2.png)
+**Empathy Mapping del trabajador afectado por accidentes o incidentes laborales:**
+
+![Empathy Map de José Ramírez](assets/Cap-2/EmpathyMap2.png)
 
 ### 2.3.5. Big Picture EventStorming
 
-Big Picture Event Storming es una técnica colaborativa que nos permitirá comprender el funcionamiento global de SAFEWORK. Se basará en visualizar eventos clave del dominio(domain events), fomentar el diálogo entre roles (actores) diversos y detectar oportunidades de mejora. El proceso se divide en tres fases principales:
+Big Picture EventStorming permite explorar el dominio de SST y sus eventos, actores, problemas y límites. Se conserva la evidencia de las tres etapas documentadas por el equipo, correspondiente al descubrimiento inicial del dominio. El diseño refinado se presenta en la sección 2.5.
 
-**Primera Etapa: OPEN**
+**Primera etapa: OPEN**
 
-Aquí colocamos todos los eventos de dominios que se nos pueda ocurrir.
-<img width="773" height="857" alt="Captura de pantalla 2025-09-19 155653" src="assets/Cap-2/EventStorming-Open.png" />
+Identificación de posibles eventos del dominio de reporte, atención y seguimiento de incidentes.
 
-**Segunda Etapa: EXPLORE**
+<img width="773" height="857" alt="Big Picture EventStorming - OPEN" src="assets/Cap-2/EventStorming-Open.png" />
 
-Identificamos actores y pain points que luego cuestionamos, y lo más importante crear una secuencia entre los eventos de dominio.
-<img width="1192" height="1005" alt="Captura de pantalla 2025-09-19 164843" src="assets/Cap-2/EventStorming-Explore.png" />
+**Segunda etapa: EXPLORE**
 
-**Tercera Etapa: CLOSE**
+Organización de eventos en secuencias, identificación de actores y puntos problemáticos del proceso.
 
-Identificamos problemas que hayamos encontrado, temas a investigar más a fondo y declaramos que esta fuera de nuestro alcance actual.
+<img width="1192" height="1005" alt="Big Picture EventStorming - EXPLORE" src="assets/Cap-2/EventStorming-Explore.png" />
 
-<img width="1409" height="851" alt="Captura de pantalla 2025-09-19 170329" src="assets/Cap-2/EventStorming-Close.png" />
+**Tercera etapa: CLOSE**
+
+Identificación de límites, temas que requieren investigación adicional y capacidades candidatas. La versión TB2 refina las asignaciones dentro de Incident Management y establece Notification Management como contexto de soporte.
+
+<img width="1409" height="851" alt="Big Picture EventStorming - CLOSE" src="assets/Cap-2/EventStorming-Close.png" />
 
 ### 2.3.6. Ubiquitous Language
 
-**Términos Clave:**
-*- Incident (Incidente):*
-Evento no deseado que ocurre en el lugar de trabajo y que no causa daño grave, pero que puede indicar una condición insegura.
+El lenguaje ubicuo establece un vocabulario compartido entre el equipo de desarrollo y los usuarios de SafeWork. Se diferencia el significado operativo de los conceptos de negocio de los nombres que aparecen en el código. Los términos de la investigación inicial siguen siendo útiles para comprender la problemática; las siguientes definiciones corresponden al alcance final de los clientes Android y Flutter y de la API REST.
 
-*- Accident (Accidente):*
-Suceso inesperado en el trabajo que causa daño físico a un trabajador o afecta la seguridad.
+| Término | Definición en SafeWork |
+| :--- | :--- |
+| Incident / Reporte de incidente | Registro digital de un evento o condición insegura. Contiene título, descripción, ubicación, estado, reportante y empresa. Un accidente puede describirse en el reporte; no existe un catálogo independiente obligatorio de tipos de accidente. |
+| Company / Empresa | Organización que delimita los datos y las operaciones permitidas a sus miembros. |
+| User / Usuario | Cuenta registrada con identidad y credenciales propias. Puede existir inicialmente sin pertenecer a una empresa. |
+| Worker (`WORKER`) / Trabajador | Usuario que, con membresía activa, reporta y consulta incidentes y atiende los casos que le han sido asignados según sus permisos. |
+| Employer (`EMPLOYER`) / Empleador | Usuario que administra su organización, gestiona solicitudes de membresía, asigna responsables y revisa las resoluciones. Puede representar al personal SST. |
+| Membership Request / Solicitud de membresía | Petición de un usuario para incorporarse a una empresa. Su aceptación por un empleador habilita el acceso operativo. |
+| Active Membership / Membresía activa | Condición de pertenencia habilitada que permite acceder a las funcionalidades operativas de la organización. |
+| Assignment / Asignación | Vinculación de un incidente con el usuario responsable de su atención. La asignación forma parte de Incident Management. |
+| Assignee / Responsable | Miembro activo seleccionado para atender un incidente. Puede ser trabajador o empleador de la misma organización. |
+| Reassignment / Reasignación | Cambio del responsable de un incidente asignado o en progreso. El incidente vuelve a `ASSIGNED`. |
+| Incident Status / Estado | Etapa del ciclo de atención: `OPEN`, `ASSIGNED`, `IN_PROGRESS`, `PENDING_REVIEW` o `CLOSED`. |
+| Resolution / Resolución | Texto presentado por el responsable al terminar su intervención para que un empleador lo revise. |
+| Return for Correction / Devolución | Acción del empleador que devuelve una resolución con un motivo; el incidente retorna a `IN_PROGRESS`. |
+| Closure / Cierre | Aprobación de una resolución pendiente de revisión. El incidente pasa a `CLOSED`. |
+| Evidence / Evidencia | Archivo opcional vinculado a un incidente; se admite un archivo JPEG, PNG o PDF de hasta 5 MB. |
+| Comment / Comentario | Mensaje registrado por un participante autorizado en el historial del incidente. |
+| Incident Activity / Actividad | Registro de acciones del incidente con actor, tipo de evento, detalles y fecha. Permite reconstruir la atención y sus cambios de responsable. |
+| Notification / Notificación | Aviso persistido dentro de la aplicación, dirigido a un destinatario autorizado. Su lectura se registra independientemente de la entrega push. |
+| Safety and Health at Work (SST) | Conjunto de prácticas orientadas a prevenir riesgos y proteger a los trabajadores. SafeWork apoya el registro y seguimiento, sin sustituir los procedimientos legales ni las evaluaciones profesionales. |
 
-*- Report (Reporte):*
-Registro formal de un accidente o incidente, que incluye datos relevantes como descripción, lugar, fecha, fotos o documentos.
-
-*- Case (Caso):*
-Conjunto de reportes y acciones relacionadas a un accidente o incidente específico que está siendo gestionado.
-
-*- Case Status (Estado del caso):*
-Fase en la que se encuentra un reporte: pendiente, en revisión, en proceso de acción correctiva o cerrado.
-
-
-**Roles y Actores**
-
-*- Worker (Trabajador):*
-Persona que realiza labores en la empresa y que puede reportar incidentes o accidentes.
-
-*- Affected Worker (Trabajador afectado):*
-Colaborador que ha sufrido un accidente o incidente y requiere seguimiento de su caso.
-
-*- Occupational Health and Safety Staff (Personal SST):*
-Especialistas responsables de recibir, gestionar y dar seguimiento a los reportes de accidentes e incidentes laborales.
-
-*-Responsible (Responsable):*
-Persona designada para atender y resolver un caso específico.
-
-*- Administrator (Administrador):*
-Usuario con permisos para gestionar configuraciones, seguridad de datos y auditorías dentro de la plataforma.
-
-
-**Acciones y Procesos**
-
-*- Report Submission (Registro de reporte):*
-Acción realizada por un trabajador para informar sobre un accidente o incidente.
-
-*- Case Management (Gestión de casos):*
-Proceso que incluye la recepción, revisión, asignación de responsables, actualización de estado y cierre de un caso.
-
-*- Follow-up (Seguimiento):*
-Actividad de monitoreo continuo sobre el progreso de un caso hasta su resolución.
-
-*- Evidence (Evidencia):*
-Documentos, fotos o archivos que respaldan la veracidad de un reporte.
-
-*- Audit (Auditoría):*
-Revisión oficial de registros y casos para comprobar cumplimiento de normativas de seguridad.
-
-*- Notification (Notificación):*
-Aviso enviado en tiempo real al usuario sobre cambios en el estado de un reporte o asignación de responsabilidades.
-
-*- Timeline (Línea de tiempo):*
-Representación cronológica de las etapas de un caso desde su registro hasta su cierre.
-
- 
-**Contexto Organizacional:**
-
-*- Occupational Safety (Seguridad Ocupacional):*
-Conjunto de medidas y procedimientos destinados a proteger la integridad física y psicológica de los trabajadores.
-
-*- Corrective Action (Acción Correctiva):*
-Medida implementada para solucionar un problema detectado en un reporte.
-
-*- Preventive Action (Acción Preventiva):*
-Medida destinada a evitar que un accidente o incidente vuelva a ocurrir.
-
-*- Transparency (Transparencia):*
-Cualidad del sistema que permite a los trabajadores conocer en todo momento el estado de sus reportes.
+El responsable es una función dentro de un incidente, no un tercer rol organizacional. El término administrador, presente en modelos iniciales, no representa un rol operativo independiente de la versión actual.
 
 ---
 
 ## 2.4. Requirements specification
 
-### 2.4.1. To-Be Scenario Mapping
+La especificación se deriva de la investigación y del refinamiento realizado durante la construcción. Se mantienen los identificadores de las 43 historias de usuario, cinco historias técnicas y dos spikes de la versión anterior. Los criterios se ajustan a las reglas verificadas del producto cuando corresponde, sin convertir funcionalidades propuestas en resultados ejecutados. Se presenta el To-Be Scenario Mapping como introducción de Requirements specification, tal como indican las consideraciones del enunciado, y se conserva la numeración oficial 2.4.1 User Stories, 2.4.2 Impact Mapping y 2.4.3 Product Backlog.
 
-El *To-Be Scenario Mapping* proyecta el flujo operativo futuro de SafeWork para ambos perfiles principales, eliminando los reportes manuales en papel o mensajería informal y reemplazándolos por trazabilidad digital desde la aplicación móvil nativa en Android:
+**To-Be Scenario Mapping**
+
+El *To-Be Scenario Mapping* describe el comportamiento esperado de los dos segmentos objetivo cuando utilizan SafeWork. Ambos clientes móviles consumen la misma API y comparten las reglas de negocio. Las columnas Thinking y Feeling representan expectativas de diseño, no citas ni emociones medidas durante entrevistas.
 
 #### Escenario To-Be 1: Reporte In-Situ y Seguimiento por parte del Trabajador (`WORKER`)
 
-| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos) | Feeling (Emociones) | Oportunidades / Solución SafeWork |
+| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos esperados) | Feeling (Emociones esperadas) | Oportunidades / Solución SafeWork |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Detección y Registro Inmediato** | Abre la app móvil SafeWork en su teléfono Android, selecciona *Reportar incidente*, ingresa título, descripción y captura ubicación GPS o manual. | *"Necesito dejar constancia rápida de este riesgo antes de que alguien salga herido."* | Alerta, pero enfocado y seguro de tener una herramienta directa. | Formulario móvil guiado en pocos pasos con validación de campos obligatorios y captura puntual de coordenadas GPS. |
-| **2. Confirmación y Respaldo** | Envía el formulario y recibe confirmación inmediata del registro en la nube. | *"Ya quedó registrado oficialmente con fecha y ubicación; no se va a perder."* | Tranquilidad y respaldo institucional. | Persistencia inmediata vía API REST segura con aislamiento por empresa (`companyId`) y estado inicial `OPEN`. |
-| **3. Seguimiento y Notificación** | Consulta la lista *Mis reportes* y revisa las notificaciones cuando un responsable SST asume o actualiza el caso. | *"Puedo ver exactamente quién está atendiendo mi reporte y en qué etapa va."* | Confianza y transparencia. | Consulta de detalle en tiempo real (`OPEN` → `ASSIGNED` → `IN_PROGRESS` → `CLOSED`) y bandeja de notificaciones in-app. |
+| 1. Incorporación | Registra una cuenta, inicia sesión, busca la empresa y solicita membresía. | Necesito un acceso autorizado a mi organización. | Claridad y confianza. | Registro sin invitación y aprobación de membresía por el empleador. |
+| 2. Registro | Con membresía activa, completa título, descripción y ubicación manual o GPS. | Necesito dejar constancia de lo ocurrido. | Seguridad y facilidad de uso. | Validación del formulario y creación del incidente en estado `OPEN`. |
+| 3. Evidencia | Adjunta opcionalmente una imagen o PDF al incidente. | Quiero que el responsable tenga información adicional. | Respaldo. | Evidencia autenticada y vinculada al registro. |
+| 4. Seguimiento | Consulta el detalle, responsable, historial y avisos en la aplicación. | Quiero conocer el progreso de mi reporte. | Transparencia. | Consulta de estados, actividad y notificaciones persistidas. |
+| 5. Atención asignada | Si es seleccionado como responsable, inicia la atención, comenta y presenta la resolución. | Debo registrar el trabajo realizado. | Responsabilidad. | Acciones autorizadas según la identidad y el estado actual del caso. |
 
 #### Escenario To-Be 2: Recepción, Asignación y Cierre por parte del Personal SST (`EMPLOYER`)
 
-| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos) | Feeling (Emociones) | Oportunidades / Solución SafeWork |
+| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos esperados) | Feeling (Emociones esperadas) | Oportunidades / Solución SafeWork |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Recepción y Priorización** | Recibe notificación de nuevo incidente, abre el listado de reportes de su organización y revisa el detalle y ubicación. | *"Tengo toda la información estructurada desde el primer minuto sin perseguir papeles."* | Control y claridad operativa. | Listado centralizado de incidentes de la empresa con vista detallada de descripción, reportante y ubicación. |
-| **2. Autoasignación e Inicio de Atención** | Asume la responsabilidad del caso (*Asignarme incidente*) e inicia la intervención en campo (*Iniciar atención*). | *"El trabajador y el equipo ya saben que este caso está bajo mi gestión."* | Responsabilidad y agilidad. | Transición auditada de estados (`OPEN` → `ASSIGNED` → `IN_PROGRESS`) vinculada al usuario autenticado. |
-| **3. Resolución y Cierre Auditado** | Ejecuta las medidas correctivas en planta/obra y marca el incidente como cerrado (*Cerrar incidente*). | *"El ciclo quedó documentado con fecha de cierre y notificación automática al reportante."* | Satisfacción y cumplimiento normativo. | Cierre validado con registro de `completionDate` y notificación automática al trabajador reportante. |
+| 1. Organización | Crea la empresa, consulta solicitudes y aprueba miembros. | Necesito controlar quién accede a los datos. | Control. | Administración de membresías restringida a su organización. |
+| 2. Recepción | Consulta incidentes de su empresa y revisa la información disponible. | Necesito comprender el caso antes de asignarlo. | Claridad. | Listado, detalle, evidencia e historial. |
+| 3. Asignación | Selecciona un miembro activo como responsable, o se asigna el caso a sí mismo. | El caso debe tener un responsable identificado. | Coordinación. | Transición `OPEN` → `ASSIGNED`; reasignación cuando el estado lo permite. |
+| 4. Seguimiento | El responsable inicia la atención y registra comentarios. | Necesito conocer el progreso. | Confianza. | Estado `IN_PROGRESS` e historial de actividades. |
+| 5. Revisión | El responsable presenta una resolución y el empleador la evalúa. | Debo revisar lo realizado antes de cerrar. | Control. | Estado `PENDING_REVIEW`; aprobación o devolución motivada. |
+| 6. Cierre | Aprueba la resolución o devuelve el caso para nuevas acciones. | El resultado debe quedar documentado. | Trazabilidad. | `CLOSED` si se aprueba; `IN_PROGRESS` si se devuelve, con avisos y registro de actividad. |
 
-### 2.4.2. User Stories
+### 2.4.1. User Stories
 
-* EPICS
-
-Las Epic definidas para SafeWork están orientadas a cubrir las necesidades principales tanto del personal encargado de la tramitación de accidentes e incidentes laborales como la de los trabajadores afectados por accidentes o incidentes laborales. Estas epics abordan funcionalidades esenciales para el funcionamiento de la plataforma, asegurando una experiencia fluida y efectiva por parte de ambos segmentos.
+**Epics**
 
 | Epic ID | Título | Descripción |
-| :---: | :--- | :--- |
-| **EP01** | Landing Page y Captación App Móvil | Como visitante o usuario interesado, deseo acceder a una vista/landing responsiva e informativa para conocer las funcionalidades móviles de SafeWork y descargar la aplicación. |
-| **EP02** | Autenticación y Registro Móvil | Como usuario, deseo registrarme e iniciar sesión de forma segura usando biometría o credenciales para acceder a mis funciones según mi rol (trabajador o personal SST). |
-| **EP03** | Recuperación de Contraseña | Como usuario registrado, deseo solicitar la recuperación de mi clave desde la app para restablecerla mediante código/enlace y no perder acceso. |
-| **EP04** | Reporte In-Situ de Accidentes e Incidentes | Como trabajador, deseo registrar incidentes desde mi smartphone usando la cámara y el GPS integrado (con o sin señal) para notificar de inmediato al área encargada. |
-| **EP05** | Gestión y Asignación de Reportes Móviles | Como personal SST, deseo recibir, revisar, filtrar y asignar casos desde mi dispositivo móvil para dar respuesta ágil en la planta o campo. |
-| **EP06** | Tracking y Estado de Casos | Como trabajador, deseo consultar el estado de mis reportes en tiempo real para hacer un seguimiento transparente desde mi teléfono. |
-| **EP07** | Soporte y Centro de Ayuda Móvil | Como usuario, deseo un centro de ayuda táctil con FAQ y un chatbot móvil para resolver dudas rápidamente dentro de la aplicación. |
-| **EP08** | Perfil de Usuario y Ajustes Móviles | Como usuario, deseo configurar mi perfil, foto, rol y preferencias en la app para personalizar la experiencia táctil. |
-| **EP09** | Sistema de Notificaciones Push y Alertas | Como usuario, deseo recibir notificaciones push en tiempo real en mi teléfono sobre actualizaciones de reportes y asignación de casos. |
-| **EP10** | Captura de Evidencia y Gestión Documental | Como usuario (trabajador o SST), deseo tomar/adjuntar fotos, notas de voz o PDFs a los reportes directamente desde el almacenamiento o cámara de la app. |
-| **EP11** | Comunicación e Interacción Móvil | Como trabajador o personal SST, deseo utilizar notas internas e historial del caso para estar coordinados sobre cada incidente. |
-| **EP12** | Dashboard y Analítica Móvil | Como personal SST o administrador, deseo visualizar indicadores clave y gráficos adaptados a pantallas móviles para tomar decisiones rápidas. |
-| **EP13** | Seguridad de Datos y Modo Offline Móvil | Como administrador, deseo que los datos almacenados localmente y transmitidos por la app estén encriptados y protegidos para asegurar la confidencialidad. |
+| :--- | :--- | :--- |
+| EP01 | Landing Page y captación móvil | Presentar el producto, beneficios y canales de contacto. |
+| EP02 | Autenticación, registro y pertenencia | Registrar cuentas, autenticar, gestionar incorporación, roles y cambios de contraseña. |
+| EP03 | Recuperación de contraseña | Restablecer credenciales mediante código temporal y correo. |
+| EP04 | Reporte in situ | Registrar incidentes con título, descripción y ubicación. |
+| EP05 | Gestión y asignación | Consultar incidentes, asignar responsables, atender y revisar resoluciones. |
+| EP06 | Seguimiento y detalle | Consultar reportes, estado y detalle autorizado. |
+| EP07 | Soporte y ayuda | Propuestas de FAQ y asistente de consultas. |
+| EP08 | Perfil y preferencias | Consultar y editar perfil; opciones adicionales como propuesta. |
+| EP09 | Notificaciones | Consultar avisos in-app y persistir lectura; push sujeto a configuración. |
+| EP10 | Evidencia y gestión documental | Adjuntar y descargar un archivo permitido por incidente. |
+| EP11 | Comunicación e historial | Registrar comentarios y consultar las actividades del caso. |
+| EP12 | Dashboard y analítica | Consultar resumen de incidentes por estado; métricas avanzadas como propuesta. |
+| EP13 | Seguridad y trazabilidad | Proteger sesiones y registrar actividades; offline de reportes como propuesta. |
 
-* User Stories
+**User Stories**
 
-| Epic / Story ID | Título | Descripción | Criterios de Aceptación | User Priority | Relacionado con (Epic ID) |
-| :---: | :--- | :--- | :--- | :---: | :---: |
-| **US01** | Navegación Intuitiva en Landing Movilizada | Como visitante, deseo que la landing page sea 100% responsiva con menús táctiles para conocer la app. | **Escenario 01:** Given el usuario entra a la landing desde su smartphone, When abre el menú desplegable, Then ve accesos a “Beneficios”, “Descargar App” y “Contacto”.<br><br>**Escenario 02:** Given el usuario toca un elemento del menú, When interactúa con él, Then el botón muestra retroalimentación visual inmediata. | Medium | EP01 |
-| **US02** | Visualización de Beneficios Móviles | Como visitante, deseo ver cómo la app agiliza el reporte en campo para conocer su valor. | **Escenario 01:** Given el usuario está en la landing, When desliza verticalmente, Then ve íconos y textos sobre captura con cámara, GPS y alertas push. | Medium | EP01 |
-| **US03** | Testimonios en Pantalla Móvil | Como visitante, deseo leer testimonios formateados para pantallas pequeñas para ganar confianza. | **Escenario 01:** Given el usuario revisa la landing, When llega al carrusel de testimonios, Then puede deslizar horizontalmente (*swipe*) entre las opiniones. | Medium | EP01 |
-| **US04** | Registro de Usuario en App | Como usuario nuevo, deseo registrarme desde la app con mis datos corporativos para crear mi cuenta. | **Escenario 01:** Given el usuario abre la app por primera vez, When completa el formulario de registro y acepta términos, Then su cuenta se crea y se inicia su sesión. | High | EP02 |
-| **US05** | Iniciar Sesión con Biometría | Como usuario, deseo iniciar sesión con credenciales o biometría (huella/FaceID) para ingresar rápido. | **Escenario 01:** Given el usuario ya se registró, When ingresa credenciales o usa autenticación biométrica, Then accede a su panel principal. | High | EP02 |
-| **US06** | Selección de Rol en la App | Como usuario nuevo, deseo elegir si soy "Trabajador" o "Personal SST" para ajustar la interfaz. | **Escenario 01:** Given el usuario está registrándose, When selecciona su rol, Then la app adapta las pestañas principales según los permisos del rol. | High | EP02 |
-| **US07** | Recuperación de Contraseña en Móvil | Como usuario, deseo solicitar el restablecimiento de mi clave mediante código/enlace desde la app. | **Escenario 01:** Given el usuario no recuerda su clave, When toca "Olvidé mi contraseña" e ingresa su correo, Then recibe un token/código para cambiarla.<br><br>**Escenario 02:** Given el usuario ingresa el código recibido, When valida e ingresa una nueva contraseña, Then recupera su acceso. | High | EP03 |
-| **US08** | Validación de Contraseña Segura | Como usuario, deseo que la app valide que mi clave cumple requisitos de seguridad al crearla. | **Escenario 01:** Given el usuario escribe una clave débil, When la app la analiza, Then muestra alertas en tiempo real sobre los requisitos faltantes.<br><br>**Escenario 02:** Given la clave cumple con los criterios, When confirma el registro, Then la cuenta se crea exitosamente. | High | EP02 |
-| **US09** | Reporte In-Situ con Cámara y GPS | Como trabajador, deseo tomar fotos y usar mi ubicación GPS para reportar un accidente al instante. | **Escenario 01:** Given el trabajador abre la función de reporte, When toma la foto con la cámara del celular y activa el GPS, Then los datos se adjuntan automáticamente al formulario. | High | EP04 |
-| **US10** | Reporte Rápido de Incidente Menor | Como trabajador, deseo reportar un incidente menor mediante un formulario corto de pocos toques. | **Escenario 01:** Given el trabajador selecciona "Incidente Menor", When completa la descripción rápida y ubicación, Then puede enviar el reporte sin requerir adjuntos obligatorios. | High | EP04 |
-| **US11** | Agregar Referencias de Ubicación Externa | Como trabajador, deseo adjuntar un enlace o coordenada externa si el incidente ocurrió fuera de la ruta habitual. | **Escenario 01:** Given el trabajador llena un reporte, When pega una URL de mapa o selecciona un punto en el mapa, Then la coordenada queda vinculada al caso. | Medium | EP04 |
-| **US12** | Revisión de Reportes para SST | Como personal SST, deseo ver una lista priorizada de reportes en mi smartphone para actuar rápido. | **Escenario 01:** Given el usuario SST abre la app, When accede al listado de casos, Then observa tarjetas visuales ordenadas por nivel de urgencia. | High | EP05 |
-| **US13** | Asignación de Responsables en Móvil | Como personal SST, deseo asignar un caso a un técnico desde la app para delegar su atención. | **Escenario 01:** Given el personal SST revisa un caso, When selecciona "Asignar responsable" y elige un usuario, Then el sistema envía una alerta push al asignado. | High | EP05 |
-| **US14** | Actualización Táctil de Estado | Como personal SST, deseo cambiar el estado de un caso tocando un selector para reflejar avances. | **Escenario 01:** Given el personal SST actualiza un caso, When cambia el estado a "En proceso" o "Resuelto", Then la interfaz refresca el estado en la base de datos local y remota. | High | EP05 |
-| **US15** | Visualización del Estado en Tiempo Real | Como trabajador, deseo consultar el estado de mi reporte dentro de la app para saber su avance. | **Escenario 01:** Given el trabajador abre la pestaña "Mis Reportes", When toca sobre su caso, Then visualiza el estado actual y quién lo tiene a cargo. | High | EP05 |
-| **US16** | Historial Personal de Reportes | Como trabajador, deseo ver un historial de todos mis reportes pasados con filtros simples. | **Escenario 01:** Given el trabajador entra a su perfil, When presiona "Historial de Reportes", Then la app muestra una lista cronológica con badges de estado final. | Medium | EP06 |
-| **US17** | FAQ Interactivo en la App | Como usuario, deseo un menú desplegable de FAQ en la app para resolver dudas comunes. | **Escenario 01:** Given el usuario entra al módulo de ayuda, When navega por las categorías de preguntas, Then puede desplegar y leer las respuestas con un toque. | Low | EP07 |
-| **US18** | Chatbot Integrado en la App | Como usuario, deseo conversar con un asistente virtual dentro de la app para consultas inmediatas. | **Escenario 01:** Given el usuario tiene dudas, When abre la pestaña de chat, Then el bot responde sus consultas con mensajes predeterminados e IA. | Low | EP07 |
-| **US19** | Edición de Perfil desde el Teléfono | Como usuario, deseo editar mi información de contacto directamente en la app. | **Escenario 01:** Given el usuario está en la vista de perfil, When modifica su teléfono o datos y toca "Guardar", Then su información se actualiza.<br><br>**Escenario 02:** Given el usuario vuelve a ingresar al perfil, When carga la pantalla, Then observa los datos modificados. | Medium | EP08 |
-| **US20** | Foto de Perfil desde la Galería/Cámara | Como usuario, deseo subir o tomar una foto desde mi smartphone para mi avatar. | **Escenario 01:** Given el usuario edita su perfil, When otorga permisos de cámara/galería y elige una imagen, Then la foto se procesa y guarda como avatar. | Medium | EP08 |
-| **US21** | Notificaciones Push por Cambio de Estado | Como trabajador, deseo recibir una notificación push en mi teléfono cuando mi caso cambie de estado. | **Escenario 01:** Given el trabajador tiene la app cerrada o en segundo plano, When el área SST actualiza su caso, Then recibe una alerta push instantánea en la barra de su móvil. | High | EP09 |
-| **US22** | Avisos e Indicadores In-App | Como trabajador, deseo ver badges de alerta dentro de la app sobre actualizaciones de mis reportes. | **Escenario 01:** Given el reporte del usuario sigue en revisión, When el usuario abre la app, Then observa una tarjeta/banner indicando la etapa actual.<br><br>**Escenario 02:** Given el reporte fue cerrado, When abre la app, Then observa un aviso de confirmación de cierre. | Medium | EP08 |
-| **US23** | Adjuntar Archivos Móviles (SST) | Como personal SST, deseo adjuntar PDFs o imágenes de inspección usando el gestor de archivos del móvil. | **Escenario 01:** Given el personal SST edita un caso, When presiona "Adjuntar Documento" y selecciona un archivo, Then el archivo se sube y asocia al registro. | Medium | EP10 |
-| **US24** | Captura Instantánea de Evidencias | Como trabajador, deseo tomar y adjuntar múltiples fotos al momento de realizar el reporte. | **Escenario 01:** Given el trabajador está creando un reporte, When presiona el ícono de cámara y captura 2 o más fotos, Then estas se previsualizan y se envían con la alerta. | High | EP10 |
-| **US25** | Notas Internas en la Ficha del Caso | Como personal SST, deseo redactar notas internas en la app para dejar registro del seguimiento. | **Escenario 01:** Given el personal SST inspecciona el lugar, When escribe una nota interna y guarda, Then se almacena con marca de tiempo y nombre del auditor.<br><br>**Escenario 02:** Given otro miembro SST abre el caso, When consulta la sección de notas, Then observa los comentarios en orden cronológico. | Medium | EP09 |
-| **US26** | Línea de Tiempo Visual del Caso | Como trabajador, deseo ver un gráfico de línea de tiempo dentro de la app para entender las etapas transcurridas. | **Escenario 01:** Given el trabajador abre el detalle de su reporte, When revisa la línea de tiempo, Then ve íconos de avance con fechas (Enviado -> En Revisión -> Resuelto).<br><br>**Escenario 02:** Given hay un cambio de etapa, When se actualiza el registro, Then la línea de tiempo marca la nueva fase como completada. | Medium | EP09 |
-| **US27** | Vista Detallada de Incidente Móvil | Como personal SST, deseo ver todos los detalles (mapa, fotos, datos) en una sola vista adaptada a mi smartphone. | **Escenario 01:** Given el personal SST selecciona un reporte de la lista, When abre el detalle, Then ve una pantalla optimizada con galería de fotos, ubicación en mapa y datos del emisor. | High | EP12 |
-| **US28** | Tarjetas de Métricas Rápidas en App | Como administrador/SST, deseo ver tarjetas resumidas de métricas en mi celular para evaluación rápida. | **Escenario 01:** Given el usuario tiene perfil administrador, When entra al Dashboard móvil, Then observa tarjetas resumen (KPIs) e indicadores visuales simples.<br><br>**Escenario 02:** Given el usuario aplica un filtro de fechas, When confirma, Then las tarjetas recalculan los valores en pantalla. | Medium | EP07 |
-| **US29** | Encriptación de Datos Local y Remota | Como administrador, deseo que los reportes guardados en el dispositivo se encripten para proteger la información. | **Escenario 01:** Given la app almacena reportes localmente, When la información se escribe en el almacenamiento del teléfono, Then se guarda encriptada mediante AES. | Medium | EP13 |
-| **US30** | Cambio de Contraseña desde la App | Como usuario, deseo cambiar mi clave desde los ajustes de la app para mantener la cuenta segura. | **Escenario 01:** Given el usuario entra a "Seguridad" en la app, When ingresa su clave actual y la nueva contraseña, Then se valida el cambio.<br><br>**Escenario 02:** Given la clave se actualiza correctamente, When vuelve a abrir la app, Then el inicio de sesión solicita los nuevos accesos. | Medium | EP02 |
-| **US31** | Adaptabilidad en Pantallas Móviles | Como visitante, deseo que la landing page responda de forma fluida a distintos tamaños de smartphone o tablet. | **Escenario 01:** Given el usuario abre la landing desde cualquier modelo móvil, When navega verticalmente, Then el contenido y botones se reescalan sin desbordes. | Medium | EP01 |
-| **US32** | Actualización de Área/Departamento | Como usuario, deseo seleccionar/editar mi área de trabajo dentro del perfil de la app. | **Escenario 01:** Given el usuario está en la configuración de su cuenta, When selecciona su nuevo departamento de un desplegable y guarda, Then la app actualiza sus datos de área.<br><br>**Escenario 02:** Given el usuario revisa su perfil, When abre la vista principal, Then observa el nombre del área actualizada. | Medium | EP08 |
-| **US33** | Cierre de Sesión por Inactividad Móvil | Como usuario, deseo que la app bloquee o cierre mi sesión tras inactividad para evitar accesos no autorizados en mi teléfono. | **Escenario 01:** Given el usuario deja la app abierta sin interactuar por 15 minutos, When intenta realizar una acción, Then la app solicita nuevamente credenciales o biometría.<br><br>**Escenario 02:** Given el usuario autentica su identidad nuevamente, When ingresa, Then es devuelto a la pantalla donde se encontraba. | Medium | EP02 |
-| **US34** | Comprobante de Reporte Generado | Como trabajador, deseo ver un modal/pantalla de confirmación tras enviar un reporte para estar seguro del envío. | **Escenario 01:** Given el trabajador presiona "Enviar Reporte", When la app procesa el envío, Then se despliega una pantalla con el número de ticket generado. | Medium | EP04 |
-| **US35** | Buscador y Filtros Táctiles de Reportes | Como personal SST, deseo un buscador con filtros táctiles en la app para encontrar reportes específicos. | **Escenario 01:** Given el usuario SST abre el listado de casos, When escribe el nombre de un trabajador o tipo de falta en la barra de búsqueda, Then la app filtra y muestra únicamente las coincidencias. | Medium | EP05 |
-| **US36** | Validación de Campos en Registro de Incidente | Como trabajador, deseo que la aplicación valide los campos obligatorios antes de enviar un reporte para asegurar que la información esté completa. | **Escenario 01:** Given el trabajador omite un campo obligatorio (título, descripción o ubicación), When intenta enviar el reporte, Then la aplicación indica los datos pendientes y evita el registro incompleto.<br><br>**Escenario 02:** Given el trabajador completa todos los campos requeridos, When presiona enviar, Then el formulario se procesa con éxito. | High | EP06 |
-| **US37** | Buscador por Palabras Clave en FAQ | Como usuario, deseo buscar temas específicos dentro de la sección de ayuda de la app. | **Escenario 01:** Given el usuario usa el buscador de la FAQ, When escribe "GPS", Then se muestran solo las preguntas relacionadas con la ubicación.<br><br>**Escenario 02:** Given el usuario escribe un término sin coincidencias, When busca, Then la app muestra el mensaje "No se encontraron resultados". | Low | EP07 |
-| **US38** | Notificación Push por Asignación de Caso | Como personal SST/Técnico, deseo recibir una notificación push cuando se me asigna un caso. | **Escenario 01:** Given al usuario se le asigna un caso nuevo, When la acción se registra, Then el teléfono emite una alerta push indicando el nuevo número de caso. | High | EP09 |
-| **US39** | Filtro Rápido por Estado (Pestañas) | Como personal SST, deseo filtrar la lista de reportes mediante pestañas o chips para agilizar la gestión. | **Escenario 01:** Given el personal SST está en la app, When presiona la pestaña "Abiertos", Then solo se muestran las tarjetas de reportes en estado abierto.<br><br>**Escenario 02:** Given el personal SST cambia a la pestaña "Cerrados", When la app refresca, Then la lista cambia inmediatamente a los casos finalizados. | High | EP05 |
-| **US40** | Registro de Auditoría de Acciones Móviles | Como administrador, deseo que cada acción realizada en la app quede registrada en un log seguro para trazabilidad. | **Escenario 01:** Given un usuario aprueba, modifica o crea un reporte desde la app, When se completa la solicitud, Then se envía un evento cifrado al log de auditoría con ID del dispositivo, usuario y hora. | High | EP13 |
-| **US41** | Botones de Acción (CTA) Móviles | Como visitante de la landing page, deseo botones de acción adaptados al toque digital para interactuar fácilmente. | **Escenario 01:** Given el usuario navega la landing en su smartphone, When observa los botones "Descargar App" o "Probar Demo", Then estos se muestran destacados en pantalla.<br><br>**Escenario 02:** Given el usuario hace clic en el CTA de descarga, When interactúa, Then es redirigido a la tienda de aplicaciones o flujo correspondiente.<br><br>**Escenario 03:** Given la resolución móvil varia, When la página carga, Then el tamaño del botón CTA se adapta al ancho de pantalla. | Medium | EP01 |
-| **US42** | Sección FAQ Desplegable en Landing Móvil | Como visitante, deseo ver una sección de FAQ tipo acordeón en la landing para leer información sin saturar la pantalla. | **Escenario 01:** Given el usuario navega la landing, When llega a la sección FAQ, Then observa las preguntas categorizadas.<br><br>**Escenario 02:** Given el usuario toca una pregunta, When se activa el toque, Then la respuesta se despliega hacia abajo sin cambiar de página.<br><br>**Escenario 03:** Given el usuario necesita más detalles, When llega al final de la FAQ, Then observa un botón para contactar al equipo por soporte móvil. | Medium | EP01 |
-| **US43** | Visualización de Planes y Membresías Móviles | Como visitante, deseo comparar planes corporativos mediante tarjetas deslizables en mi smartphone. | **Escenario 01:** Given el usuario busca planes en la landing, When entra a la sección de membresías, Then visualiza las alternativas estructuradas en tarjetas.<br><br>**Escenario 02:** Given el usuario revisa las funciones del plan, When desliza lateralmente, Then puede comparar precios y características.<br><br>**Escenario 03:** Given el usuario escoge un plan, When presiona "Seleccionar Plan", Then se abre el flujo móvil de registro o contacto comercial. | Medium | EP01 |
+Cada historia mantiene su identificador y su prioridad original de referencia. Se corrigen las asociaciones semánticas US15–EP06, US22–EP09, US25/US26–EP11, US27–EP06, US28–EP12 y US36–EP04. Los escenarios describen comportamiento observable en presente. El estado es una anotación de trazabilidad del incremento TB2 y no sustituye las evidencias de pruebas. «Verificado» se refiere al recorrido reportado por el equipo; los criterios negativos y variantes no probados quedan diferenciados. Las historias originales y sus formulaciones pueden consultarse en el [informe anterior al refinamiento](https://github.com/NexoraPe-1ACC0238-2620-4945/report/blob/88c696041219533f1af20387bfdcefabfed84adc/upc-pre-202601-1acc0238-4945-NexoraPe-report-tb2.md).
 
-* Technical Stories
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US01 | visitante | Medium | EP01 |
 
-| Story ID | Título | Descripción | Criterios de Aceptación | Priority |
-| :---: | :--- | :--- | :--- | :---: |
-| **TS01** | Arquitectura Modular y Capas DDD en Android | Como desarrollador, deseo estructurar la aplicación móvil en módulos `business` (Domain/Application) y `app` (Presentation/Infrastructure) para desacoplar la lógica de negocio de Android y Jetpack Compose. | **Escenario 01:** Given el módulo `business` compilado en Kotlin/JVM, When se ejecutan las pruebas unitarias, Then no existen dependencias hacia clases de `android.*` ni de transporte HTTP. | High |
-| **TS02** | Autenticación JWT, Sesiones Revocables y Almacenamiento Cifrado | Como desarrollador, deseo implementar sesiones persistidas con JWT firmado en el backend y almacenamiento cifrado con AES-GCM / Android Keystore en el cliente móvil para proteger la identidad y el aislamiento multi-empresa. | **Escenario 01:** Given un token JWT válido almacenado en `EncryptedSessionStore`, When el servidor revoca la sesión o responde `401 Unauthorized`, Then la app invalida la sesión local y redirige al inicio de sesión. | High |
-| **TS03** | API RESTful de Incidentes, Asignaciones y Notificaciones | Como desarrollador, deseo implementar los endpoints REST en Spring Boot con validación de DTOs, aislamiento por `companyId`, control de roles (`WORKER`/`EMPLOYER`) y documentación OpenAPI/Swagger para soportar el flujo completo de incidentes. | **Escenario 01:** Given una petición autenticada contra `/api/v1/incidents` o `/api/v1/assignments`, When cumple las reglas de rol y empresa, Then persiste en MySQL y retorna el código HTTP y esquema JSON definidos en el contrato. | High |
-| **TS04** | Despliegue Continuo en Nube (Backend en Render y Landing Page HTTPS) | Como desarrollador, deseo configurar el despliegue público del backend Spring Boot en Render conectado a MySQL y publicar la Landing Page responsiva vía HTTPS para garantizar disponibilidad en validación. | **Escenario 01:** Given los servicios desplegados en producción, When se consulta `/swagger-ui/index.html` y la URL de la landing, Then ambos responden correctamente bajo HTTPS. | High |
-| **TS05** | Soporte de Internacionalización (`i18n`) y Accesibilidad (`a11y`) | Como desarrollador, deseo externalizar las cadenas de texto en inglés (`en_US`) y español (`es_419`) e incorporar atributos semánticos de accesibilidad en la app Android y la Landing Page. | **Escenario 01:** Given el cambio de idioma del dispositivo o selector de idioma, When se renderizan las vistas principales, Then los textos, etiquetas y descripciones de accesibilidad se adaptan sin truncamientos. | Medium |
+**Title:** Navegación responsiva de la Landing Page
 
-* Spike Stories
+**Description:** Como visitante, deseo navegar por la propuesta de valor desde mi dispositivo para conocer SafeWork.
 
-| Spike ID | Título | Descripción | Entregable / Criterio de Resolución | Priority |
-| :---: | :--- | :--- | :--- | :---: |
-| **SP01** | Investigación de Captura Puntual de Ubicación con Android `LocationManager` | Como desarrollador, deseo evaluar la API nativa `LocationManager` y el manejo de permisos en tiempo de ejecución (`ACCESS_FINE_LOCATION` / `ACCESS_COARSE_LOCATION`) sin dependencias propietarias de Google Play Services para garantizar compatibilidad en dispositivos Android. | **Criterio:** Prototipo técnico validado en dispositivo físico con manejo de permiso concedido, GPS desactivado y respaldo de entrada textual manual. | High |
-| **SP02** | Investigación de Cifrado Local con Jetpack Security (`EncryptedSharedPreferences` / Keystore) | Como desarrollador, deseo analizar las mejores prácticas de cifrado simétrico AES-256 GCM respaldado por Android Keystore para almacenar de forma segura el token de sesión JWT vinculado al entorno de API. | **Criterio:** Implementación de `EncryptedSessionStore` verificada mediante pruebas automatizadas y reinicio de proceso en dispositivo físico. | High |
+**Acceptance Criteria**
 
-### 2.4.3. Impact Mapping
+* **Scenario 01:** Dado que el visitante accede desde un teléfono, cuando consulta las secciones informativas, entonces el contenido se adapta al ancho disponible.
+* **Scenario 02:** Dado que consulta desde escritorio, cuando cambia el tamaño de la ventana, entonces las secciones siguen siendo accesibles.
 
-### 2.4.4. Impact Mapping
+**Trazabilidad TB2:** Evidencia web por comprobar.
 
-El *Impact Mapping* alinea los objetivos de negocio de SafeWork con los actores clave, los impactos esperados en su comportamiento y los entregables funcionales de la solución. Se elaboraron los mapas en Canva Whiteboard (**[Ver Impact Mapping en Canva Whiteboard](https://www.canva.com/)**):
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US02 | visitante | Medium | EP01 |
 
-* **Objetivo (Goal):** Reducir en al menos un 40 % el tiempo de registro y atención de incidentes laborales mediante trazabilidad digital móvil en empresas industriales, logísticas y de construcción.
-* **Actores (Actors):** Trabajadores operativos (`WORKER`), Personal de Seguridad y Salud en el Trabajo / Empleadores (`EMPLOYER`) y Administradores de organización (`ADMIN`).
-* **Impactos (Impacts):**
-  * *En Trabajadores:* Reportar incidentes y condiciones inseguras en menos de 2 minutos desde el lugar del evento y dar seguimiento transparente al estado de su caso.
-  * *En Personal SST:* Recibir alertas inmediatas, asumir responsabilidad sobre casos abiertos y documentar su avance hasta el cierre sin pérdida de evidencia.
-* **Entregables (Deliverables):** Aplicación móvil nativa en Android (autenticación segura, reporte con ubicación, consulta de estados, autoasignación, cierre y notificaciones) y Landing Page informativa responsiva.
+**Title:** Visualización de beneficios móviles
 
-**Impact Map Segmento 1:** **Personal encargado de la tramitación de accidentes e incidentes laborales**  
-![imgs](assets/Cap-2/ImpactMapSeg1.png)
+**Description:** Como visitante, deseo conocer las capacidades de la solución para evaluar su utilidad.
 
-**Impact Map Segmento 2:** **Trabajadores afectados por accidentes o incidentes laborales**  
-![imgs](assets/Cap-2/ImpactMapSeg2.png)
+**Acceptance Criteria**
 
-### 2.4.5. Product Backlog
+* **Scenario 01:** Dado que consulta las funcionalidades, cuando revisa los beneficios, entonces identifica reporte, seguimiento y gestión de incidentes.
+* **Scenario 02:** Dado que busca información sobre alertas, cuando consulta la propuesta, entonces distingue notificaciones in-app de capacidades futuras.
 
-Se utilizó la escala Fibonacci (1, 2, 3, 5, 8) para la estimación de esfuerzo de las historias de usuario, historias técnicas y spikes priorizados en el tablero de gestión del equipo (**[Ver tablero del Product Backlog en Trello](https://trello.com/)** — *insertar enlace público y captura del tablero*). En total, el Product Backlog consolidado suma **155 Story Points** distribuidos en tres sprints incrementales:
+**Trazabilidad TB2:** Evidencia web por comprobar.
 
-| #Orden | Story ID | Título | Descripción | Story Points | Sprint |
-| :---: | :---: | :--- | :--- | :---: | :---: |
-| 1 | **US01** | Navegación Intuitiva en Landing Movilizada | Como visitante, deseo que la landing page sea 100 % responsiva con menús táctiles para conocer la app. | 3 | Sprint 1 |
-| 2 | **US02** | Visualización de Beneficios Móviles | Como visitante, deseo ver cómo la app agiliza el reporte en campo para conocer su valor. | 2 | Sprint 1 |
-| 3 | **US31** | Adaptabilidad en Pantallas Móviles (Landing) | Como visitante, deseo que la landing page responda de forma fluida a distintos tamaños de smartphone o tablet. | 3 | Sprint 1 |
-| 4 | **US41** | Botones de Acción (CTA) Móviles | Como visitante de la landing page, deseo botones de acción adaptados al toque digital para interactuar fácilmente. | 2 | Sprint 1 |
-| 5 | **TS01** | Arquitectura Modular y Capas DDD en Android | Como desarrollador, deseo estructurar la app móvil en módulos `business` y `app` desacoplados. | 5 | Sprint 1 |
-| 6 | **SP02** | Investigación de Cifrado Local con Keystore | Como desarrollador, deseo validar el almacenamiento seguro AES-GCM para tokens JWT en Android. | 3 | Sprint 1 |
-| 7 | **TS02** | Autenticación JWT y Sesiones Revocables | Como desarrollador, deseo implementar sesiones persistidas con JWT firmado y cifrado local en Android. | 8 | Sprint 1 |
-| 8 | **US04** | Registro de Usuario en App | Como usuario nuevo, deseo registrarme desde la app mediante invitación corporativa para crear mi cuenta. | 5 | Sprint 1 |
-| 9 | **US05** | Iniciar Sesión Seguro | Como usuario, deseo iniciar sesión con mis credenciales para acceder a mi panel según mi rol. | 5 | Sprint 1 |
-| 10 | **US06** | Selección y Gestión de Rol | Como usuario, deseo que la aplicación adapte sus vistas y permisos según mi rol (`WORKER` o `EMPLOYER`). | 5 | Sprint 1 |
-| 11 | **US08** | Validación de Contraseña Segura | Como usuario, deseo que la app valide que mi clave cumple requisitos de seguridad al registrarme. | 3 | Sprint 1 |
-| 12 | **US19** | Edición de Perfil desde el Teléfono | Como usuario, deseo consultar y editar mis datos de contacto directamente en la app. | 3 | Sprint 1 |
-| 13 | **SP01** | Investigación de Ubicación con `LocationManager` | Como desarrollador, deseo validar la captura puntual de coordenadas GPS y permisos en Android. | 3 | Sprint 1 |
-| 14 | **TS03** | API RESTful de Incidentes y Asignaciones | Como desarrollador, deseo implementar los endpoints REST en Spring Boot con aislamiento por empresa y OpenAPI. | 8 | Sprint 1 |
-| 15 | **US09** | Reporte In-Situ con Ubicación GPS o Manual | Como trabajador, deseo registrar incidentes desde mi smartphone usando ubicación GPS o textual manual. | 8 | Sprint 1 |
-| 16 | **US10** | Reporte Rápido de Incidente Menor | Como trabajador, deseo reportar un incidente mediante un formulario corto y guiado de pocos toques. | 5 | Sprint 1 |
-| 17 | **US36** | Validación de Campos en Registro de Incidente | Como trabajador, deseo que la app valide los campos obligatorios antes de enviar un reporte. | 3 | Sprint 1 |
-| 18 | **US15** | Visualización del Estado en Tiempo Real | Como trabajador, deseo consultar el estado de mis reportes dentro de la app para conocer su avance. | 3 | Sprint 1 |
-| 19 | **US27** | Vista Detallada de Incidente Móvil | Como personal SST o trabajador, deseo ver todos los detalles del incidente en una vista optimizada para móvil. | 3 | Sprint 1 |
-| 20 | **US12** | Revisión de Reportes para SST | Como personal SST, deseo ver la lista de reportes de mi organización en mi smartphone para actuar rápido. | 5 | Sprint 2 |
-| 21 | **US13** | Asignación de Responsables en Móvil | Como personal SST, deseo autoasignarme un caso abierto desde la app para asumir su atención. | 5 | Sprint 2 |
-| 22 | **US14** | Actualización Táctil de Estado | Como personal SST, deseo iniciar y cerrar un incidente (`ASSIGNED` → `IN_PROGRESS` → `CLOSED`) desde la app. | 5 | Sprint 2 |
-| 23 | **US21** | Notificaciones por Cambio de Estado | Como usuario, deseo recibir notificaciones in-app cuando se registre o actualice el estado de un caso. | 5 | Sprint 2 |
-| 24 | **US38** | Notificación por Asignación de Caso | Como personal SST, deseo visualizar alertas sobre asignaciones y actualizaciones de incidentes. | 3 | Sprint 2 |
-| 25 | **US03** | Testimonios en Pantalla Móvil (Landing) | Como visitante, deseo leer testimonios formateados para pantallas pequeñas para ganar confianza. | 2 | Sprint 2 |
-| 26 | **US42** | Sección FAQ Desplegable en Landing | Como visitante, deseo consultar preguntas frecuentes en formato acordeón en la landing page. | 3 | Sprint 2 |
-| 27 | **US43** | Visualización de Planes en Landing | Como visitante, deseo comparar planes corporativos en la landing page. | 3 | Sprint 2 |
-| 28 | **TS04** | Despliegue Continuo en Nube (Render y Landing) | Como desarrollador, deseo desplegar el backend en Render con MySQL y la Landing Page vía HTTPS. | 5 | Sprint 2 |
-| 29 | **TS05** | Internacionalización (`i18n`) y Accesibilidad (`a11y`) | Como desarrollador, deseo soportar `en_US` y `es_419` junto con etiquetas de accesibilidad en app y landing. | 5 | Sprint 2 |
-| 30 | **US16** | Historial Personal de Reportes | Como trabajador, deseo consultar el historial cronológico de mis reportes con filtros por estado. | 3 | Sprint 3 |
-| 31 | **US35** | Buscador y Filtros Táctiles de Reportes | Como personal SST, deseo buscar y filtrar reportes por palabras clave o estado en la app. | 5 | Sprint 3 |
-| 32 | **US39** | Filtro Rápido por Estado (Pestañas) | Como personal SST, deseo filtrar la lista de reportes mediante pestañas (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`). | 3 | Sprint 3 |
-| 33 | **US24** | Captura y Adjunto Multimedia en Nube | Como trabajador, deseo adjuntar evidencia fotográfica directamente desde la cámara del dispositivo. | 8 | Sprint 3 |
-| 34 | **US23** | Adjuntar Documentos Técnicos (SST) | Como personal SST, deseo adjuntar informes PDF o evidencias documentales al cierre del caso. | 5 | Sprint 3 |
-| 35 | **US28** | Tarjetas de Métricas Rápidas en App | Como personal SST o administrador, deseo visualizar indicadores resumen (KPIs) de incidentes en pantalla. | 5 | Sprint 3 |
-| 36 | **US40** | Registro de Auditoría de Acciones | Como administrador, deseo consultar el historial auditado de acciones críticas realizadas en la plataforma. | 5 | Sprint 3 |
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US03 | visitante | Medium | EP01 |
 
-*(Nota: Las historias complementarias de biometría `US07`, chatbot `US18`, cambio de contraseña in-app `US30` y modo offline con sincronización diferida `US29` quedan planificadas en el Product Backlog como evolución futura posterior al MVP).*
+**Title:** Testimonios en Landing Page
 
+**Description:** Como visitante, deseo consultar testimonios de usuarios para conocer experiencias de uso.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que existen testimonios autorizados, cuando consulta la sección correspondiente, entonces puede leer cada opinión.
+* **Scenario 02:** Dado que no se dispone de testimonios autorizados, cuando consulta la página, entonces no se presentan testimonios ficticios como reales.
+
+**Trazabilidad TB2:** No acreditado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US04 | usuario nuevo | High | EP02 |
+
+**Title:** Registro de usuario
+
+**Description:** Como usuario nuevo, deseo registrarme con mis datos personales sin invitación corporativa para crear mi cuenta y acceder con mis credenciales.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que una persona no tiene cuenta, cuando proporciona datos válidos y únicos, entonces el sistema registra la cuenta sin asignarle privilegios por selección pública.
+* **Scenario 02:** Dado un correo registrado o datos inválidos, cuando solicita el registro, entonces el sistema rechaza la solicitud sin crear una cuenta duplicada.
+
+**Trazabilidad TB2:** Verificado: registro válido; casos negativos con evidencia técnica por revisar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US05 | usuario registrado | High | EP02 |
+
+**Title:** Inicio de sesión con credenciales
+
+**Description:** Como usuario registrado, deseo autenticarme con mis credenciales para acceder a las funciones autorizadas.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un usuario registrado, cuando presenta credenciales correctas, entonces obtiene una sesión autenticada.
+* **Scenario 02:** Dadas credenciales incorrectas, cuando solicita acceso, entonces el sistema rechaza la autenticación. La biometría original queda fuera del alcance acreditado.
+
+**Trazabilidad TB2:** Verificado: acceso con credenciales.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US06 | usuario registrado | High | EP02 |
+
+**Title:** Incorporación y roles por empresa
+
+**Description:** Como usuario registrado, deseo crear una empresa o solicitar membresía para acceder a las funciones de mi organización según permisos.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un usuario sin empresa, cuando crea una organización válida, entonces obtiene la pertenencia y el rol de empleador correspondiente.
+* **Scenario 02:** Dado un trabajador que solicita incorporarse a una empresa, cuando un empleador autorizado aprueba la solicitud, entonces se habilita su membresía operativa; mientras está pendiente no obtiene acceso a los datos de la empresa.
+
+**Trazabilidad TB2:** Verificado: creación, solicitud, aprobación y miembros.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US07 | usuario registrado | High | EP03 |
+
+**Title:** Recuperación de contraseña
+
+**Description:** Como usuario registrado, deseo solicitar un código temporal de recuperación para restablecer mi acceso.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que el usuario solicita recuperar su contraseña y el correo está configurado, cuando recibe un código vigente y presenta una nueva contraseña válida, entonces puede restablecerla.
+* **Scenario 02:** Dado un código vencido o inválido, cuando intenta restablecer la contraseña, entonces el sistema rechaza la operación.
+
+**Trazabilidad TB2:** Código implementado; entrega SMTP sin validar en producción.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US08 | usuario | High | EP02 |
+
+**Title:** Validación de contraseña
+
+**Description:** Como usuario, deseo establecer una contraseña que satisfaga las reglas para proteger mi cuenta.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una contraseña que no satisface las reglas del servicio, cuando solicita registro o cambio de contraseña, entonces la operación se rechaza.
+* **Scenario 02:** Dada una contraseña válida y los demás datos correctos, cuando se procesa la solicitud, entonces el sistema permite la operación.
+
+**Trazabilidad TB2:** Parcial: reglas técnicas; no se verificó cada mensaje de interfaz.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US09 | trabajador | High | EP04 |
+
+**Title:** Reporte in situ con ubicación
+
+**Description:** Como trabajador, deseo reportar un incidente con título, descripción y ubicación manual o GPS para comunicar el hecho a mi organización.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un miembro activo, cuando registra los tres campos obligatorios válidos, entonces se crea un incidente de su empresa en OPEN.
+* **Scenario 02:** Dada una ubicación no disponible por GPS, cuando proporciona una referencia textual válida, entonces puede registrar el reporte; sin ubicación válida, el registro se rechaza.
+
+**Trazabilidad TB2:** Verificado: reporte; GPS y alternativas requieren evidencia específica.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US10 | trabajador | High | EP04 |
+
+**Title:** Reporte sin evidencia obligatoria
+
+**Description:** Como trabajador, deseo comunicar una condición insegura sin tener que adjuntar un archivo para registrar el caso sin demoras innecesarias.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un reporte válido sin evidencia, cuando el trabajador lo envía, entonces el incidente se registra.
+* **Scenario 02:** Dado un formulario incompleto, cuando solicita su registro, entonces el sistema rechaza el reporte inválido.
+
+**Trazabilidad TB2:** Verificado: registro; criterios negativos por acreditar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US11 | trabajador | Medium | EP04 |
+
+**Title:** Referencia de ubicación
+
+**Description:** Como trabajador, deseo registrar una referencia textual de ubicación para identificar el lugar del incidente.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una referencia válida, cuando registra el incidente, entonces el servicio conserva el texto de ubicación.
+* **Scenario 02:** Dada una ubicación vacía, cuando intenta registrar el incidente, entonces se rechaza la solicitud. No se exige un mapa interactivo ni enlace externo automático.
+
+**Trazabilidad TB2:** Parcial: ubicación textual; mapa externo no acreditado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US12 | empleador | High | EP05 |
+
+**Title:** Consulta de reportes de la empresa
+
+**Description:** Como empleador, deseo consultar los incidentes de mi organización para coordinar su atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un empleador autenticado con empresa, cuando solicita sus reportes, entonces recibe los incidentes autorizados de la organización.
+* **Scenario 02:** Dado un incidente de otra empresa, cuando intenta consultarlo, entonces no obtiene acceso a sus datos.
+
+**Trazabilidad TB2:** Verificado en recorrido principal; aislamiento con evidencia técnica.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US13 | empleador | High | EP05 |
+
+**Title:** Asignación y reasignación de responsable
+
+**Description:** Como empleador, deseo delegar la atención a un miembro activo, incluido yo mismo si corresponde para identificar al responsable de un caso.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente OPEN, cuando asigna un miembro activo autorizado, entonces el caso pasa a ASSIGNED y queda constancia de la asignación.
+* **Scenario 02:** Dado un incidente ASSIGNED o IN_PROGRESS, cuando selecciona otro miembro activo autorizado, entonces el caso retorna a ASSIGNED y conserva su historial; si está cerrado, se rechaza el cambio.
+
+**Trazabilidad TB2:** Verificado: asignación y reasignación.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US14 | responsable y empleador | High | EP05 |
+
+**Title:** Atención, resolución y revisión
+
+**Description:** Como responsable y empleador, deseo registrar los avances y revisar la resolución antes del cierre para documentar las acciones correctivas.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente ASSIGNED, cuando el responsable inicia atención y posteriormente presenta una resolución válida, entonces los estados pasan a IN_PROGRESS y PENDING_REVIEW.
+* **Scenario 02:** Dada una resolución pendiente, cuando el empleador aprueba, entonces pasa a CLOSED; cuando devuelve con motivo, entonces regresa a IN_PROGRESS.
+
+**Trazabilidad TB2:** Verificado: inicio, resolución, devolución y cierre.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US15 | trabajador | High | EP06 |
+
+**Title:** Consulta de estado del reporte
+
+**Description:** Como trabajador, deseo consultar el estado y responsable de mi caso para conocer su progreso.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un reporte propio accesible, cuando el usuario consulta el detalle, entonces identifica el estado actual y su responsable si existe.
+* **Scenario 02:** Dado un caso no autorizado, cuando intenta consultar su detalle, entonces no obtiene acceso.
+
+**Trazabilidad TB2:** Verificado dentro del recorrido; no se afirma actualización por streaming.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US16 | trabajador | Medium | EP06 |
+
+**Title:** Historial personal de reportes
+
+**Description:** Como trabajador, deseo consultar los reportes vinculados a mi participación para revisar casos anteriores.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que existen incidentes autorizados, cuando consulta su lista, entonces puede revisar los casos disponibles.
+* **Scenario 02:** Dado que no existen casos autorizados, cuando consulta la lista, entonces no se muestran datos de otros usuarios no autorizados.
+
+**Trazabilidad TB2:** Parcial: listado y detalle; filtros y orden cronológico específicos por comprobar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US17 | usuario | Low | EP07 |
+
+**Title:** Preguntas frecuentes en la aplicación
+
+**Description:** Como usuario, deseo consultar respuestas a dudas frecuentes para resolver consultas comunes.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un conjunto de preguntas frecuentes, cuando selecciona un tema, entonces obtiene su respuesta.
+* **Scenario 02:** Dado un tema inexistente, cuando consulta, entonces puede identificar una alternativa de ayuda.
+
+**Trazabilidad TB2:** Propuesta no acreditada dentro de las apps.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US18 | usuario | Low | EP07 |
+
+**Title:** Asistente de consultas SST
+
+**Description:** Como usuario, deseo formular consultas a un asistente para recibir orientación complementaria.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una consulta válida, cuando se envía al asistente, entonces recibe una respuesta orientativa con sus limitaciones.
+* **Scenario 02:** Dada una consulta fuera de alcance, cuando se procesa, entonces se informa que debe consultar al responsable correspondiente.
+
+**Trazabilidad TB2:** Propuesta futura; chatbot/IA no acreditado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US19 | usuario | Medium | EP08 |
+
+**Title:** Edición de perfil
+
+**Description:** Como usuario, deseo actualizar los datos permitidos de mi perfil para mantener información de contacto vigente.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un usuario autenticado, cuando modifica datos válidos de su perfil, entonces se guardan los cambios.
+* **Scenario 02:** Dado que los datos se guardaron, cuando consulta nuevamente el perfil, entonces obtiene la información actualizada.
+
+**Trazabilidad TB2:** Verificado: edición de perfil.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US20 | usuario | Medium | EP08 |
+
+**Title:** Foto de perfil
+
+**Description:** Como usuario, deseo asociar una imagen a mi perfil para personalizar mi cuenta.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un archivo de imagen admitido, cuando lo carga, entonces se asocia a su perfil.
+* **Scenario 02:** Dado un archivo no admitido, cuando intenta cargarlo, entonces se rechaza.
+
+**Trazabilidad TB2:** Propuesta no acreditada.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US21 | trabajador | High | EP09 |
+
+**Title:** Notificaciones de cambios de estado
+
+**Description:** Como trabajador, deseo recibir avisos de actualizaciones relevantes para conocer el avance de mis casos.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un cambio de estado que genera una notificación para el trabajador, cuando consulta sus avisos, entonces encuentra la notificación correspondiente.
+* **Scenario 02:** Dada una notificación dirigida a otro usuario, cuando consulta sus avisos, entonces no obtiene la notificación ajena. La entrega push en segundo plano requiere configuración externa.
+
+**Trazabilidad TB2:** Verificado in-app; push sin validar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US22 | usuario | Medium | EP09 |
+
+**Title:** Consulta y lectura de notificaciones in-app
+
+**Description:** Como usuario, deseo consultar y marcar como leídos los avisos de mi cuenta para distinguir novedades pendientes.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una notificación propia no leída, cuando la marca como leída, entonces se registra su lectura.
+* **Scenario 02:** Dada una notificación marcada, cuando vuelve a consultar tras iniciar sesión, entonces conserva su estado de lectura.
+
+**Trazabilidad TB2:** Verificado: lectura y persistencia.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US23 | participante autorizado | Medium | EP10 |
+
+**Title:** Adjuntar y descargar evidencia documental
+
+**Description:** Como participante autorizado, deseo asociar un archivo PDF o imagen al incidente para aportar información de respaldo.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente accesible y un archivo JPEG, PNG o PDF de hasta 5 MB, cuando lo adjunta conforme a permisos, entonces se vincula al caso y puede descargarse.
+* **Scenario 02:** Dado un archivo de tamaño o tipo no permitido, cuando solicita la carga, entonces se rechaza sin adjuntar el archivo inválido.
+
+**Trazabilidad TB2:** Verificado: carga y descarga fotográfica; PDF y límites requieren evidencia técnica.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US24 | trabajador | High | EP10 |
+
+**Title:** Adjunto de evidencia fotográfica
+
+**Description:** Como trabajador, deseo adjuntar una fotografía al reporte para respaldar los hechos descritos.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente registrado y accesible, cuando se adjunta una imagen válida dentro del límite, entonces queda disponible como evidencia.
+* **Scenario 02:** Dado que el caso admite un único archivo, cuando se intenta adjuntar una segunda evidencia, entonces la operación se rige por la regla de evidencia única; no se acredita galería múltiple.
+
+**Trazabilidad TB2:** Verificado: adjunto y descarga de una imagen.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US25 | reportante, responsable o empleador | Medium | EP11 |
+
+**Title:** Comentarios en el incidente
+
+**Description:** Como reportante, responsable o empleador, deseo registrar comentarios asociados al caso para coordinar la atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un participante autorizado, cuando registra un comentario válido, entonces queda registrado con actor y fecha.
+* **Scenario 02:** Dado un usuario sin autorización sobre el caso, cuando intenta comentar, entonces se rechaza la acción.
+
+**Trazabilidad TB2:** Verificado: comentarios.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US26 | participante autorizado | Medium | EP11 |
+
+**Title:** Historial de actividad del caso
+
+**Description:** Como participante autorizado, deseo consultar las acciones registradas para reconstruir la evolución del incidente.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un caso con acciones registradas, cuando consulta el historial, entonces puede identificar los eventos, actores y fechas disponibles.
+* **Scenario 02:** Dado que el responsable cambia, cuando consulta el historial, entonces puede revisar las actividades previas y el cambio registrado.
+
+**Trazabilidad TB2:** Verificado: historial; formato gráfico original no exigido.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US27 | trabajador o empleador | High | EP06 |
+
+**Title:** Detalle del incidente
+
+**Description:** Como trabajador o empleador, deseo consultar los datos de un caso accesible para comprender el reporte y su atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente autorizado, cuando consulta su detalle, entonces obtiene título, descripción, ubicación, estado y datos de asignación disponibles.
+* **Scenario 02:** Dado un incidente no autorizado, cuando solicita el detalle, entonces el servicio no revela sus datos.
+
+**Trazabilidad TB2:** Verificado dentro del recorrido; otros criterios por revisar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US28 | empleador | Medium | EP12 |
+
+**Title:** Métricas de incidentes por estado
+
+**Description:** Como empleador, deseo consultar conteos y porcentajes de los casos de mi empresa para tener una visión resumida del seguimiento.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un conjunto de incidentes de la empresa, cuando consulta las métricas, entonces recibe conteos y porcentajes por estado.
+* **Scenario 02:** Dadas incidencias de otra organización, cuando solicita las métricas, entonces no se incluyen esos registros.
+
+**Trazabilidad TB2:** Parcial: endpoint de analítica básica; filtros avanzados no acreditados.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US29 | usuario | Medium | EP13 |
+
+**Title:** Protección de datos y almacenamiento local
+
+**Description:** Como usuario, deseo proteger los datos de mi sesión para reducir el riesgo de acceso no autorizado.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una sesión autenticada, cuando se persiste localmente, entonces sus credenciales de sesión utilizan el mecanismo de almacenamiento seguro del cliente.
+* **Scenario 02:** Dado que la sesión deja de ser válida, cuando se solicita un recurso protegido, entonces el backend rechaza la petición. No se acredita cifrado offline de reportes.
+
+**Trazabilidad TB2:** Parcial: sesión segura; offline de reportes no acreditado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US30 | usuario autenticado | Medium | EP02 |
+
+**Title:** Cambio de contraseña
+
+**Description:** Como usuario autenticado, deseo cambiar mi contraseña para mantener el control de mi cuenta.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un usuario autenticado con contraseña actual correcta y una nueva válida, cuando solicita el cambio, entonces se actualiza la contraseña.
+* **Scenario 02:** Dado el cambio completado, cuando autentica nuevamente con la nueva contraseña, entonces puede acceder; las credenciales anteriores ya no permiten iniciar sesión.
+
+**Trazabilidad TB2:** Verificado: cambio y nuevo inicio de sesión.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US31 | visitante | Medium | EP01 |
+
+**Title:** Adaptabilidad de Landing Page
+
+**Description:** Como visitante, deseo consultar el sitio desde distintos tamaños de pantalla para acceder a su información.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un dispositivo móvil, cuando consulta la página, entonces el contenido se organiza para el ancho disponible.
+* **Scenario 02:** Dado un navegador de escritorio, cuando consulta las mismas secciones, entonces puede acceder a su contenido.
+
+**Trazabilidad TB2:** Evidencia web por comprobar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US32 | usuario | Medium | EP08 |
+
+**Title:** Actualización de departamento
+
+**Description:** Como usuario, deseo actualizar mi área de trabajo para mantener mi información laboral.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que existe un catálogo de áreas, cuando registra una opción válida, entonces se conserva su departamento.
+* **Scenario 02:** Dada una opción no válida, cuando intenta guardarla, entonces se rechaza.
+
+**Trazabilidad TB2:** Propuesta no acreditada.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US33 | usuario | Medium | EP02 |
+
+**Title:** Bloqueo de sesión por inactividad
+
+**Description:** Como usuario, deseo restringir el uso de mi sesión inactiva para evitar accesos no autorizados.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una sesión inactiva durante el plazo definido, cuando vuelve a usarla, entonces se exige autenticar nuevamente.
+* **Scenario 02:** Dadas credenciales válidas, cuando vuelve a autenticarse, entonces obtiene una sesión válida.
+
+**Trazabilidad TB2:** Propuesta: no se acredita bloqueo por 15 minutos; sesiones revocables sí existen.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US34 | trabajador | Medium | EP04 |
+
+**Title:** Confirmación del reporte
+
+**Description:** Como trabajador, deseo conocer si mi reporte fue registrado para evitar incertidumbre y duplicación.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un reporte válido, cuando se registra, entonces el servicio devuelve el incidente creado con su identificador.
+* **Scenario 02:** Dado un registro rechazado, cuando se procesa el error, entonces no se comunica un registro exitoso inexistente.
+
+**Trazabilidad TB2:** Parcial: registro confirmado; comprobante o modal exacto no acreditado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US35 | empleador | Medium | EP05 |
+
+**Title:** Búsqueda y filtros de incidentes
+
+**Description:** Como empleador, deseo localizar reportes según criterios pertinentes para organizar la atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un listado de casos autorizados, cuando aplica un criterio de búsqueda, entonces obtiene los casos coincidentes.
+* **Scenario 02:** Dado un criterio sin coincidencias, cuando consulta, entonces se obtiene un resultado vacío.
+
+**Trazabilidad TB2:** Criterios de búsqueda específicos por acreditar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US36 | trabajador | High | EP04 |
+
+**Title:** Validación de campos del incidente
+
+**Description:** Como trabajador, deseo registrar información suficiente en cada caso para evitar reportes incompletos.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un incidente sin título, descripción o ubicación, cuando solicita registro, entonces el backend rechaza los datos incompletos.
+* **Scenario 02:** Dado un reporte con campos válidos dentro de los límites, cuando solicita registro, entonces el incidente se crea.
+
+**Trazabilidad TB2:** Implementación técnica; registro válido verificado.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US37 | usuario | Low | EP07 |
+
+**Title:** Búsqueda de preguntas frecuentes
+
+**Description:** Como usuario, deseo localizar temas de ayuda por palabras clave para encontrar orientación.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un catálogo de FAQ, cuando consulta una palabra clave, entonces recibe las coincidencias.
+* **Scenario 02:** Dada una búsqueda sin coincidencias, cuando se procesa, entonces se informa que no existen resultados.
+
+**Trazabilidad TB2:** Propuesta no acreditada.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US38 | responsable | High | EP09 |
+
+**Title:** Notificación de asignación
+
+**Description:** Como responsable, deseo enterarme de los incidentes que me asignan para iniciar su atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una asignación válida, cuando el responsable consulta sus avisos, entonces puede identificar la notificación correspondiente.
+* **Scenario 02:** Dada una reasignación, cuando se generan los avisos, entonces los destinatarios se determinan según las reglas del flujo. El push en segundo plano depende de Firebase.
+
+**Trazabilidad TB2:** Verificado en flujo in-app; push sin validar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US39 | empleador | High | EP05 |
+
+**Title:** Filtro por estado
+
+**Description:** Como empleador, deseo identificar casos en una etapa de atención para priorizar su gestión.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un conjunto de incidentes autorizados, cuando selecciona un estado, entonces los resultados corresponden al estado consultado.
+* **Scenario 02:** Dado un cambio de filtro, cuando consulta nuevamente, entonces obtiene los casos de la nueva etapa, incluidos PENDING_REVIEW y CLOSED si corresponde.
+
+**Trazabilidad TB2:** Filtros específicos por acreditar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US40 | empleador | High | EP13 |
+
+**Title:** Trazabilidad de acciones del incidente
+
+**Description:** Como empleador, deseo consultar actividades de un incidente de mi organización para revisar su atención.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dada una acción del flujo colaborativo, cuando se procesa correctamente, entonces se registra el evento correspondiente con actor, detalles y fecha.
+* **Scenario 02:** Dado un incidente accesible, cuando consulta sus actividades, entonces puede reconstruir los cambios registrados; no se afirma un log cifrado global con ID del dispositivo.
+
+**Trazabilidad TB2:** Verificado: historial de incidente; auditoría global original no acreditada.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US41 | visitante | Medium | EP01 |
+
+**Title:** Acciones de contacto o acceso desde Landing Page
+
+**Description:** Como visitante, deseo encontrar el mecanismo de contacto o acceso al producto para obtener información de SafeWork.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que consulta la página, cuando utiliza una acción de contacto o acceso disponible, entonces llega al destino publicado correspondiente.
+* **Scenario 02:** Dado que no existe una publicación en una tienda, cuando consulta la página, entonces no se promete una descarga de tienda inexistente.
+
+**Trazabilidad TB2:** Evidencia web por comprobar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US42 | visitante | Medium | EP01 |
+
+**Title:** FAQ de Landing Page
+
+**Description:** Como visitante, deseo consultar preguntas frecuentes para conocer la propuesta sin asistencia.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado que existe una pregunta frecuente publicada, cuando la selecciona, entonces puede consultar su respuesta.
+* **Scenario 02:** Dado que necesita más información, cuando consulta los datos de contacto, entonces obtiene el canal publicado.
+
+**Trazabilidad TB2:** Evidencia web por comprobar.
+
+| Story ID | User | Priority | Epic |
+| :--- | :--- | :--- | :--- |
+| US43 | visitante | Medium | EP01 |
+
+**Title:** Planes de servicio de Landing Page
+
+**Description:** Como visitante, deseo conocer las opciones comerciales propuestas para evaluar una futura adopción.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dadas opciones comerciales publicadas, cuando las consulta, entonces identifica sus características y condiciones.
+* **Scenario 02:** Dado que los planes pertenecen al modelo propuesto, cuando los revisa, entonces no se confunden con suscripciones activas ni pagos implementados.
+
+**Trazabilidad TB2:** Propuesta comercial; ejecución web por comprobar.
+
+**Technical Stories**
+
+Las historias técnicas describen capacidades que sustentan los productos y que no constituyen una interacción directa del usuario final.
+
+| Story ID | User | Priority |
+| :--- | :--- | :--- |
+| TS01 | Developer | High |
+
+**Title:** Arquitectura modular Android
+
+**Description:** Como Developer, deseo desacoplar los módulos business y app para mantener lógica comprobable.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado el código de business, cuando se compila y ejecutan sus pruebas, entonces el módulo no requiere dependencias android.*.
+* **Scenario 02:** Dado un cliente Flutter, cuando consume el contrato REST, entonces no necesita ejecutar código del cliente nativo.
+
+| Story ID | User | Priority |
+| :--- | :--- | :--- |
+| TS02 | Developer | High |
+
+**Title:** Autenticación JWT y sesiones revocables
+
+**Description:** Como Developer, deseo proteger la sesión y el acceso por empresa para controlar identidad y permisos.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un JWT válido y una sesión vigente, cuando se solicita una operación autorizada, entonces se procesa.
+* **Scenario 02:** Dada una sesión revocada o credencial inválida, cuando se solicita una operación protegida, entonces el servicio rechaza el acceso.
+
+| Story ID | User | Priority |
+| :--- | :--- | :--- |
+| TS03 | Developer | High |
+
+**Title:** API REST de incidentes y asignaciones
+
+**Description:** Como Developer, deseo exponer operaciones REST documentadas con OpenAPI para integrar clientes móviles con reglas comunes.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un POST válido a /api/v1/incidents, cuando un miembro autorizado lo ejecuta, entonces se crea un incidente y se devuelve el recurso correspondiente.
+* **Scenario 02:** Dada una transición inválida o acción no autorizada, cuando se solicita, entonces la API rechaza la operación sin realizar el cambio.
+
+| Story ID | User | Priority |
+| :--- | :--- | :--- |
+| TS04 | Developer | High |
+
+**Title:** Despliegue en la nube
+
+**Description:** Como Developer, deseo publicar el backend y la Landing Page mediante HTTPS para permitir el acceso de los clientes y visitantes.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un backend desplegado, cuando se consulta /health y /v3/api-docs, entonces responde UP y entrega el documento OpenAPI.
+* **Scenario 02:** Dada una nueva versión, cuando se despliega el commit seleccionado, entonces se verifica la salud y la compatibilidad del esquema sin exponer secretos.
+
+| Story ID | User | Priority |
+| :--- | :--- | :--- |
+| TS05 | Developer | Medium |
+
+**Title:** Internacionalización y accesibilidad
+
+**Description:** Como Developer, deseo considerar en_US y es_419 y accesibilidad para facilitar uso inclusivo.
+
+**Acceptance Criteria**
+
+* **Scenario 01:** Dado un producto que soporta ambos idiomas, cuando cambia la configuración, entonces los textos compatibles se muestran en el idioma seleccionado.
+* **Scenario 02:** Dada una vista principal, cuando se usa un servicio de accesibilidad, entonces sus controles tienen etiquetas comprensibles; estos criterios deben comprobarse por producto.
+
+**Spike Stories**
+
+Los siguientes spikes conservan los objetivos de investigación técnica iniciales. No se inventan prototipos, reuniones ni tiempos de investigación no registrados.
+
+| Spike ID | User | Priority |
+| :--- | :--- | :--- |
+| SP01 | Developer | High |
+
+**Title:** Investigación de captura de ubicación
+
+**Description:** Como Developer, deseo evaluar LocationManager y permisos de ubicación para reducir incertidumbre técnica.
+
+**Criterio de resolución:** Documentar opciones, comportamiento con permisos concedidos o denegados y alternativa textual; vincular el código del cliente y las pruebas disponibles.
+
+| Spike ID | User | Priority |
+| :--- | :--- | :--- |
+| SP02 | Developer | High |
+
+**Title:** Investigación de almacenamiento seguro
+
+**Description:** Como Developer, deseo evaluar Android Keystore y mecanismos de cifrado de sesión para reducir incertidumbre técnica.
+
+**Criterio de resolución:** Documentar alternativas, decisión, código de almacenamiento de sesión y evidencia tras reiniciar el proceso; distinguir Flutter del cliente nativo.
+
+### 2.4.2. Impact Mapping
+
+El Impact Mapping vincula los objetivos de negocio de Lean UX con Carla Méndez (personal SST) y José Ramírez (trabajador). Las metas son objetivos propuestos para la validación TB2 o para un futuro piloto, según se indica; no representan resultados alcanzados. La descripción de las historias remite a los identificadores y formulaciones de 2.4.1.
+
+| Business Goal (SMART) | Actor (User Persona) | Impact (cambio esperado) | Deliverables | User Stories |
+| :--- | :--- | :--- | :--- | :--- |
+| G01: Durante las sesiones de validación TB2, lograr que al menos el 80 % de participantes asignados registre un incidente válido en menos de dos minutos sin asistencia (H01). | José Ramírez | Reportar con datos completos desde su móvil, en vez de depender únicamente de medios informales. | Formulario, ubicación, evidencia opcional y confirmación. | US09, US10, US11, US23, US24, US34, US36. |
+| G02: Durante las sesiones TB2, lograr que al menos el 80 % de parejas de prueba complete la incorporación a una empresa sin asistencia (H02). | Carla Méndez y José Ramírez | Solicitar y aprobar la pertenencia a la organización con responsabilidades diferenciadas. | Registro, autenticación y administración de membresías. | US04, US05, US06, US08. |
+| G03: Al finalizar las pruebas del ciclo completo TB2, lograr que el 100 % de casos seleccionados para esa prueba conserve un historial reconstruible (H03). | Carla Méndez y José Ramírez como responsable | Asignar, registrar avances, presentar una resolución y revisarla antes del cierre. | Gestión colaborativa, comentarios, resolución, revisión e historial. | US12, US13, US14, US25, US26, US27, US40. |
+| G04: Durante la validación TB2, lograr que al menos el 80 % de participantes identifique una notificación pertinente, consulte el estado y la marque como leída sin asistencia (H04). | Carla Méndez y José Ramírez | Consultar los avisos del caso y distinguir novedades pendientes. | Centro de notificaciones in-app, detalle e historial. | US15, US21, US22, US26, US38. |
+| G05: En un futuro piloto de seis meses, evaluar una reducción de al menos 40 % en tiempo de registro frente a una línea base manual y una retención superior al 70 % de las organizaciones incorporadas. | Carla Méndez y José Ramírez | Mantener el uso de SafeWork para registro y seguimiento. | Landing Page, incorporación de empresas y recorridos operativos. | US01, US02, US04, US06, US09, US15, US41. |
+
+**Impact Map Segmento 1: Personal encargado de la tramitación de accidentes e incidentes laborales**
+
+![Impact Map de diseño inicial - segmento SST](assets/Cap-2/ImpactMapSeg1.png)
+
+**Impact Map Segmento 2: Trabajadores afectados por accidentes o incidentes laborales**
+
+![Impact Map de diseño inicial - segmento trabajador](assets/Cap-2/ImpactMapSeg2.png)
+
+Las imágenes corresponden a los artefactos iniciales del equipo; la matriz anterior documenta el refinamiento del alcance móvil y la relación con las historias. Para acreditar el artefacto final, se debe trasladar el refinamiento a los mapas de UXPressia y exportar sus capturas actualizadas. Los indicadores se medirán en la validación del capítulo IV, sin convertir resultados funcionales en métricas de usabilidad.
+
+### 2.4.3. Product Backlog
+
+El Product Backlog ordena los requisitos por valor para los segmentos objetivo. En la revisión anterior figuraban 43 historias de usuario, pero el backlog no incluía todas. La rama TB2 previa a esta revisión contenía 36 elementos: 29 User Stories, 5 Technical Stories y 2 Spike Stories. La suma comprobada de sus estimaciones es 155 Story Points (80 + 41 + 34). Se incorporan las 14 User Stories faltantes para asegurar la trazabilidad completa. Se conserva la estimación histórica de cada elemento previamente incluido y se diferencia el refinamiento propuesto de las estimaciones efectivamente acordadas durante el curso.
+
+El orden siguiente prioriza el núcleo del negocio (reporte, atención, seguimiento y evidencia) por encima de las dependencias técnicas y de autenticación. No implica que se implemente sin dichas dependencias. La Landing Page se contempla desde el primer sprint de construcción. La columna Sprint (plan histórico) mantiene los valores existentes; la expresión «No consignado» identifica los ítems que no aparecían en la tabla anterior. El capítulo IV debe acreditar la distribución efectivamente ejecutada por hito y no atribuir retrospectivamente estimaciones a sprints ya realizados.
+
+| # Orden | User Story ID | Título | Story Points | Sprint (plan histórico) | Trazabilidad del incremento TB2 |
+| :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | US09 | Reporte in situ con ubicación | 8 | Sprint 1 | Verificado: reporte; GPS y alternativas requieren evidencia específica |
+| 2 | US10 | Reporte sin evidencia obligatoria | 5 | Sprint 1 | Verificado: registro; criterios negativos por acreditar |
+| 3 | US12 | Consulta de reportes de la empresa | 5 | Sprint 2 | Verificado en recorrido principal; aislamiento con evidencia técnica |
+| 4 | US13 | Asignación y reasignación de responsable | 5 | Sprint 2 | Verificado: asignación y reasignación |
+| 5 | US14 | Atención, resolución y revisión | 5 | Sprint 2 | Verificado: inicio, resolución, devolución y cierre |
+| 6 | US15 | Consulta de estado del reporte | 3 | Sprint 1 | Verificado dentro del recorrido; no se afirma actualización por streaming |
+| 7 | US27 | Detalle del incidente | 3 | Sprint 1 | Verificado dentro del recorrido; otros criterios por revisar |
+| 8 | US36 | Validación de campos del incidente | 3 | Sprint 1 | Implementación técnica; registro válido verificado |
+| 9 | US24 | Adjunto de evidencia fotográfica | 8 | Sprint 3 | Verificado: adjunto y descarga de una imagen |
+| 10 | US23 | Adjuntar y descargar evidencia documental | 5 | Sprint 3 | Verificado: carga y descarga fotográfica; PDF y límites requieren evidencia técnica |
+| 11 | US25 | Comentarios en el incidente | 5 (propuesta) | No consignado | Verificado: comentarios |
+| 12 | US26 | Historial de actividad del caso | 5 (propuesta) | No consignado | Verificado: historial; formato gráfico original no exigido |
+| 13 | US22 | Consulta y lectura de notificaciones in-app | 3 (propuesta) | No consignado | Verificado: lectura y persistencia |
+| 14 | US21 | Notificaciones de cambios de estado | 5 | Sprint 2 | Verificado in-app; push sin validar |
+| 15 | US38 | Notificación de asignación | 3 | Sprint 2 | Verificado en flujo in-app; push sin validar |
+| 16 | US40 | Trazabilidad de acciones del incidente | 5 | Sprint 3 | Verificado: historial de incidente; auditoría global original no acreditada |
+| 17 | US06 | Incorporación y roles por empresa | 5 | Sprint 1 | Verificado: creación, solicitud, aprobación y miembros |
+| 18 | US04 | Registro de usuario | 5 | Sprint 1 | Verificado: registro válido; casos negativos con evidencia técnica por revisar |
+| 19 | US05 | Inicio de sesión con credenciales | 5 | Sprint 1 | Verificado: acceso con credenciales |
+| 20 | US08 | Validación de contraseña | 3 | Sprint 1 | Parcial: reglas técnicas; no se verificó cada mensaje de interfaz |
+| 21 | US01 | Navegación responsiva de la Landing Page | 3 | Sprint 1 | Evidencia web por comprobar |
+| 22 | US02 | Visualización de beneficios móviles | 2 | Sprint 1 | Evidencia web por comprobar |
+| 23 | US31 | Adaptabilidad de Landing Page | 3 | Sprint 1 | Evidencia web por comprobar |
+| 24 | US41 | Acciones de contacto o acceso desde Landing Page | 2 | Sprint 1 | Evidencia web por comprobar |
+| 25 | US42 | FAQ de Landing Page | 3 | Sprint 2 | Evidencia web por comprobar |
+| 26 | US03 | Testimonios en Landing Page | 2 | Sprint 2 | No acreditado |
+| 27 | US43 | Planes de servicio de Landing Page | 3 | Sprint 2 | Propuesta comercial; ejecución web por comprobar |
+| 28 | US16 | Historial personal de reportes | 3 | Sprint 3 | Parcial: listado y detalle; filtros y orden cronológico específicos por comprobar |
+| 29 | US11 | Referencia de ubicación | 3 (propuesta) | No consignado | Parcial: ubicación textual; mapa externo no acreditado |
+| 30 | US34 | Confirmación del reporte | 3 (propuesta) | No consignado | Parcial: registro confirmado; comprobante o modal exacto no acreditado |
+| 31 | US19 | Edición de perfil | 3 | Sprint 1 | Verificado: edición de perfil |
+| 32 | US30 | Cambio de contraseña | 3 (propuesta) | No consignado | Verificado: cambio y nuevo inicio de sesión |
+| 33 | US28 | Métricas de incidentes por estado | 5 | Sprint 3 | Parcial: endpoint de analítica básica; filtros avanzados no acreditados |
+| 34 | US35 | Búsqueda y filtros de incidentes | 5 | Sprint 3 | Criterios de búsqueda específicos por acreditar |
+| 35 | US39 | Filtro por estado | 3 | Sprint 3 | Filtros específicos por acreditar |
+| 36 | TS03 | API REST de incidentes y asignaciones | 8 | Sprint 1 | API y flujo operativo verificados |
+| 37 | TS02 | Autenticación JWT y sesiones revocables | 8 | Sprint 1 | Código y sesión; seguridad específica por acreditar |
+| 38 | TS01 | Arquitectura modular Android | 5 | Sprint 1 | Código y compilación verificados |
+| 39 | TS04 | Despliegue en la nube | 5 | Sprint 2 | Backend desplegado; Landing Page y automatización por acreditar |
+| 40 | SP01 | Investigación de captura de ubicación | 3 | Sprint 1 | Código de ubicación disponible; evidencia de investigación por completar |
+| 41 | SP02 | Investigación de almacenamiento seguro | 3 | Sprint 1 | Almacenamiento de sesión disponible; evidencia de investigación por completar |
+| 42 | US07 | Recuperación de contraseña | 5 (propuesta) | No consignado | Código implementado; entrega SMTP sin validar en producción |
+| 43 | TS05 | Internacionalización y accesibilidad | 5 | Sprint 2 | Cobertura por producto pendiente de verificar |
+| 44 | US29 | Protección de datos y almacenamiento local | 8 (propuesta) | No consignado | Parcial: sesión segura; offline de reportes no acreditado |
+| 45 | US20 | Foto de perfil | 3 (propuesta) | No consignado | Propuesta no acreditada |
+| 46 | US32 | Actualización de departamento | 3 (propuesta) | No consignado | Propuesta no acreditada |
+| 47 | US33 | Bloqueo de sesión por inactividad | 5 (propuesta) | No consignado | Propuesta: no se acredita bloqueo por 15 minutos; sesiones revocables sí existen |
+| 48 | US17 | Preguntas frecuentes en la aplicación | 3 (propuesta) | No consignado | Propuesta no acreditada dentro de las apps |
+| 49 | US37 | Búsqueda de preguntas frecuentes | 3 (propuesta) | No consignado | Propuesta no acreditada |
+| 50 | US18 | Asistente de consultas SST | 8 (propuesta) | No consignado | Propuesta futura; chatbot/IA no acreditado |
+
+**Control cuantitativo del backlog**
+
+| Concepto | Cantidad | Story Points |
+| :--- | :---: | :---: |
+| Historias de usuario originales | 43 | — |
+| Historias técnicas originales | 5 | — |
+| Spike Stories originales | 2 | — |
+| Elementos con estimación histórica registrada | 36 | 155 |
+| User Stories incorporadas que no tenían estimación registrada | 14 | 60 (propuesta de refinamiento) |
+| Total de elementos documentados | 50 | 215 (155 históricos + 60 propuestos) |
+
+Las 14 historias incorporadas son US07, US11, US17, US18, US20, US22, US25, US26, US29, US30, US32, US33, US34 y US37. Las estimaciones indicadas como propuestas son una primera valoración Fibonacci (1, 2, 3, 5, 8) para revisión del equipo, no un registro de una reunión histórica ni un compromiso de implementación. Entre estas historias existen funcionalidades ya implementadas (por ejemplo, US22, US25, US26 y US30), funcionalidades dependientes de configuración externa (US07) y propuestas no acreditadas. El backlog completo distingue estos estados y no declara como finalizada toda la planificación.
+
+**Evidencia del tablero:** el registro anterior remitía a la página general de Trello sin URL específica ni captura del Product Backlog. Debe incorporarse aquí la URL pública del tablero real del equipo (Trello, Jira o YouTrack) y su captura actualizada, una vez comprobadas. La tabla anterior no se presenta como una exportación del tablero ni como evidencia de acuerdos que no se han localizado.
+
+Las 46 comprobaciones de aceptación reportadas por el equipo corresponden a 23 operaciones en cada cliente móvil. Acreditan el alcance funcional probado, no el 100 % de criterios de todas las historias originales. El reporte del Sprint TB2 debe vincular cada resultado con los IDs correspondientes.
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
-##### 2.5.1. EventStorming
+### 2.5.1. EventStorming
 
-Proceso del Design-Level EventStorming:
-* Partimos del Big Picture Event Storming como base exploratoria del dominio de seguridad y salud ocupacional.
-* Ordenamos de manera cronológica los eventos de dominio, tomando en cuenta el *happy path* operativo.
-* Se colocaron dudas y posibles riesgos/extensiones a futuro sobre el dominio en algunas partes del flujo.
+Las figuras de refinamiento se elaboraron a partir de los repositorios y del esquema de datos. Las imágenes nuevas son vistas estáticas de referencia generadas con Graphviz para su inclusión legible en Markdown/PDF; se incluyen las fuentes Structurizr DSL y PlantUML para exportar las versiones formales con las herramientas exigidas por el curso. Las capturas iniciales de las herramientas del equipo se conservan y se identifican como históricas. No se presentan las imágenes de referencia como capturas de una sesión colaborativa.
 
-###### 2.5.1.1. Candidate Context Discovery
+El *Design-Level EventStorming* toma como referencia el Big Picture EventStorming inicial. Se ordenan comandos, eventos, actores, políticas y modelos de lectura de los procesos principales. Los diagramas originales se conservan como evidencia del descubrimiento del dominio; el refinamiento siguiente corresponde al código final.
 
-* Se buscaron eventos importantes que indiquen un cambio de estado o de responsabilidad en el contexto.
-* Se añadieron comandos que desencadenan eventos junto con sus actores principales (`Worker` y `Employer` / `Supervisor`).
-* El equipo añadió *policies* o reglas de negocio que automatizan la ejecución de eventos de dominio.
-* Se añadieron *read models* (vistas de datos) que asisten al usuario en la toma de decisiones y ejecución de comandos.
+#### 2.5.1.1. Candidate Context Discovery
 
 <img width="1238" height="869" alt="Candidate Context Discovery - EventStorming" src="https://github.com/user-attachments/assets/c4346d99-f430-426b-b6ba-c910b5e13c23" />
 
-> **Nota:** En esta etapa exploratoria se eliminó el recorte residual de otro dominio ajeno al proyecto y se conservaron únicamente los flujos pertenecientes a **SafeWork** (gestión de usuarios, incidentes, asignaciones, notificaciones y candidatos futuros como analítica y consultas).
+El análisis identificó candidatos relacionados con identidad, incidentes, asignaciones, notificaciones, analítica y consultas. La implementación consolidó tres Bounded Contexts: **Identity and Access Management**, **Incident Management** y **Notification Management**. Las asignaciones se gestionan dentro de Incident Management; las métricas básicas son una consulta de ese contexto, no un servicio de analítica independiente. Inquiries y analítica avanzada permanecen como propuestas.
 
-* Se identificaron agregados principales (`User`, `Incident`, `Assignment`, `Notification`) y sistemas externos o capacidades futuras (como almacenamiento multimedia en la nube).
+#### 2.5.1.2. Domain Message Flows Modeling
 
-###### 2.5.1.2. Domain Message Flows Modeling
+El modelado de mensajes representa la interacción entre los actores y los contextos. Los comandos se traducen en peticiones REST autorizadas; las transiciones y actividades se persisten en MySQL. Los eventos internos del código incluyen `IncidentCreatedEvent`, `IncidentAssignedEvent`, `IncidentStatusChangedEvent` e `IncidentWorkflowEvent`. No se presupone un broker de mensajes externo.
 
-El modelado de flujo de mensajes del dominio (*Domain Message Flow Modeling*) define la coreografía de comunicación orientada a eventos y comandos entre los **tres Bounded Contexts consolidados** de SafeWork (**Identity and Access Management**, **Incident Management** y **Notification Management**). Muestra la secuencia de interacciones entre Comandos (🟦), Eventos de Dominio (🟧), Actores (👤) y Sistemas (⚙️) para los tres escenarios principales del sistema:
+#### Escenario 1: Reporte In-Situ de Incidente o Accidente
 
----
+#### Descripción del Flujo
 
-###### Escenario 1: Reporte In-Situ de Incidente o Accidente
-Abarca el flujo inicial desde que un trabajador autenticado registra un incidente desde la aplicación móvil Android hasta su creación en el dominio central y la generación de alertas internas.
+1. El trabajador con membresía activa inicia sesión en Android o Flutter y registra título, descripción y ubicación.
+2. El cliente envía `POST /api/v1/incidents`. IAM proporciona la identidad autenticada; el backend vincula el incidente con la empresa y el reportante.
+3. Incident Management crea el incidente en `OPEN`, persiste el registro y produce `IncidentCreatedEvent`.
+4. Si corresponde, el usuario adjunta un archivo permitido al incidente registrado.
+5. Notification Management registra las notificaciones in-app para los destinatarios correspondientes.
 
-###### Descripción del Flujo
-1. **[1. Command] Registrar Incidente:** El **Trabajador** (autenticado vía **Identity and Access Management**) interactúa con la **Mobile Application (Android - Kotlin/Jetpack Compose)** para ingresar título, categoría, nivel de riesgo, descripción y coordenadas GPS/ubicación del evento.
-2. **[2. Command] Crear Incidente (`CreateIncident`):** La **Mobile Application** envía la solicitud estructurada mediante API REST hacia el Bounded Context de gestión de incidentes (**Incident Management**).
-3. **[3. Event] `IncidentCreated`:** **Incident Management** valida las reglas de negocio del agregado `Incident`, persiste el registro en estado `OPEN` dentro de **MySQL** y emite el evento de dominio `IncidentCreatedEvent`.
-4. **[4. Command] Generar Notificación In-App:** El contexto de notificaciones (**Notification Management**) suscribe el evento interno y registra una alerta *in-app* dirigida a los supervisores/empleadores de la organización.
+![Refinamiento: reporte de incidente](assets/Cap-2/TB2/DomainFlow-Report.png)
 
-*(Inserta aquí tu imagen actualizada del flujo del Escenario 1 desde `assets/`)*
-![Domain Message Flow - Escenario 1](assets/Cap-2/DomainMessageFlow-Escenario1.png)
+**Diagrama de diseño inicial:**
 
-###### Justificación Arquitectónica
-* **Aislamiento del Core Domain (`Incident Management`):** Mantiene las reglas de validación, ubicación e integridad del reporte dentro de un límite transaccional claro, sin acoplarlo a la lógica de presentación ni a la gestión de bandejas de alertas.
-* **Desacoplamiento mediante Eventos Internos (`Notification Management`):** Al reaccionar ante `IncidentCreatedEvent`, el módulo de notificaciones registra las alertas *in-app* de manera desacoplada sin comprometer la operación principal de registro del incidente.
+![Domain Message Flow - Escenario 1 (modelado inicial)](assets/Cap-2/DomainMessageFlow-Escenario1.png)
 
----
+#### Justificación Arquitectónica
 
-###### Escenario 2: Asignación de Responsable y Gestión de Tareas de Mitigación
-Representa la reacción operativa ante la llegada de un nuevo reporte, ejecutando la asignación de un responsable SST y el seguimiento de la acción correctiva dentro de **Incident Management**.
+Incident Management centraliza las reglas y la persistencia del reporte. IAM controla identidad y empresa. Notification Management mantiene las alertas sin duplicar las reglas del ciclo de vida del incidente.
 
-###### Descripción del Flujo
-1. **[1. Event] `IncidentCreated`:** El **Supervisor / Employer** visualiza el nuevo incidente pendiente en su panel dentro de **Incident Management**.
-2. **[2. Command] Asignar Responsable (`AssignIncident` / `CreateAssignment`):** El supervisor selecciona un responsable SST, define las acciones de mitigación y establece una fecha límite de atención dentro del agregado `Incident` / `Assignment`.
-3. **[3. Event] `IncidentAssigned`:** **Incident Management** actualiza el estado del incidente (a `ASSIGNED` / `IN_PROGRESS`), guarda la trazabilidad de la asignación en **MySQL** y publica el evento de dominio `IncidentAssignedEvent`.
-4. **[4. Command] Notificar Asignación In-App:** **Notification Management** procesa `IncidentAssignedEvent` y registra una notificación *in-app* en la bandeja del responsable asignado para que inicie la intervención en campo.
+#### Escenario 2: Asignación de Responsable y Gestión de Tareas de Mitigación
 
-*(Inserta aquí tu imagen actualizada del flujo del Escenario 2 desde `assets/`)*
-![Domain Message Flow - Escenario 2](assets/Cap-2/DomainMessageFlow-Escenario2.png)
+#### Descripción del Flujo
 
-###### Justificación Arquitectónica
-* **Cohesión Transaccional (`Incident Management`):** Unificar la gestión de incidentes y sus asignaciones dentro del mismo Bounded Context evita inconsistencias de estado entre un reporte y sus tareas correctivas asociadas.
-* **Trazabilidad Operativa:** Cada delegación queda vinculada directamente al ciclo de vida del incidente y genera notificación inmediata en la aplicación.
+1. El empleador autorizado consulta el incidente abierto y los posibles responsables de la empresa.
+2. Selecciona un miembro activo, incluido él mismo si corresponde, y envía la asignación mediante `POST /api/v1/assignments`.
+3. Incident Management crea la asignación, cambia el estado a `ASSIGNED`, registra la actividad y emite el evento correspondiente.
+4. El responsable inicia la atención mediante `POST /api/v1/incidents/{incidentId}/start`, pasando el caso a `IN_PROGRESS`.
+5. Si es necesario, el empleador reasigna el caso mediante `POST /api/v1/incidents/{incidentId}/reassign`. El incidente vuelve a `ASSIGNED` y queda registrada la modificación.
+6. Notification Management persiste los avisos dirigidos a los participantes correspondientes.
 
----
+![Refinamiento: asignación y atención](assets/Cap-2/TB2/DomainFlow-Assign.png)
 
-###### Escenario 3: Actualización de Estado, Resolución y Cierre del Caso
-Abarca el trabajo del responsable SST al aplicar medidas correctivas, actualizar el avance de la asignación, cerrar el caso e informar la resolución al trabajador reportante.
+**Diagrama de diseño inicial:**
 
-###### Descripción del Flujo
-1. **[1. Command] Completar Asignación (`CompleteAssignment`):** El **Responsable SST** ejecuta las medidas preventivas/correctivas y registra el cumplimiento de la tarea en la **Mobile Application**, enviando la actualización a **Incident Management**.
-2. **[2. Command] Resolver y Cerrar Incidente (`CloseIncident`):** Tras verificar que las acciones de mitigación fueron completadas, el supervisor ejecuta el comando de cierre sobre el agregado `Incident`.
-3. **[3. Event] `IncidentClosed`:** **Incident Management** valida las invariantes de transición de estado (`OPEN` → `IN_PROGRESS` → `CLOSED`), persiste el cierre definitivo con marca temporal y emite `IncidentClosedEvent`.
-4. **[4. Command] Notificar Cierre In-App:** **Notification Management** consume `IncidentClosedEvent` y registra una notificación *in-app* para informar al **Trabajador** reportante que su incidente fue atendido y cerrado.
+![Domain Message Flow - Escenario 2 (modelado inicial)](assets/Cap-2/DomainMessageFlow-Escenario2.png)
 
-*(Inserta aquí tu imagen actualizada del flujo del Escenario 3 desde `assets/`)*
-![Domain Message Flow - Escenario 3](assets/Cap-2/DomainMessageFlow-Escenario3.png)
+#### Justificación Arquitectónica
 
-###### Justificación Arquitectónica
-* **Trazabilidad y Transparencia con el Trabajador:** La emisión explícita de `IncidentClosedEvent` garantiza que el trabajador reciba confirmación del cierre de su reporte dentro de la app, eliminando la incertidumbre operativa.
-* **Integridad del Ciclo de Vida:** Ningún incidente puede pasar a estado `CLOSED` sin cumplir las reglas de negocio y validaciones de estado definidas en el dominio de **Incident Management**.
+Incident y Assignment pertenecen al mismo contexto, evitando que la asignación y el estado se gestionen como procesos autónomos inconsistentes. El modelo final no dispone de un sistema independiente de SLA, fechas límite o planes de acción estructurados; la resolución y los comentarios documentan la atención.
 
----
+#### Escenario 3: Actualización de Estado, Resolución y Cierre del Caso
 
-###### 2.5.1.3. Bounded Context Canvases
+#### Descripción del Flujo
 
-Durante el análisis estratégico inicial se elaboraron los *Bounded Context Canvases* para delimitar responsabilidades, lenguaje ubicuo, comandos y eventos de dominio de cada contexto candidato identificado en el *EventStorming* (*IAM*, *Incident*, *Assignment*, *Analytics* e *Inquiries*):
+1. El responsable de un incidente `IN_PROGRESS` registra el trabajo realizado y presenta una resolución mediante `POST /api/v1/incidents/{incidentId}/resolution`.
+2. El incidente pasa a `PENDING_REVIEW`; se registra la actividad correspondiente.
+3. El empleador revisa la resolución. Si es satisfactoria, utiliza `POST /api/v1/incidents/{incidentId}/close`; si requiere cambios, utiliza `POST /api/v1/incidents/{incidentId}/return` con un motivo.
+4. La aprobación completa la asignación y deja el incidente en `CLOSED`. La devolución lo regresa a `IN_PROGRESS`.
+5. Los participantes autorizados pueden consultar el historial y las notificaciones asociadas.
 
-*(Conserva aquí tus imágenes actuales de los Bounded Context Canvases desde `assets/` o tus enlaces de GitHub)*
+![Ciclo de vida de Incident](assets/Cap-2/TB2/DomainFlow-State.png)
+
+**Diagrama de diseño inicial:**
+
+![Domain Message Flow - Escenario 3 (modelado inicial)](assets/Cap-2/DomainMessageFlow-Escenario3.png)
+
+#### Justificación Arquitectónica
+
+La revisión separa la ejecución del trabajo de la aprobación del cierre. El dominio exige el estado `PENDING_REVIEW` para cerrar, y la capa de aplicación verifica identidad y permisos. El historial permite consultar resoluciones, devoluciones y demás acciones registradas sin depender de una conversación externa.
+
+#### 2.5.1.3. Bounded Context Canvases
+
+Los siguientes canvases se conservan como evidencia del diseño exploratorio, no como una afirmación de que los cinco candidatos se desplegaron por separado.
+
 ![Bounded Context Canvas - IAM](assets/Cap-2/BCC-IAM.png)
 ![Bounded Context Canvas - Incident](assets/Cap-2/BCC-Incident.png)
 ![Bounded Context Canvas - Assignment](assets/Cap-2/BCC-Assignment.png)
 ![Bounded Context Canvas - Analytics](assets/Cap-2/BCC-Analytics.png)
 ![Bounded Context Canvas - Inquiries](assets/Cap-2/BCC-Inquiries.png)
 
-> **Nota de Refinamiento Arquitectónico:** Tras completar los *Bounded Context Canvases* exploratorios y avanzar hacia el diseño táctico (detallado en la sección **2.6. Tactical-Level DDD**), el equipo consolidó el alcance implementado en **tres Bounded Contexts cohesivos**:
-> 1. **Identity and Access Management (IAM):** Integra autenticación (JWT), autorización por roles (`WORKER`, `EMPLOYER`, `ADMIN`), aislamiento multi-empresa (`companyId`) y gestión de perfiles de usuario (absorbiendo *Profile*).
-> 2. **Incident Management:** Unifica el registro de incidentes y la gestión/seguimiento de asignaciones correctivas dentro de un mismo límite transaccional (absorbiendo *Assignment*).
-> 3. **Notification Management:** Centraliza la generación, consulta y marcado de lectura de notificaciones *in-app* frente a eventos de dominio de los contextos anteriores.
->
-> Los contextos exploratorios de *Analytics* (analítica avanzada) e *Inquiries* (asistente de consultas) quedaron definidos como evoluciones futuras fuera del incremento actual.
+| Canvas consolidado | Tipo de subdominio | Responsabilidades y límites | Entradas / salidas principales |
+| :--- | :--- | :--- | :--- |
+| Identity and Access Management | Generic | Registro, autenticación, perfiles, empresas, membresías, sesiones y seguridad de cuenta. | Credenciales y solicitudes autorizadas; identidad, rol, empresa y estado de acceso. |
+| Incident Management | Core | Registro, asignación, evidencia, comentarios, resolución, revisión, historial y consulta de métricas básicas por estado. | Reportes y comandos autorizados; cambios de estado, actividades y eventos de incidentes. |
+| Notification Management | Supporting | Generación y consulta de notificaciones, marcado de lectura y preparación de entrega push. | Eventos internos; notificaciones persistidas destinadas al usuario correspondiente. |
 
----
+### 2.5.2. Context Mapping
 
-##### 2.5.2. Context Mapping
+IAM proporciona la identidad y el acceso a los contextos operativos. Incident Management contiene el ciclo de atención y produce los eventos que utiliza Notification Management para generar avisos. Se trata de límites lógicos de un backend modular, no de microservicios desplegados independientemente.
 
-El mapa de contexto (*Context Map*) representa las relaciones de integración y dependencia entre los **tres Bounded Contexts** implementados en **SafeWork**:
+![Context Map — TB2](assets/Cap-2/TB2/ContextMap.png)
 
-*(Inserta aquí tu imagen del Context Map actualizado con los 3 Bounded Contexts desde `assets/`)*
-![Context Map - SafeWork](assets/Cap-2/Context-Map.png)
+Se evaluó conservar Assignment como contexto separado o integrarlo en Incident Management. La segunda opción refleja el código final: una asignación pertenece a un incidente y sus cambios se coordinan con las transiciones. Se conserva Notification Management como contexto de soporte para avisos persistidos; Analytics se limita a una consulta de Incident Management, e Inquiries permanece como candidato. El patrón de integración utiliza contratos de identidad y autorización compartidos y eventos internos del dominio. Los términos *Open Host Service*, *Published Language* y *Customer-Supplier* describen relaciones de diseño; no implican que exista una API de IAM desplegada aparte o una plataforma de mensajería externa.
 
-Las relaciones estratégicas establecidas entre contextos siguen los siguientes patrones DDD:
-* **Identity and Access Management → Incident Management & Notification Management (*Open Host Service / Published Language* + *Customer-Supplier*):** IAM expone los contratos estándar de identidad y autorización (tokens JWT con `userId`, `companyId` y `roles`) consumidos por los contextos operativos para validar permisos y garantizar el aislamiento de datos por empresa.
-* **Incident Management → Notification Management (*Domain Events / Published Language*):** *Incident Management* actúa como proveedor (*Upstream*) publicando eventos de dominio (`IncidentCreatedEvent`, `IncidentAssignedEvent`, `IncidentClosedEvent`), mientras que *Notification Management* actúa como consumidor (*Downstream*) traduciendo dichos eventos en notificaciones *in-app* persistidas para los usuarios involucrados.
+![Context Map - diseño anterior](assets/Cap-2/Context-Map.png)
 
----
+### 2.5.3. Software Architecture
 
-##### 2.5.3. Software Architecture
+#### 2.5.3.1. Software Architecture Context Level Diagrams
 
-###### 2.5.3.1. Software Architecture Context Level Diagrams
+El sistema SafeWork apoya a trabajadores y empleadores de empresas que requieren reportar, asignar, atender y revisar incidentes laborales. La Landing Page presenta el producto. Los dos clientes móviles ofrecen acceso al mismo conjunto de servicios de negocio.
 
-El diagrama de contexto (C4 - Nivel 1) muestra a los dos actores principales —**Trabajador (`Worker`)** y **Empleador / Supervisor (`Employer`)**— interactuando con el sistema **SafeWork** para reportar incidentes en campo, asignar acciones correctivas y dar seguimiento a su resolución dentro de su organización.
+![C4 — Contexto del sistema](assets/Cap-2/TB2/C4-Context.png)
 
-*(Conserva aquí tu imagen del C4 Context Diagram desde `assets/`)*
-![C4 Context Diagram](assets/Cap-2/C4-Context.png)
+![C4 Context Diagram - diseño inicial](assets/Cap-2/C4-Context.png)
 
-###### 2.5.3.2. Software Architecture Container Level Diagrams
+#### 2.5.3.2. Software Architecture Container Level Diagrams
 
-El diagrama de contenedores (C4 - Nivel 2) descompone **SafeWork** en sus unidades ejecutables y de almacenamiento reales:
-* **Landing Page (HTML / CSS / JavaScript):** Sitio web informativo y de captación que presenta la propuesta de valor de SafeWork y redirige a la descarga/acceso de la aplicación.
-* **Mobile Application (Android Nativo - Kotlin / Jetpack Compose):** Aplicación móvil utilizada por trabajadores y supervisores para autenticarse, registrar incidentes con geolocalización, gestionar asignaciones y consultar notificaciones *in-app*. Se comunica directamente vía HTTPS/JSON con la API Backend.
-* **Backend API (Java / Spring Boot):** Servicio monolítico modular organizado bajo DDD y Arquitectura Hexagonal que implementa los tres *Bounded Contexts* (*IAM*, *Incident Management*, *Notification Management*), expone endpoints REST seguros con JWT y ejecuta la lógica de negocio.
-* **Relational Database (MySQL):** Base de datos relacional encargada de persistir usuarios, empresas, incidentes, asignaciones y notificaciones *in-app*.
+| Contenedor | Tecnología | Responsabilidad |
+| :--- | :--- | :--- |
+| Landing Page | HTML, CSS y JavaScript | Presentación de la propuesta de valor. |
+| Android nativo | Kotlin, Jetpack Compose, OkHttp y Gson | Interfaz móvil Android y consumo del backend. |
+| Flutter | Dart, Flutter y cliente HTTP | Segundo cliente móvil; ejecución validada en Android. |
+| Backend API | Java 25, Spring Boot, Spring Security, JPA/Hibernate | Aplicación modular con IAM, Incident Management y Notification Management; API REST y reglas de acceso. |
+| Base de datos | MySQL 8.4 en Aiven | Persistencia relacional de datos del negocio, evidencia, actividades y notificaciones. |
 
-*(Reemplaza el antiguo `Container.jpg` con el diagrama actualizado que muestra Kotlin/Jetpack Compose y MySQL, sin Angular ni Notification Gateway externo)*
-![C4 Container Diagram](assets/Cap-2/C4-Container.jpg)
+![C4 — Contenedores de SafeWork](assets/Cap-2/TB2/C4-Container.png)
 
-###### 2.5.3.3. Software Architecture Deployment Diagrams
+![C4 Container Diagram - diseño inicial](assets/Cap-2/C4-Container.jpg)
 
-El diagrama de despliegue detalla la infraestructura utilizada para ejecutar y distribuir los componentes de **SafeWork**:
-* **Dispositivo Móvil Android (Android OS):** Ejecuta el paquete APK de la aplicación nativa construida en Kotlin y Jetpack Compose, consumiendo los servicios REST mediante conexión segura HTTPS.
-* **Servidor de Aplicación Cloud (Render):** Aloja el contenedor del servicio **Backend API (Spring Boot)**, gestionando las peticiones concurrentes, la autenticación JWT y la orquestación de los módulos de dominio.
-* **Servidor de Base de Datos Relacional (MySQL):** Instancia gestionada de **MySQL** conectada de forma segura al servicio Spring Boot mediante JDBC/JPA para la persistencia transaccional de los datos.
-* **Alojamiento Web Estático (GitHub Pages / Vercel / Netlify):** Sirve la **Landing Page** pública del producto.
+#### 2.5.3.3. Software Architecture Deployment Diagrams
 
-*(Reemplaza el antiguo `Deployment.png` con el diagrama actualizado donde la base de datos figure como MySQL)*
-![Deployment Diagram](assets/Cap-2/C4-Deployment.png)
+El backend se ejecuta como un servicio Docker en Render, con perfil `prod`, comunicación HTTPS y acceso a MySQL gestionado en Aiven. Los APK debug de Android y Flutter se instalaron en un dispositivo Android para pruebas. El backend utiliza configuración de base de datos mediante variables de entorno y TLS. La versión verificada emplea `DDL_AUTO=validate` y `MIGRATIONS_ENABLED=false`; la actualización de esquema se realizó de forma controlada debido a la ausencia de historial Flyway en producción. No se incluyen credenciales.
+
+![C4 — Despliegue de SafeWork](assets/Cap-2/TB2/C4-Deployment.png)
+
+**API pública:** [SafeWork Backend](https://safework-backend-q6id.onrender.com/). **Verificación:** [`/health`](https://safework-backend-q6id.onrender.com/health) y [Swagger UI](https://safework-backend-q6id.onrender.com/swagger-ui/index.html). La ejecución comprobada el 28 de noviembre de 2026 devolvió `UP` y HTTP 200 para OpenAPI. No se afirma disponibilidad permanente ni publicación en Google Play.
+
+![Deployment Diagram - diseño inicial](assets/Cap-2/C4-Deployment.png)
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
-El diseño táctico materializa el *Ubiquitous Language* y las reglas de negocio del dominio dentro de una arquitectura hexagonal (*Ports & Adapters*) modular en el backend (**Spring Boot / Java**) y el módulo de dominio/datos de la aplicación móvil (**Android Nativo - Kotlin / Jetpack Compose**), garantizando que el núcleo de negocio permanezca libre de acoplamientos tecnológicos.
+El diseño táctico se organiza de acuerdo con las cuatro capas exigidas por el enunciado: Domain, Interface, Application e Infrastructure. Se documentan los tres Bounded Contexts implementados en el backend (`iam`, `incidentmanagement`, `notificationmanagement`) y sus correspondencias en Android y Flutter. Assignment forma parte de Incident Management; la consulta básica de analítica pertenece a ese mismo contexto e Inquiries se mantiene como candidato de evolución. Los modelos iniciales de Assignment, Analytics e Inquiries permanecen en los canvases de la sección 2.5.1.3 y en el historial Git del informe; no se describen como servicios autónomos desplegados. El backend utiliza JPA en entidades del dominio, por lo que no se afirma independencia completa de dependencias tecnológicas. Los clientes móviles son consumidores del servicio y no contienen una copia local de la base transaccional de incidentes.
 
-En correspondencia con los **cinco Bounded Contexts** modelados en los *Bounded Context Canvases* de la sección **2.5**, la arquitectura táctica se estructura de la siguiente manera:
-
-| Bounded Context | Rol en el Dominio | Responsabilidad Principal | Persistencia |
-| :--- | :--- | :--- | :--- |
-| **Identity and Access Management (IAM)** | Generic Subdomain | Autenticación mediante tokens JWT, control de acceso basado en roles (`WORKER`, `EMPLOYER`, `ADMIN`), aislamiento multi-empresa y gestión de perfiles. | MySQL |
-| **Incident Management** | Core Domain | Registro de incidentes/accidentes en campo con geolocalización, categorización de riesgo y gestión del ciclo de vida operativo (`OPEN` → `IN_PROGRESS` → `CLOSED`). | MySQL |
-| **Assignment Management** | Core Domain | Asignación de responsables SST a incidentes reportados, planificación de acciones correctivas, seguimiento de plazos y registro de resolución. | MySQL |
-| **Analytics Management** | Supporting Subdomain | Consolidación de métricas operativas de seguridad, indicadores KPI por empresa/área y evolución de tiempos de atención de incidentes. | MySQL |
-| **Inquiries Management** | Supporting Subdomain | Gestión de consultas normativas/operativas de seguridad y salud en el trabajo (SST) y orientación rápida para trabajadores y supervisores. | MySQL |
-
----
+Las vistas estáticas del diseño TB2 se construyeron a partir del código y el esquema de referencia previo a V8 con los cambios de reconciliación verificados. Los archivos PlantUML y Structurizr DSL acompañan a las figuras para su reproducción formal. Las relaciones físicas de base de datos se diferencian de las asociaciones lógicas por identificador. Las figuras de clases muestran las declaraciones explícitas principales; no enumeran todos los getters, setters o constructores generados por Lombok ni todas las clases de transferencia.
 
 ### 2.6.1. Bounded Context: Identity and Access Management (IAM)
 
-#### 2.6.1.1. Ubiquitous Language
-* **User:** Actor registrado en la plataforma perteneciente a una empresa específica, con credenciales de acceso, perfil básico y uno o más roles asignados.
-* **Company / Organization:** Entidad corporativa que delimita el aislamiento lógico de datos (`companyId`) para trabajadores y empleadores.
-* **Role:** Perfil de autorización que restringe las operaciones permitidas (`WORKER` para reporte y consulta en campo, `EMPLOYER` / `ADMIN` para supervisión y gestión).
-* **Authentication Session (JWT):** Credencial digital firmada que encapsula la identidad del usuario (`userId`, `companyId`, `roles`) para validar peticiones REST sin estado.
+**Clasificación:** Generic Subdomain.
 
-#### 2.6.1.2. Domain Model Elements (Tactical Patterns)
-* **Aggregate Root:** `User`
-  * **Identidad:** `UserId` (`Long`)
-  * **Atributos y Value Objects:** `EmailAddress`, `HashedPassword`, `FullName`, `PhoneNumber`, `CompanyId`, `SecurityVersion`, `ActiveStatus`
-  * **Comportamientos de Dominio:** `assignRole(Role)`, `updateProfile(FullName, PhoneNumber)`, `incrementSecurityVersion()`, `deactivate()`
-* **Entities & Value Objects:**
-  * `Company` (`CompanyId`, `CompanyName`, `Ruc`, `ActiveStatus`)
-  * `Role` (`RoleId`, `RoleName` — enum: `ROLE_WORKER`, `ROLE_EMPLOYER`, `ROLE_ADMIN`)
-  * `Invitation` (`InvitationToken`, `CompanyId`, `AssignedRole`, `ExpiresAt`, `Used`)
-* **Domain Services:**
-  * `AuthenticationDomainService`: Verifica credenciales, valida vigencia de cuenta/empresa y coordina la emisión de tokens JWT.
-  * `UserRegistrationService`: Valida invitaciones corporativas o alta inicial de organización evitando duplicidad de correos electrónicos.
-* **Repositories (Outbound Ports):**
-  * `UserRepository`: `findByEmail(EmailAddress)`, `findById(UserId)`, `existsByEmail(EmailAddress)`, `save(User)`
-  * `CompanyRepository`: `findById(CompanyId)`, `save(Company)`
-* **Domain Events:**
-  * `UserRegisteredEvent`, `UserProfileUpdatedEvent`
+#### 2.6.1.1. Domain Layer
 
-#### 2.6.1.3. Bounded Context Component Diagram
-![IAM Component Diagram](assets/Cap-2/BCC-IAM.png)
+| Clase / elemento | Propósito | Atributos explícitos principales | Métodos explícitos principales |
+| :--- | :--- | :--- | :--- |
+| User | Identidad, perfil, pertenencia, roles y versión de seguridad | `-company: Company`<br>`-fullName: String`<br>`-emailAddress: EmailAddress`<br>`-passwordHash: String`<br>`-roles: Set<Role>`<br>`-phoneNumber: String`<br>`-enabled: boolean`<br>`-securityVersion: long`<br>`-membershipActive: boolean`<br>`-profilePictureUrl: String`<br>`-emailVerifiedAt: Instant` | `+addRole(Role role): User`<br>`+addRoles(List<Role> roles): User`<br>`+setFullName(String fullName): void`<br>`+setRoles(Set<Role> roles): void`<br>`+setCompany(Company company): void`<br>`+setMembershipActive(boolean active): void`<br>`+invalidateSessions(): void`<br>`+setEnabled(boolean enabled): void`<br>`+getCompanyId(): Long`<br>`+getEmail(): String` |
+| Company | Organización y estado de acceso | `-name: String`<br>`-active: boolean`<br>`-registrationCode: RegistrationCode` | `+getRegistrationCode(): String` |
+| Role | Rol de autorización persistido | `-id: Long`<br>`-name: Roles` | `+getStringName(): String` |
+| Roles | Valores WORKER y EMPLOYER | `<<enumeration>>`<br>`WORKER`<br>`EMPLOYER` | — (accesores/constructores según código) |
+| MembershipRequest | Solicitud de ingreso y decisión | `-id: Long`<br>`-applicant: User`<br>`-company: Company`<br>`-status: Status`<br>`-createdAt: Instant`<br>`-decidedAt: Instant`<br>`-decidedBy: Long`<br>`-version: long` | `+decide(Status decision,Long actorId): void` |
+| UserSession | Sesión persistida con vigencia y revocación | `-id: UUID`<br>`-userId: Long`<br>`-companyId: Long`<br>`-securityVersion: long`<br>`-rolesSnapshot: String`<br>`-createdAt: Instant`<br>`-expiresAt: Instant`<br>`-revokedAt: Instant` | `+rolesOf(User user): String`<br>`+isActiveFor(User user, Instant now): boolean` |
+| AccountChallenge | Desafío temporal de seguridad de cuenta | `-id: String`<br>`-tokenHash: String`<br>`-issuedAt: Instant`<br>`-expiresAt: Instant`<br>`-consumedAt: Instant`<br>`-securityVersion: long` | `+consume(Instant now): void` |
+| MembershipAudit | Registro de cambios de membresía | `-id: UUID`<br>`-actorId: Long`<br>`-targetUserId: Long`<br>`-companyId: Long`<br>`-action: String`<br>`-occurredAt: Instant` | — (accesores/constructores según código) |
+| AdministrationAudit | Registro de acciones administrativas | `-id: UUID`<br>`-actorId: Long`<br>`-targetUserId: Long`<br>`-action: String`<br>`-occurredAt: Instant` | — (accesores/constructores según código) |
+| OperatorRecoveryRecord | Registro de recuperación por operador | `-id: UUID`<br>`-targetUserId: Long`<br>`-operatorName: String`<br>`-action: String`<br>`-occurredAt: Instant` | — (accesores/constructores según código) |
 
-#### 2.6.1.4. Bounded Context Domain Layer Class Diagram
-![IAM Domain Class Diagram](assets/Cap-2/IAM-DomainClass.png)
+`User` y `Company` son raíces de agregado. `EmailAddress`, `RegistrationCode` y `PasswordRules` representan conceptos de valor y validación. `MembershipRequest.Status` define `PENDING`, `ACCEPTED`, `REJECTED` y `CANCELLED`. El usuario puede registrarse sin empresa, y la pertenencia y roles se determinan en el servidor. Las decisiones de membresía y revocación se coordinan con la política de acceso. El enum de roles del código solo admite WORKER y EMPLOYER; el esquema heredado puede conservar valores históricos sin uso operativo.
 
+#### 2.6.1.2. Interface Layer
 
-#### 2.6.1.5. Bounded Context Database Design Diagram
-![IAM Database Design Diagram](assets/Cap-2/IAM-Database.png)
+| Clase REST | Responsabilidad |
+| :--- | :--- |
+| AuthenticationController | Registro y autenticación |
+| CompaniesController | Creación y consulta de empresas |
+| MembershipsController | Solicitudes y decisiones de membresía |
+| UsersController | Perfil y usuarios autorizados |
+| SessionsController | Gestión de sesión |
+| AccountSecurityController | Contraseña, recuperación y verificación |
 
----
+Los controladores reciben solicitudes HTTP y recursos de entrada, delegan las reglas al servicio de aplicación o política de acceso y devuelven recursos de respuesta. Las vistas y modelos de presentación de los clientes consumen el contrato compartido, sin decidir permisos de negocio por sí mismos.
+
+#### 2.6.1.3. Application Layer
+
+| Clase / servicio | Responsabilidad |
+| :--- | :--- |
+| UserCommandServiceImpl | Coordina registro, autenticación y actualización de usuario |
+| CompanyCommandServiceImpl | Creación de empresa |
+| MembershipService | Solicitudes, decisiones y reglas de pertenencia |
+| AccountSecurityService | Operaciones de seguridad de cuenta |
+| PasswordRecoveryService | Recuperación mediante desafío y correo |
+| SessionRegistry / SignOutService | Vigencia, registro y revocación de sesiones |
+| AccessPolicy | Identidad, roles y autorización |
+| CompanyQueryServiceImpl / UserQueryServiceImpl / RoleQueryServiceImpl | Consultas autorizadas |
+| ApplicationReadyEventHandler | Inicialización de datos de referencia |
+
+| Cliente | Componentes de aplicación y dominio |
+| :--- | :--- |
+| Android nativo | CompanyUseCases / IdentityUseCases / AccountSecurityUseCases; CompanyRepository / IdentityRepository / AccountSecurityRepository |
+| Flutter | company_use_cases.dart / identity_use_cases.dart / account_security_use_cases.dart; company_repository.dart / identity_repository.dart |
+
+Los casos de uso del cliente coordinan la interacción y delegan la comunicación a sus repositorios o adaptadores. Las transacciones y reglas autorizadas se aplican en el backend.
+
+#### 2.6.1.4. Infrastructure Layer
+
+| Clase / adaptador | Responsabilidad |
+| :--- | :--- |
+| UserRepository / CompanyRepository / RoleRepository | Persistencia de usuarios, empresas y roles |
+| MembershipRequestRepository / MembershipAuditRepository | Solicitudes y registro de cambios |
+| UserSessionRepository / AccountChallengeRepository | Sesiones y desafíos |
+| AdministrationAuditRepository / OperatorRecoveryRecordRepository | Registros de acciones y recuperación |
+| TokenServiceImpl / HashingServiceImpl | JWT y BCrypt |
+| BearerAuthorizationRequestFilter / AuthenticationRateLimitFilter / WebSecurityConfiguration | Autenticación de solicitudes, protección y configuración |
+| SmtpAccountMailSender | Adaptador SMTP; entrega productiva pendiente de validación |
+
+| Cliente | Componentes de infraestructura |
+| :--- | :--- |
+| Android nativo | HttpCompanyRepository / EncryptedSessionStore |
+| Flutter | http_company_repository.dart / secure_session_store.dart |
+
+La API se consume por HTTPS y el backend persiste mediante JPA/JDBC en MySQL. La persistencia local de los clientes se limita a los datos técnicos de sesión y a archivos temporales cuando corresponde; no se afirma una base offline sincronizable de reportes.
+
+#### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
+
+Las figuras identifican componentes y dependencias del backend y los dos clientes para este contexto. Se muestran vistas de referencia del refinamiento TB2; el [modelo Structurizr DSL](assets/Cap-2/TB2/SafeWork-C4.dsl) contiene la arquitectura de contenedores y componentes.
+
+![Identity and Access Management (IAM) — componentes backend](assets/Cap-2/TB2/iam-components.png)
+
+![Identity and Access Management (IAM) — componentes Android nativo](assets/Cap-2/TB2/iam-android.png)
+
+![Identity and Access Management (IAM) — componentes Flutter](assets/Cap-2/TB2/iam-flutter.png)
+
+#### 2.6.1.6. Bounded Context Software Architecture Code Level Diagrams
+
+##### 2.6.1.6.1. Bounded Context Domain Layer Class Diagrams
+
+Se representan las clases principales del dominio del backend, sus miembros explícitos y asociaciones. La fuente [PlantUML](assets/Cap-2/TB2/iam-domain.puml) permite reproducir el diagrama UML formal.
+
+![Identity and Access Management (IAM) — clases de dominio](assets/Cap-2/TB2/iam-domain.png)
+
+![Identity and Access Management (IAM) — registros de auditoría](assets/Cap-2/TB2/iam-audit-domain.png)
+
+##### 2.6.1.6.2. Bounded Context Database Design Diagram
+
+Las figuras representan las tablas principales de persistencia de este contexto, columnas, restricciones de clave primaria y relaciones de clave foránea presentes en el esquema de referencia. Los vínculos por identificador que no son restricciones físicas se explican en el diseño de clases y no se dibujan como claves foráneas inexistentes. El [DDL sin datos ni credenciales](assets/Cap-2/TB2/SafeWork-Database-Schema-TB2.sql) permite importar el esquema a Lucidchart o Vertabelo.
+
+![Identity and Access Management (IAM) — persistencia -1](assets/Cap-2/TB2/iam-db-1.png)
+
+![Identity and Access Management (IAM) — persistencia -2](assets/Cap-2/TB2/iam-db-2.png)
+
+![Identity and Access Management (IAM) — persistencia -3](assets/Cap-2/TB2/iam-db-3.png)
+
+La base contiene además `company_invitations` como estructura heredada; no se considera un mecanismo obligatorio del registro actual. Se documentan la unicidad del nombre de empresa y la restricción de una solicitud pendiente por solicitante, incorporadas durante la reconciliación del esquema. Los clientes persisten la sesión mediante su mecanismo local seguro, no mediante tablas relacionales de miembros.
 
 ### 2.6.2. Bounded Context: Incident Management
 
-#### 2.6.2.1. Ubiquitous Language
-* **Incident:** Evento o condición insegura reportada por un trabajador en campo, caracterizada por título, categoría, nivel de severidad/riesgo, descripción y ubicación geográfica.
-* **Incident Location:** Ubicación física donde ocurrió el incidente, expresada mediante coordenadas GPS (`latitude`, `longitude`) o referencia textual manual.
-* **Incident Status:** Estado operativo dentro de su ciclo de vida (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`).
+**Clasificación:** Core Domain.
 
-#### 2.6.2.2. Domain Model Elements (Tactical Patterns)
-* **Aggregate Root:** `Incident`
-  * **Identidad:** `IncidentId` (`Long`)
-  * **Atributos y Value Objects:** `Title`, `Description`, `Category`, `RiskLevel`, `IncidentLocation` (`latitude`, `longitude`, `manualAddress`), `IncidentStatus`, `ReportedByUserId`, `CompanyId`, `CreatedAt`, `UpdatedAt`
-  * **Invariantes y Comportamientos:**
-    * Todo incidente inicia obligatoriamente en estado `OPEN` y vinculado al `companyId` del trabajador reportante.
-    * `IncidentLocation` exige coordenadas GPS válidas o una dirección manual no vacía.
-    * `markAsAssigned()`, `startInvestigation()`, `close(ResolutionSummary)` validan las transiciones permitidas del ciclo de vida.
-* **Domain Services:**
-  * `IncidentLifecycleService`: Coordina las transiciones de estado del incidente garantizando integridad de datos y aislamiento por empresa (`companyId`).
-* **Repositories (Outbound Ports):**
-  * `IncidentRepository`: `save(Incident)`, `findByIdAndCompanyId(IncidentId, CompanyId)`, `findAllByCompanyId(CompanyId)`, `findByReportedByUserId(UserId)`
-* **Domain Events:**
-  * `IncidentCreatedEvent`, `IncidentStatusUpdatedEvent`, `IncidentClosedEvent`
+#### 2.6.2.1. Domain Layer
 
-#### 2.6.2.3. Bounded Context Component Diagram
-![Incident Management Component Diagram](assets/Cap-2/BCC-Incident.png)
+| Clase / elemento | Propósito | Atributos explícitos principales | Métodos explícitos principales |
+| :--- | :--- | :--- | :--- |
+| Incident | Aggregate Root del ciclo de vida de incidente | `-user: User`<br>`-company: Company`<br>`-title: String`<br>`-description: String`<br>`-location: String`<br>`-status: IncidentStatus`<br>`-documentUrl: String`<br>`-version: long`<br>`-assignment: Assignment` | `+getStatus(): String`<br>`+getCompanyId(): Long`<br>`+getUserId(): Long`<br>`+assignTo(User user): void`<br>`+startProgress(): void`<br>`+reassignTo(User user): void`<br>`+submitResolution(): void`<br>`+returnResolution(): void`<br>`+close(): void`<br>`-checkedText(String value, int maximum): String`<br>`+updateDocumentUrl(String documentUrl): void` |
+| Assignment | Entidad de asignación y prioridad; no contexto independiente | `-incident: Incident`<br>`-user: User`<br>`-priority: AssignmentPriority`<br>`-completionDate: Date` | `+getIncidentId(): Long`<br>`+getUserId(): Long`<br>`+getPriority(): String`<br>`+reassignTo(User user): void`<br>`+complete(): void`<br>`+updatePriority(AssignmentPriority priority): void` |
+| IncidentActivity | Registro histórico de acciones, comentarios y resoluciones | `-id: Long`<br>`-incidentId: Long`<br>`-actorId: Long`<br>`-actorName: String`<br>`-eventType: String`<br>`-details: String`<br>`-relatedUserId: Long`<br>`-previousUserId: Long`<br>`-occurredAt: Instant` | — (accesores/constructores según código) |
+| IncidentEvidence | Archivo único asociado al incidente | `-incidentId: Long`<br>`-filename: String`<br>`-contentType: String`<br>`-content: byte[]`<br>`-uploadedAt: Instant`<br>`-uploadedBy: Long` | — (accesores/constructores según código) |
+| IncidentStatus | Estados autorizados del ciclo de atención | `<<enumeration>>`<br>`OPEN`<br>`ASSIGNED`<br>`IN_PROGRESS`<br>`CLOSED`<br>`PENDING_REVIEW` | — (accesores/constructores según código) |
+| AssignmentPriority | Prioridad de una asignación, no riesgo de incidente | `<<enumeration>>`<br>`LOW`<br>`MEDIUM`<br>`HIGH` | — (accesores/constructores según código) |
 
-#### 2.6.2.4. Bounded Context Domain Layer Class Diagram
-![Incident Management Domain Class Diagram](assets/Cap-2/Incident-DomainClass.png)
+`Incident` es la raíz del agregado. El registro exige título, descripción y ubicación no vacíos, con límites de 120, 4000 y 500 puntos de código. `assignTo` exige OPEN; `startProgress` exige ASSIGNED; `reassignTo` solo admite ASSIGNED o IN_PROGRESS y otro responsable, y retorna a ASSIGNED. `submitResolution` exige IN_PROGRESS; `returnResolution` y `close` exigen PENDING_REVIEW. La devolución retorna a IN_PROGRESS y el cierre completa la asignación. Los comentarios, resolución y motivo se registran mediante `IncidentActivity`. La evidencia es un único JPEG, PNG o PDF de hasta 5 MB por incidente. La prioridad pertenece a `Assignment`, no a un campo obligatorio de riesgo en `Incident`. Los eventos reales incluyen `IncidentCreatedEvent`, `IncidentAssignedEvent`, `IncidentStatusChangedEvent` e `IncidentWorkflowEvent`.
 
-#### 2.6.2.5. Bounded Context Database Design Diagram
-![Incident Management Database Design Diagram](assets/Cap-2/Incident-Database.png)
+#### 2.6.2.2. Interface Layer
 
----
+| Clase REST | Responsabilidad |
+| :--- | :--- |
+| IncidentsController | Registro, listado, detalle, inicio, reasignación, resolución, devolución, cierre, comentarios, historial y métricas |
+| AssignmentsController | Creación, consulta y prioridad de asignaciones |
+| IncidentEvidenceController | Carga y descarga de evidencia |
 
-### 2.6.3. Bounded Context: Assignment Management
+Los controladores reciben solicitudes HTTP y recursos de entrada, delegan las reglas al servicio de aplicación o política de acceso y devuelven recursos de respuesta. Las vistas y modelos de presentación de los clientes consumen el contrato compartido, sin decidir permisos de negocio por sí mismos.
 
-#### 2.6.3.1. Ubiquitous Language
-* **Assignment:** Orden de intervención o acción correctiva vinculada a un incidente específico (`incidentId`), delegada a un responsable SST (`assignedToUserId`).
-* **Action Plan:** Descripción de las medidas preventivas o correctivas que deben ejecutarse para mitigar el riesgo reportado.
-* **Assignment Status:** Estado del seguimiento de la tarea (`PENDING`, `IN_PROGRESS`, `COMPLETED`).
+#### 2.6.2.3. Application Layer
 
-#### 2.6.3.2. Domain Model Elements (Tactical Patterns)
-* **Aggregate Root:** `Assignment`
-  * **Identidad:** `AssignmentId` (`Long`)
-  * **Atributos y Value Objects:** `IncidentId`, `AssignedToUserId`, `AssignedByUserId`, `CompanyId`, `ActionPlan`, `DueDate`, `AssignmentStatus`, `AssignedAt`, `CompletionDate`, `ResolutionNotes`
-  * **Invariantes y Comportamientos:**
-    * Un incidente en estado `CLOSED` no admite nuevas asignaciones activas.
-    * `startWork()` cambia el estado de `PENDING` a `IN_PROGRESS`.
-    * `complete(ResolutionNotes, CompletionDate)` exige notas de resolución no vacías y marca la tarea como `COMPLETED`.
-* **Domain Services:**
-  * `AssignmentCoordinationService`: Valida que tanto el supervisor asignador como el responsable asignado pertenezcan a la misma organización (`companyId`) y sincroniza el avance con *Incident Management*.
-* **Repositories (Outbound Ports):**
-  * `AssignmentRepository`: `save(Assignment)`, `findByIdAndCompanyId(AssignmentId, CompanyId)`, `findByIncidentId(IncidentId)`, `findByAssignedToUserIdAndCompanyId(UserId, CompanyId)`
-* **Domain Events:**
-  * `AssignmentCreatedEvent`, `AssignmentCompletedEvent`
+| Clase / servicio | Responsabilidad |
+| :--- | :--- |
+| IncidentCommandServiceImpl | Coordina transiciones, autorización, asignación y eventos |
+| IncidentActivityService | Registra actividades; valida participantes y consulta historial |
+| IncidentEvidenceService | Valida y persiste el archivo permitido |
+| IncidentQueryServiceImpl | Consulta incidentes y métricas por estado |
+| AssignmentQueryServiceImpl | Consulta asignaciones autorizadas |
 
-#### 2.6.3.3. Bounded Context Component Diagram
-![Assignment Management Component Diagram](assets/Cap-2/BCC-Assignment.pngg)
+| Cliente | Componentes de aplicación y dominio |
+| :--- | :--- |
+| Android nativo | IncidentUseCases / IncidentHandlingUseCases / EvidenceUseCases; IncidentRepository / IncidentHandlingRepository / EvidenceRepository |
+| Flutter | incidentmanagement/application; incidentmanagement/domain |
 
-#### 2.6.3.4. Bounded Context Domain Layer Class Diagram
-![Assignment Management Domain Class Diagram](assets/Cap-2/Assignment-DomainClass.png)
+Los casos de uso del cliente coordinan la interacción y delegan la comunicación a sus repositorios o adaptadores. Las transacciones y reglas autorizadas se aplican en el backend.
 
-#### 2.6.3.5. Bounded Context Database Design Diagram
-![Assignment Management Database Design Diagram](assets/Cap-2/Assignment-Database.png)
+#### 2.6.2.4. Infrastructure Layer
 
----
+| Clase / adaptador | Responsabilidad |
+| :--- | :--- |
+| IncidentRepository / AssignmentRepository | Persistencia y consultas con alcance organizacional |
+| IncidentActivityRepository | Persistencia y consulta paginada del historial |
+| IncidentEvidenceRepository | Persistencia de evidencia única |
 
-### 2.6.4. Bounded Context: Analytics Management
+| Cliente | Componentes de infraestructura |
+| :--- | :--- |
+| Android nativo | HttpIncidentRepository / HttpIncidentHandlingRepository / HttpEvidenceRepository / DeviceLocation / DeviceEvidenceFiles |
+| Flutter | incidentmanagement/infrastructure |
 
-#### 2.6.4.1. Ubiquitous Language
-* **Safety Metric / KPI:** Indicador cuantitativo calculado a partir de los incidentes y asignaciones de una empresa (total de incidentes por estado, distribución por nivel de riesgo, tasa de resolución y tiempo promedio de cierre).
-* **Risk Summary:** Vista agregada periódica que permite a los empleadores identificar zonas o categorías con mayor recurrencia de incidentes.
+La API se consume por HTTPS y el backend persiste mediante JPA/JDBC en MySQL. La persistencia local de los clientes se limita a los datos técnicos de sesión y a archivos temporales cuando corresponde; no se afirma una base offline sincronizable de reportes.
 
-#### 2.6.4.2. Domain Model Elements (Tactical Patterns)
-* **Aggregate Root:** `SafetyReportSnapshot`
-  * **Identidad:** `SnapshotId` (`Long`)
-  * **Atributos y Value Objects:** `CompanyId`, `PeriodRange`, `TotalIncidents`, `OpenIncidents`, `InProgressIncidents`, `ClosedIncidents`, `AverageResolutionHours`, `GeneratedAt`
-  * **Comportamientos de Dominio:** `recalculateMetrics(List<IncidentSummary>)`, `computeResolutionRate()`
-* **Value Objects:**
-  * `PeriodRange` (`StartDate`, `EndDate`)
-  * `CategoryBreakdown` (`CategoryName`, `IncidentCount`, `Percentage`)
-* **Domain Services:**
-  * `SafetyAnalyticsService`: Agrega y consulta indicadores operativos filtrados estrictamente por `companyId` a partir de los registros consolidados de incidentes y asignaciones en MySQL.
-* **Repositories (Outbound Ports):**
-  * `AnalyticsQueryRepository`: `countIncidentsByStatusAndCompany(CompanyId)`, `countIncidentsByRiskLevelAndCompany(CompanyId)`, `calculateAverageResolutionTime(CompanyId, PeriodRange)`
-* **Domain Events:**
-  * `SafetyMetricsRefreshedEvent`
+#### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
 
-#### 2.6.4.3. Bounded Context Component Diagram
-![Analytics Management Component Diagram](assets/Cap-2/BCC-Analytics.png)
+Las figuras identifican componentes y dependencias del backend y los dos clientes para este contexto. Se muestran vistas de referencia del refinamiento TB2; el [modelo Structurizr DSL](assets/Cap-2/TB2/SafeWork-C4.dsl) contiene la arquitectura de contenedores y componentes.
 
-#### 2.6.4.4. Bounded Context Domain Layer Class Diagram
-![Analytics Management Domain Class Diagram](assets/Cap-2/Analytics-DomainClass.png)
+![Incident Management — componentes backend](assets/Cap-2/TB2/incidentmanagement-components.png)
 
-#### 2.6.4.5. Bounded Context Database Design Diagram
-![Analytics Management Database Design Diagram](assets/Cap-2/Analytics-Database.png)
+![Incident Management — componentes Android nativo](assets/Cap-2/TB2/incidentmanagement-android.png)
 
----
+![Incident Management — componentes Flutter](assets/Cap-2/TB2/incidentmanagement-flutter.png)
 
-### 2.6.5. Bounded Context: Inquiries Management
+#### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
 
-#### 2.6.5.1. Ubiquitous Language
-* **Safety Inquiry:** Consulta formulada por un trabajador o supervisor respecto a protocolos de seguridad, uso de EPP, procedimientos ante emergencias o normativa SST vigente.
-* **Inquiry Response:** Respuesta estructurada vinculada a la consulta, respaldada por guías internas de seguridad o base de conocimiento SST.
-* **Inquiry Status:** Estado de atención de la consulta (`OPEN`, `ANSWERED`, `ARCHIVED`).
+##### 2.6.2.6.1. Bounded Context Domain Layer Class Diagrams
 
-#### 2.6.5.2. Domain Model Elements (Tactical Patterns)
-* **Aggregate Root:** `SafetyInquiry`
-  * **Identidad:** `InquiryId` (`Long`)
-  * **Atributos y Value Objects:** `AuthorUserId`, `CompanyId`, `TopicCategory`, `QuestionText`, `ResponseText`, `InquiryStatus`, `CreatedAt`, `AnsweredAt`
-  * **Invariantes y Comportamientos:**
-    * `QuestionText` no puede estar vacío ni superar el límite máximo de caracteres definido por el dominio.
-    * `registerAnswer(String responseText, Instant answeredAt)` cambia el estado a `ANSWERED` y registra la fecha de respuesta.
-* **Value Objects:**
-  * `TopicCategory` (enum: `EPP`, `EMERGENCY_PROTOCOL`, `REGULATION`, `EQUIPMENT_SAFETY`, `GENERAL`)
-* **Domain Services:**
-  * `InquiryGuidanceService`: Gestiona el registro de consultas de los trabajadores, búsqueda de orientaciones frecuentes y trazabilidad de respuestas dentro de la organización (`companyId`).
-* **Repositories (Outbound Ports):**
-  * `SafetyInquiryRepository`: `save(SafetyInquiry)`, `findByIdAndCompanyId(InquiryId, CompanyId)`, `findByAuthorUserIdAndCompanyId(UserId, CompanyId)`
-* **Domain Events:**
-  * `InquirySubmittedEvent`, `InquiryAnsweredEvent`
+Se representan las clases principales del dominio del backend, sus miembros explícitos y asociaciones. La fuente [PlantUML](assets/Cap-2/TB2/incidentmanagement-domain.puml) permite reproducir el diagrama UML formal.
 
-#### 2.6.5.3. Bounded Context Component Diagram
-![Inquiries Management Component Diagram](assets/Cap-2/BCC-Inquiries.png)
+![Incident Management — clases de dominio](assets/Cap-2/TB2/incidentmanagement-domain.png)
 
-#### 2.6.5.4. Bounded Context Domain Layer Class Diagram
-![Inquiries Management Domain Class Diagram](assets/Cap-2/Inquiries-DomainClass.png)
+##### 2.6.2.6.2. Bounded Context Database Design Diagram
 
-#### 2.6.5.5. Bounded Context Database Design Diagram
-![Inquiries Management Database Design Diagram](assets/Cap-2/Inquiries-Database.png)
+Las figuras representan las tablas principales de persistencia de este contexto, columnas, restricciones de clave primaria y relaciones de clave foránea presentes en el esquema de referencia. Los vínculos por identificador que no son restricciones físicas se explican en el diseño de clases y no se dibujan como claves foráneas inexistentes. El [DDL sin datos ni credenciales](assets/Cap-2/TB2/SafeWork-Database-Schema-TB2.sql) permite importar el esquema a Lucidchart o Vertabelo.
+
+![Incident Management — persistencia](assets/Cap-2/TB2/incidentmanagement-db.png)
+
+La relación `assignments.fk_incident_id` es única, y `incident_evidences.incident_id` identifica una evidencia por incidente. `incident_activities` se incorpora mediante V8, con claves foráneas hacia incidentes y actores y el índice `idx_incident_activity (incident_id, id)`. Las referencias `related_user_id` y `previous_user_id` son datos históricos y no se presentan como claves foráneas físicas. No se replica este esquema de negocio en Android o Flutter.
+
+### 2.6.3. Bounded Context: Notification Management
+
+**Clasificación:** Supporting Subdomain.
+
+#### 2.6.3.1. Domain Layer
+
+| Clase / elemento | Propósito | Atributos explícitos principales | Métodos explícitos principales |
+| :--- | :--- | :--- | :--- |
+| Notification | Aviso por destinatario y empresa, fecha de lectura y seguimiento de push | `-id: UUID`<br>`-recipientId: String`<br>`-subject: String`<br>`-body: String`<br>`-status: NotificationStatus`<br>`-createdAt: Instant`<br>`-readAt: Instant`<br>`-pushAttempts: int`<br>`-nextPushAt: Instant`<br>`-pushCompletedAt: Instant`<br>`-companyId: Long` | `+finishPush(boolean sent): void`<br>`+retryPush(): void`<br>`+markAsRead(): void`<br>`+markAsSent(): void` |
+| PushDevice | Registro de dispositivo vinculado a usuario y sesión | `-id: String`<br>`-token: String`<br>`-userId: Long`<br>`-sessionId: UUID`<br>`-registeredAt: Instant` | — (accesores/constructores según código) |
+| NotificationStatus | Valores de estado de envío PENDING y SENT, independientes de lectura | `<<enumeration>>`<br>`PENDING`<br>`SENT` | — (accesores/constructores según código) |
+
+`Notification` y `PushDevice` son entidades persistentes. La lectura depende de `readAt`, no del estado de entrega `PENDING` / `SENT`. El aviso se restringe al destinatario autorizado. La funcionalidad in-app fue comprobada en ambos clientes; la entrega push depende de Firebase y no se declara validada en producción.
+
+#### 2.6.3.2. Interface Layer
+
+| Clase REST | Responsabilidad |
+| :--- | :--- |
+| NotificationController | Consulta de avisos propios y marcado de lectura |
+| PushDeviceController | Registro y eliminación de dispositivos push |
+
+Los controladores reciben solicitudes HTTP y recursos de entrada, delegan las reglas al servicio de aplicación o política de acceso y devuelven recursos de respuesta. Las vistas y modelos de presentación de los clientes consumen el contrato compartido, sin decidir permisos de negocio por sí mismos.
+
+#### 2.6.3.3. Application Layer
+
+| Clase / servicio | Responsabilidad |
+| :--- | :--- |
+| NotificationEventListener | Procesa eventos de incidentes y genera avisos |
+| PushDeviceService | Vincula dispositivos a sesiones |
+| PushDeliveryService | Coordina entrega y reintentos push |
+| NotificationAssembler | Transforma avisos en recursos de respuesta |
+
+| Cliente | Componentes de aplicación y dominio |
+| :--- | :--- |
+| Android nativo | NotificationUseCases / PushUseCases; NotificationRepository / PushNotifications |
+| Flutter | notificationmanagement/application; notificationmanagement/domain |
+
+Los casos de uso del cliente coordinan la interacción y delegan la comunicación a sus repositorios o adaptadores. Las transacciones y reglas autorizadas se aplican en el backend.
+
+#### 2.6.3.4. Infrastructure Layer
+
+| Clase / adaptador | Responsabilidad |
+| :--- | :--- |
+| NotificationRepository | Persiste avisos y fecha de lectura |
+| PushDeviceRepository | Persiste asociación de dispositivos con sesiones |
+| FirebasePushSender | Adaptador de Firebase Cloud Messaging, pendiente de configuración y validación productiva |
+
+| Cliente | Componentes de infraestructura |
+| :--- | :--- |
+| Android nativo | HttpNotificationRepository / FirebasePushNotifications |
+| Flutter | notificationmanagement/infrastructure |
+
+La API se consume por HTTPS y el backend persiste mediante JPA/JDBC en MySQL. La persistencia local de los clientes se limita a los datos técnicos de sesión y a archivos temporales cuando corresponde; no se afirma una base offline sincronizable de reportes.
+
+#### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
+
+Las figuras identifican componentes y dependencias del backend y los dos clientes para este contexto. Se muestran vistas de referencia del refinamiento TB2; el [modelo Structurizr DSL](assets/Cap-2/TB2/SafeWork-C4.dsl) contiene la arquitectura de contenedores y componentes.
+
+![Notification Management — componentes backend](assets/Cap-2/TB2/notificationmanagement-components.png)
+
+![Notification Management — componentes Android nativo](assets/Cap-2/TB2/notificationmanagement-android.png)
+
+![Notification Management — componentes Flutter](assets/Cap-2/TB2/notificationmanagement-flutter.png)
+
+#### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
+
+##### 2.6.3.6.1. Bounded Context Domain Layer Class Diagrams
+
+Se representan las clases principales del dominio del backend, sus miembros explícitos y asociaciones. La fuente [PlantUML](assets/Cap-2/TB2/notificationmanagement-domain.puml) permite reproducir el diagrama UML formal.
+
+![Notification Management — clases de dominio](assets/Cap-2/TB2/notificationmanagement-domain.png)
+
+##### 2.6.3.6.2. Bounded Context Database Design Diagram
+
+Las figuras representan las tablas principales de persistencia de este contexto, columnas, restricciones de clave primaria y relaciones de clave foránea presentes en el esquema de referencia. Los vínculos por identificador que no son restricciones físicas se explican en el diseño de clases y no se dibujan como claves foráneas inexistentes. El [DDL sin datos ni credenciales](assets/Cap-2/TB2/SafeWork-Database-Schema-TB2.sql) permite importar el esquema a Lucidchart o Vertabelo.
+
+![Notification Management — persistencia](assets/Cap-2/TB2/notificationmanagement-db.png)
+
+`notifications.recipient_id`, `notifications.company_id`, `push_devices.user_id` y `push_devices.session_id` representan referencias lógicas en el esquema consultado. No se atribuyen restricciones físicas inexistentes. `read_at` permite persistir el estado de lectura y las columnas de entrega push registran sus intentos independientemente de que el proveedor esté operativo.
+
+**Fuentes de trazabilidad técnica de las secciones 2.4–2.6:**
+
+* [Backend: commit 72023e1](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/tree/72023e142c02e2ec327a4d641e0599acc0b3e367).
+* [Código del agregado Incident](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/blob/72023e142c02e2ec327a4d641e0599acc0b3e367/src/main/java/com/nexorape/safework/service/incidentmanagement/domain/model/aggregates/Incident.java).
+* [Migraciones de base de datos](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/tree/72023e142c02e2ec327a4d641e0599acc0b3e367/src/main/resources/db/migration).
+* [Android: commit d9b0c61](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/tree/d9b0c61d04a778b46edfd6e192128d7aa45c49b0).
+* [Flutter: commit cee3c58](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/tree/cee3c58e7b079e0426c78f1b9a6f5436d3981bee).
+* [Informe anterior al refinamiento](https://github.com/NexoraPe-1ACC0238-2620-4945/report/blob/88c696041219533f1af20387bfdcefabfed84adc/upc-pre-202601-1acc0238-4945-NexoraPe-report-tb2.md): evidencia histórica de entrevistas, artefactos y planificación.
+
 ---
 
 # Capítulo III: Solution UI/UX Design
