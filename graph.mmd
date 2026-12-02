@@ -1,12 +1,11 @@
-erDiagram
-    SAFETY_INQUIRIES {
-        BIGINT id PK
-        BIGINT company_id
-        BIGINT author_user_id
-        VARCHAR(50) topic_category
-        TEXT question_text
-        TEXT response_text
-        VARCHAR(30) status
-        TIMESTAMP created_at
-        TIMESTAMP answered_at
-    }
+flowchart TD
+    A[Personal SST inicia sesión] --> B[Abre Gestión de casos]
+    B --> C[Selecciona reporte]
+    C --> D[Revisa detalle y evidencias]
+    D --> E{¿Corresponde asignar?}
+    E -->|Sí| F[Selecciona responsable]
+    E -->|No| G[Continúa revisión]
+    F --> H[Actualiza estado y registra seguimiento]
+    G --> H
+    H --> I[Guarda los cambios]
+    I --> J[Genera actualización o notificación]

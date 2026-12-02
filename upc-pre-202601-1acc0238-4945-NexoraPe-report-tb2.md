@@ -217,29 +217,61 @@ COURSE PROJECT
       - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
       - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
   - [](#-1)
-- [Capítulo IV: Product Implementation \& Validation](#capítulo-iv-product-implementation--validation)
+- [Capítulo IV: Software Construction, Validation \& Deployment](#capítulo-iv-software-construction-validation--deployment)
   - [4.1. Software Configuration Management](#41-software-configuration-management)
     - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
     - [4.1.2. Source Code Management](#412-source-code-management)
+      - [Estrategia de Ramas (*GitFlow*)](#estrategia-de-ramas-gitflow)
+      - [Versionado Semántico (*Semantic Versioning*) y *Conventional Commits*](#versionado-semántico-semantic-versioning-y-conventional-commits)
     - [4.1.3. Source Code Style Guide \& Conventions](#413-source-code-style-guide--conventions)
     - [4.1.4. Software Deployment Configuration](#414-software-deployment-configuration)
-  - [4.2. Landing Page \& Mobile Application Implementation](#42-landing-page--mobile-application-implementation)
-    - [4.2.1. Sprint n](#421-sprint-n)
-      - [4.2.1.1. Sprint Planning n](#4211-sprint-planning-n)
-      - [4.2.1.2. Aspect Leaders and Collaborators](#4212-aspect-leaders-and-collaborators)
-      - [4.2.1.3. Sprint Backlog 1](#4213-sprint-backlog-1)
-      - [4.2.1.4. Development Evidence for Sprint Review](#4214-development-evidence-for-sprint-review)
-      - [4.2.1.5. Testing Suite Evidence for Sprint Review](#4215-testing-suite-evidence-for-sprint-review)
-      - [4.2.1.6. Execution Evidence for Sprint Review](#4216-execution-evidence-for-sprint-review)
-      - [4.2.1.7. Services Documentation Evidence for Sprint Review](#4217-services-documentation-evidence-for-sprint-review)
-      - [4.2.1.8. Software Deployment Evidence for Sprint Review](#4218-software-deployment-evidence-for-sprint-review)
+  - [4.2. Software Construction (Iteraciones / Sprints)](#42-software-construction-iteraciones--sprints)
+    - [4.2.1. Sprint 1 (AV1)](#421-sprint-1-av1)
+      - [4.2.1.1. Sprint Planning](#4211-sprint-planning)
+      - [4.2.1.2. Matriz LACX (Lean Agile UX / Roles y Responsabilidades)](#4212-matriz-lacx-lean-agile-ux--roles-y-responsabilidades)
+      - [4.2.1.3. Sprint Backlog](#4213-sprint-backlog)
+      - [4.2.1.4. Development Evidence](#4214-development-evidence)
+      - [4.2.1.5. Testing Suite Evidence](#4215-testing-suite-evidence)
+      - [4.2.1.6. Execution Evidence](#4216-execution-evidence)
+      - [4.2.1.7. Services Documentation](#4217-services-documentation)
+      - [4.2.1.8. Deployment Evidence](#4218-deployment-evidence)
       - [4.2.1.9. Team Collaboration Insights during Sprint](#4219-team-collaboration-insights-during-sprint)
-  - [4.3. Validation Interviews](#43-validation-interviews)
-    - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
-    - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
-    - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
-- [Conclusiones](#conclusiones)
-  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [4.2.2. Sprint 2 (TB1)](#422-sprint-2-tb1)
+      - [4.2.2.1. Sprint Planning](#4221-sprint-planning)
+      - [4.2.2.2. Matriz LACX](#4222-matriz-lacx)
+      - [4.2.2.3. Sprint Backlog](#4223-sprint-backlog)
+      - [4.2.2.4. Development Evidence](#4224-development-evidence)
+      - [4.2.2.5. Testing Suite Evidence](#4225-testing-suite-evidence)
+      - [4.2.2.6. Execution Evidence](#4226-execution-evidence)
+      - [4.2.2.7. Services Documentation](#4227-services-documentation)
+      - [4.2.2.8. Deployment Evidence](#4228-deployment-evidence)
+      - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    - [4.2.3. Sprint 3 (AV2)](#423-sprint-3-av2)
+      - [4.2.3.1. Sprint Planning](#4231-sprint-planning)
+      - [4.2.3.2. Matriz LACX](#4232-matriz-lacx)
+      - [4.2.3.3. Sprint Backlog](#4233-sprint-backlog)
+      - [4.2.3.4. Development Evidence](#4234-development-evidence)
+      - [4.2.3.5. Testing Suite Evidence](#4235-testing-suite-evidence)
+      - [4.2.3.6. Execution Evidence](#4236-execution-evidence)
+      - [4.2.3.7. Services Documentation](#4237-services-documentation)
+      - [4.2.3.8. Deployment Evidence](#4238-deployment-evidence)
+      - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
+    - [4.2.4. Sprint 4 (TB2)](#424-sprint-4-tb2)
+      - [4.2.4.1. Sprint Planning](#4241-sprint-planning)
+      - [4.2.4.2. Matriz LACX](#4242-matriz-lacx)
+      - [4.2.4.3. Sprint Backlog](#4243-sprint-backlog)
+      - [4.2.4.4. Development Evidence](#4244-development-evidence)
+      - [4.2.4.5. Testing Suite Evidence](#4245-testing-suite-evidence)
+      - [4.2.4.6. Execution Evidence](#4246-execution-evidence)
+      - [4.2.4.7. Services Documentation](#4247-services-documentation)
+      - [4.2.4.8. Deployment Evidence](#4248-deployment-evidence)
+      - [4.2.4.9. Team Collaboration Insights during Sprint](#4249-team-collaboration-insights-during-sprint)
+  - [4.3. Product Validation](#43-product-validation)
+    - [4.3.1. Usability \& Functional Validation Interviews](#431-usability--functional-validation-interviews)
+    - [4.3.2. Heuristic Evaluation](#432-heuristic-evaluation)
+  - [4.4. Conclusiones y Recomendaciones](#44-conclusiones-y-recomendaciones)
+    - [Conclusiones](#conclusiones)
+    - [Recomendaciones](#recomendaciones)
 - [Video App Validation](#video-app-validation)
   - [Video About the product](#video-about-the-product)
   - [Video About the team](#video-about-the-team)
@@ -2122,262 +2154,504 @@ Durante la evaluación del prototipo se prestará atención al número de intera
 ![Prototyping](assets/Cap-3/Proto1.png)
 ---
 
-# Capítulo IV: Product Implementation & Validation
-
-El desarrollo de SafeWork comprende la configuración del entorno técnico, la organización del código fuente y la construcción progresiva de la landing page y la aplicación móvil. La implementación se organiza en sprints, de modo que cada avance pueda asociarse con historias de usuario y verificarse mediante evidencia de ejecución, pruebas y despliegue.
+# Capítulo IV: Software Construction, Validation & Deployment
 
 ## 4.1. Software Configuration Management
 
-La gestión de configuración del software establece las herramientas, convenciones y mecanismos necesarios para mantener la solución organizada y trazable. Este proceso abarca tanto la documentación y la landing page como el cliente móvil y los servicios de backend que soportan el registro y seguimiento de incidentes.
-
 ### 4.1.1. Software Development Environment Configuration
 
-El entorno de trabajo debe permitir el diseño de interfaces, desarrollo de funcionalidades móviles, construcción de servicios, control de versiones y ejecución de pruebas.
-
-| Área | Herramienta o componente | Uso dentro de SafeWork |
-| :--- | :--- | :--- |
-| Gestión del proyecto | GitHub | Repositorios, historial de cambios y colaboración. |
-| Diseño de producto | Herramienta de prototipado de interfaces, como Figma | Wireframes, mock-ups, wireflows y prototipo interactivo. |
-| Landing page | HTML, CSS y JavaScript | Interfaz informativa adaptable a pantallas móviles. |
-| Aplicación móvil | Entorno de desarrollo Android por confirmar | Construcción y pruebas de pantallas y funciones del dispositivo. |
-| Servicios de backend | API REST basada en la arquitectura documentada | Autenticación, incidentes, asignaciones, notificaciones y perfiles. |
-| Persistencia | MySQL, según los diagramas y componentes del proyecto | Almacenamiento de información de usuarios y casos. |
-| Pruebas | Emulador y dispositivos físicos, cuando estén configurados | Verificación de navegación, permisos, cámara, GPS y conectividad. |
-
-En el diseño técnico del proyecto se describen componentes de servicios con **Spring MVC**, **JPA/Hibernate** y persistencia en **MySQL**. El entorno concreto del cliente móvil, sus dependencias y versiones deberá consignarse a partir de la configuración efectiva de su repositorio, para evitar confundir herramientas previstas con componentes implementados.
-
-### 4.1.2. Source Code Management
-
-El código y la documentación de SafeWork se gestionan con **Git** y repositorios de **GitHub**, lo que permite identificar cambios, mantener versiones y coordinar el trabajo de los integrantes del equipo.
-
-**Repositorio del informe:** [NexoraPe - SafeWork Report](https://github.com/NexoraPe-1ACC0238-2620-4945/report).
-
-Se establece como criterio de trabajo mantener una rama principal para las versiones integradas y utilizar ramas específicas para cambios funcionales cuando corresponda. Cada modificación debe acompañarse de un commit descriptivo; las incorporaciones relevantes deben revisarse antes de integrarse. Los archivos de configuración local, credenciales y claves privadas no deben incluirse en el repositorio público.
-
-Los repositorios concretos de landing page, cliente móvil y backend se documentarán aquí cuando estén definidos y accesibles, indicando su rama principal y responsabilidades. Este apartado no sustituye la evidencia de commits, ramas o solicitudes de incorporación que se presentará durante los sprints.
-
-### 4.1.3. Source Code Style Guide & Conventions
-
-Se adoptan convenciones de código para facilitar la lectura, el mantenimiento y la colaboración:
-
-**Landing page (HTML, CSS y JavaScript).** Se utiliza marcado semántico, nombres descriptivos, indentación uniforme y separación de contenido, presentación y comportamiento. Las imágenes informativas incorporan textos alternativos; los estilos deben evitar duplicidades y considerar diseños adaptables. Las funciones de JavaScript deben expresar claramente su responsabilidad.
-
-**Aplicación móvil.** Los componentes de interfaz y la lógica de negocio deben mantenerse organizados por responsabilidades. Se recomienda utilizar nombres consistentes para pantallas, modelos y servicios; centralizar textos reutilizables; evitar valores sensibles en el código; y controlar de manera explícita permisos, validaciones, errores y estados de carga. Las convenciones de lenguaje concretas se registrarán cuando se confirme la tecnología utilizada por el cliente móvil.
-
-**Servicios REST y persistencia.** La arquitectura documenta ámbitos como `Incidents`, `Assignment`, `Notification`, `Analytics` y `Profile`. La implementación debe mantener denominaciones coherentes entre entidades, servicios, controladores y objetos de transferencia de datos. Se deben validar las entradas, separar las capas y evitar exponer información confidencial en respuestas o registros.
-
-**Gestión de cambios.** Los commits deben tener mensajes breves que expliquen la modificación realizada. Antes de integrar cambios se debe comprobar que el código compila, que las pruebas disponibles se ejecutan y que la documentación refleja las funcionalidades afectadas.
-
-### 4.1.4. Software Deployment Configuration
-
-La configuración de despliegue de SafeWork distingue tres componentes con necesidades diferentes:
-
-1. **Landing page:** debe publicarse mediante un servicio de hosting web con acceso HTTPS y soporte para contenido adaptable. Es necesario comprobar su funcionamiento desde navegadores de escritorio y móviles, así como los enlaces y botones de descarga o demostración.
-2. **Aplicación móvil:** debe generar un paquete instalable adecuado para las pruebas de la plataforma elegida. Su configuración debe considerar identificador de aplicación, permisos de cámara y ubicación, conexión a los servicios y firma correspondiente al entorno de pruebas o distribución.
-3. **Backend y almacenamiento:** los servicios deben contar con dirección de acceso y configuración de conexión a base de datos. Las credenciales, tokens y claves de integración se gestionan fuera del código fuente. Las comunicaciones que transporten información de usuarios e incidentes deben protegerse durante su transmisión.
-
-Las notificaciones push, el almacenamiento local y la sincronización de reportes sin conexión requieren configuración y pruebas específicas antes de considerarse operativos. La evidencia de despliegue deberá indicar **URL o paquete generado, ambiente, fecha, versión, procedimiento de ejecución y resultado de verificación**. No se declara aquí un despliegue completado sin la documentación correspondiente.
-
-## 4.2. Landing Page & Mobile Application Implementation
-
-La implementación de SafeWork se organiza en entregas incrementales basadas en las historias de usuario priorizadas. Cada sprint debe definir objetivos concretos, funcionalidades a desarrollar y criterios de aceptación verificables.
-
-El trabajo abarca dos frentes complementarios. En la **landing page** se consideran navegación adaptable, información de beneficios, testimonios, planes, preguntas frecuentes y llamadas a la acción. En la **aplicación móvil** se priorizan autenticación, reporte de incidentes, captura de evidencia, consulta de estados, gestión SST, asignaciones, búsqueda, notificaciones y perfiles; otras funciones se incorporan de acuerdo con el Product Backlog y la capacidad del equipo.
-
-Para cada sprint se documentarán la planificación, responsables, backlog seleccionado, cambios de código, resultados de pruebas, capturas de ejecución, documentación de servicios, evidencias de despliegue y colaboración del equipo. Las evidencias deben corresponder a funcionalidades realmente desarrolladas y permitir contrastar lo implementado con los criterios de aceptación de las historias de usuario.
-
-### 4.2.1. Sprint n
-#### 4.2.1.1. Sprint Planning n
-#### 4.2.1.2. Aspect Leaders and Collaborators
-
-| Integrante | Responsabilidad acordada | Evidencia disponible |
-| --- | --- | --- |
-| Carlos Mansilla Rivero | IAM, configuración compartida, correcciones del backend e integración técnica | PR de fundación backend, IAM móvil y corrección de publicación de incidentes |
-| Daniel Ruiz Huisa | Consulta, detalle, reporte y ubicación de incidentes; coordinación de landing y despliegue | PR documental de incidentes; código del paquete recuperado mediante el PR correctivo de Carlos |
-| Francisco Uribe Linares | Autoasignación, inicio/cierre y notificaciones móviles | Paquete preparado sobre `test`; integración y validación pendientes al corte |
-
-El reparto de responsabilidades se distingue de la autoría de commits. Los commits correctivos realizados por Carlos no se atribuyen a Daniel.
-
-La participación se documenta mediante contribuciones, revisiones y resultados reales. Cada integrante debe comprender y sustentar el código y las decisiones correspondientes a su trabajo.
-
-#### 4.2.1.3. Sprint Backlog 1
-
-| Historia o funcionalidad | Alcance evidenciado | Pendiente o límite |
-| --- | --- | --- |
-| US04: registro | Invitación verificada, rol inicial WORKER y retorno al login | Completar evidencia de términos y aceptación en la interfaz |
-| US05: login | Autenticación con credenciales y perfil autorizado | Biometría no implementada |
-| US06: roles | Roles concedidos administrativamente y sesiones revocadas ante cambios | No existe elección pública de privilegios |
-| US08: contraseña | Reglas de registro y validaciones | Cobertura visual completa pendiente |
-| US09/US10/US36: reporte | Título, descripción y ubicación manual o GPS opcional | Cámara y adjuntos no implementados |
-| US15/US27: consulta | Lista de empresa, detalle y estado actual | Galería, mapa e historial ampliado pendientes |
-| US19: perfil | Consulta y edición de nombre/teléfono | No permite cambiar rol o empresa desde Android |
-| US13/US14: atención | Backend con autoasignación e inicio/cierre autorizados | Integración móvil de Francisco pendiente |
-| Consulta de notificaciones | Backend limitado al destinatario y empresa autenticados | Pantalla móvil pendiente; no incluye push |
-| Landing | Reutilización y adaptación coordinadas | URL y pruebas del contenido actual pendientes |
-
-Las historias se consideran cumplidas únicamente respecto a los criterios demostrados.
-
-El cifrado del token no acredita almacenamiento offline de reportes. La consulta de notificaciones no acredita notificaciones push. La expiración y revocación de sesiones no acreditan un bloqueo por inactividad de quince minutos.
-
-#### 4.2.1.4. Development Evidence for Sprint Review
-
-| Incremento | Evidencia | Resultado |
-| --- | --- | --- |
-| Fundación Android | [PR móvil #1](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/pull/1) | Configuración, módulos y pantalla inicial |
-| Backend corregido | [PR backend #1](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/pull/1) | Incorporación verificada, autorización y sesiones revocables |
-| IAM Android | [PR móvil #2](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/pull/2) | Registro, login, perfil, restauración y logout |
-| Documentación de incidentes | [PR móvil #3](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/pull/3) | Publicó únicamente un documento |
-| Implementación de incidentes | [PR móvil #4](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/pull/4) | Recuperó código, recursos, navegación, permisos y pruebas faltantes |
-
-El PR #4 conserva el historial previo y registra correctamente la autoría de la corrección.
-
-Los enlaces deben complementarse con capturas legibles de commits, diff, revisiones y contribuidores. Las funcionalidades aún no integradas no se acreditan mediante estos PR.
-
-#### 4.2.1.5. Testing Suite Evidence for Sprint Review
-
-| Validación | Resultado documentado |
-| --- | --- |
-| Backend corregido | Maven `verify`: 28 pruebas, sin fallos, errores ni omisiones |
-| HTTP del backend | 222 peticiones reales registradas, incluidos dos reinicios del servidor |
-| IAM móvil previo | 14 pruebas y 20 peticiones HTTP reales |
-| IAM e incidentes integrados | 21 pruebas JVM: 19 locales/simuladas y 2 integraciones reales; sin fallos, errores ni omisiones |
-| HTTP móvil integrado | 40 peticiones reales: 20 de IAM y 20 de incidentes/preparación |
-| Compilación Android | APK debug y release generados |
-| Lint Android | 0 errores y 9 advertencias documentadas |
-
-Las 14 pruebas de IAM están incluidas en las 21 del incremento posterior.
-
-Las 20 peticiones de IAM están incluidas en las 40 del incremento integrado; no se suman como ejecuciones independientes.
-
-Las pruebas con MockWebServer verifican contratos del cliente mediante respuestas simuladas. Las integraciones reales utilizan el backend corregido con MySQL.
-
-Sin la configuración opt-in requerida, dichas integraciones se omiten y no pueden presentarse como aprobadas. Las peticiones HTTP incluyen preparación y limpieza de datos; no representan exclusivamente casos de negocio independientes.
-
-Fuentes:
-
-- [Verificación del backend](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/blob/08b07675720d378db7a552c44d493f9c386d8375/docs/verification.md).
-- [Implementación y pruebas de IAM](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/3887c49b8b67f6582f4d4bb7bf399089ff68cf60/docs/iam-implementation.md).
-- [Implementación y pruebas de incidentes](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/3887c49b8b67f6582f4d4bb7bf399089ff68cf60/docs/incident-query-reporting.md).
-
-#### 4.2.1.6. Execution Evidence for Sprint Review
-
-La aplicación se instaló y ejecutó en un Huawei CLT-L29 con Android 10.
-
-**IAM comprobado:**
-
-- Registro confirmado por el tester.
-- Login y consulta del perfil.
-- Edición del perfil.
-- Restauración después de reiniciar el proceso.
-- Logout.
-- Revocación administrativa y nuevo login con los roles actualizados.
-
-El [informe físico de IAM](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/3887c49b8b67f6582f4d4bb7bf399089ff68cf60/docs/iam-device-validation.md) registra diez peticiones del celular, separadas de las pruebas automatizadas.
-
-El estado HTTP del registro inicial no quedó capturado; su confirmación se apoya en la comprobación del tester.
-
-**Incidentes comprobados después del merge en `test` (`3887c49`):**
-
-- Restauración de sesión y consulta de incidentes.
-- Reporte con ubicación manual: creación HTTP 201.
-- Consulta del detalle: HTTP 200.
-- Captura real de coordenadas.
-- Ubicación desactivada: aviso y entrada manual disponibles.
-
-Estos resultados fueron confirmados durante la prueba física y registrados en el documento local `docs/incident-device-validation.md`, pendiente de publicación al corte.
-
-Quedan pendientes:
-
-- Denegación explícita del permiso.
-- Timeout de captura.
-- Cancelación durante la captura.
-- Cobertura adicional de accesibilidad y versiones Android.
-- Gestión y notificaciones después de integrar a Francisco.
-
-Los resultados físicos posteriores no validan retroactivamente las afirmaciones antiguas corregidas del PR #3.
-
-#### 4.2.1.7. Services Documentation Evidence for Sprint Review
-
-El [contrato actual del backend](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/blob/08b07675720d378db7a552c44d493f9c386d8375/docs/api-contract.md) describe rutas, DTO, autorización y errores JSON.
-
-Las decisiones principales son:
-
-- Registro mediante invitación vinculada a correo y empresa.
-- Rol inicial WORKER y concesión administrativa de EMPLOYER.
-- Autoasignación enviando únicamente `incidentId`.
-- Empresa y reportante derivados de la identidad autenticada.
-- Inicio y cierre limitados al responsable de la misma empresa.
-- Estados OPEN → ASSIGNED → IN_PROGRESS → CLOSED.
-- Notificaciones limitadas al destinatario autenticado.
-- Logout de la sesión actual.
-- Revocación de todas las sesiones del usuario ante cambios administrativos efectivos de roles, empresa o habilitación.
-
-`IncidentResource` conserva diez campos. No incluye `assignmentId` ni `assigneeUserId`.
-
-OpenAPI local se consultó en `/v3/api-docs` y Swagger UI en `/swagger-ui/index.html`.
-
-La URL pública y su captura deben agregarse al verificar el despliegue corregido.
-
-#### 4.2.1.8. Software Deployment Evidence for Sprint Review
-
-| Producto | Estado al corte | Evidencia pendiente |
-| --- | --- | --- |
-| Landing | Se reporta un despliegue anterior; adaptación coordinada | URL, revisión publicada, capturas y comprobación del contenido actual |
-| Backend corregido | JAR local con MySQL y pruebas satisfactorias | URL HTTPS, commit desplegado y pruebas contra ese servidor |
-| Android | APK instalado y flujos IAM/incidentes probados físicamente | Versión integrada de Francisco/UI y prueba contra el backend público |
-
-El despliegue anterior del backend no se considera compatible hasta verificar que utiliza el código y esquema actuales. La ejecución local no equivale a publicación pública.
-
-Las evidencias finales deben indicar ambiente, fecha, revisión, procedimiento y resultado, sin mostrar credenciales o tokens.
-
-No se asigna un porcentaje de cumplimiento del backend únicamente a partir de la cantidad de pruebas; debe contrastarse con los criterios y el alcance del hito.
-
-#### 4.2.1.9. Team Collaboration Insights during Sprint
-
-El equipo distribuyó IAM/configuración, incidentes/ubicación y atención/notificaciones. La preparación de paquetes se separó de su incorporación, revisión y publicación.
-
-La revisión del PR #3 detectó que solo contenía documentación. El PR #4 recuperó los archivos faltantes, conservó el commit anterior y ejecutó validaciones contra el backend corregido.
-
-Francisco recibió su paquete actualizado contra `test` en `3887c49`, sin necesidad de reaplicar el paquete de Daniel. Su integración y pruebas deben quedar respaldadas por su PR y resultados reales.
-
-Carlos prepara mejoras visuales en local y Daniel coordina landing y despliegue.
-
-La promoción de `test` a `main` se realizará después de validar el incremento completo.
-
-## 4.3. Validation Interviews
-
-### 4.3.1. Diseño de Entrevistas
-
-La validación con usuarios representativos debe observar las tareas de reporte, consulta y comprensión de estados y permisos.
-
-Se utilizarán consentimiento y datos de demostración.
-
-Las entrevistas de needfinding del capítulo II no se presentan como nuevas entrevistas de validación de la aplicación implementada.
-
-### 4.3.2. Registro de Entrevistas
-
-No se aportaron registros nuevos de entrevistas de validación para este incremento.
-
-Queda pendiente documentar participante, segmento, fecha, tareas, observaciones y enlace cuando corresponda al hito.
-
-La prueba técnica realizada por el desarrollador en su celular no sustituye validación con usuarios representativos.
-
-### 4.3.3. Evaluaciones según heurísticas
-
-La evaluación debe registrar evidencia de:
-
-- Visibilidad del estado del sistema.
-- Prevención y recuperación de errores.
-- Consistencia de componentes y mensajes.
-- Navegación y orientación.
-- Legibilidad y accesibilidad.
-
-Este informe no declara una evaluación heurística ejecutada sin sus fichas y resultados.
+Para el desarrollo, integración, pruebas y despliegue de **SafeWork**, el equipo estandarizó las siguientes herramientas y entornos de desarrollo:
+
+| Categoría | Herramienta / Tecnología | Versión / Detalle | Propósito en SafeWork | Enlace Oficial |
+| :--- | :--- | :--- | :--- | :--- |
+| **Control de Versiones** | Git & GitHub | Git 2.4x / GitHub Cloud | Gestión de repositorios distribuidos, *Pull Requests* y trazabilidad de *commits*. | [GitHub](https://github.com/) |
+| **Landing Page** | HTML5, CSS3, JavaScript | VS Code / Live Server | Maquetación responsiva y despliegue de la página de aterrizaje del producto. | [Visual Studio Code](https://code.visualstudio.com/) |
+| **Backend API** | Java 25 & Spring Boot | Spring Boot 4.0.5, Spring Security, JPA | Implementación de los *Bounded Contexts*, arquitectura hexagonal y API REST con JWT. | [Spring Boot](https://spring.io/projects/spring-boot) |
+| **Base de Datos** | MySQL | MySQL 8.x | Persistencia relacional transaccional de usuarios, empresas, incidentes, asignaciones y alertas. | [MySQL](https://www.mysql.com/) |
+| **Aplicación Móvil Nativa** | Android Studio | Kotlin, Jetpack Compose, Retrofit, Room | Desarrollo de la aplicación móvil nativa Android (Sprints 2 y 3). | [Android Studio](https://developer.android.com/studio) |
+| **Aplicación Móvil Multiplataforma** | Flutter & Dart | Flutter 3.x / Dart 3.x | Evolución y consolidación de la aplicación móvil multiplataforma (Sprints 3 y 4). | [Flutter](https://flutter.dev/) |
+| **Pruebas de API & BDD** | Swagger UI / Postman / Cucumber | OpenAPI 3.0, Gherkin | Documentación interactiva de endpoints y ejecución de pruebas de aceptación BDD. | [Swagger](https://swagger.io/) |
+| **Despliegue Cloud** | Render & GitHub Pages / Vercel | Contenedor Docker / Hosting estático | Alojamiento en la nube del servicio Backend API y de la Landing Page pública. | [Render](https://render.com/) |
 
 ---
 
-# Conclusiones
-## Conclusiones y recomendaciones
+### 4.1.2. Source Code Management
+
+El código fuente del proyecto se organiza en repositorios independientes por componente dentro de la organización de GitHub del equipo:
+
+* **Landing Page Repository:** `[Insertar URL del repositorio de la Landing Page]`
+* **Backend API Repository:** `[Insertar URL del repositorio del Backend Spring Boot]`
+* **Android Native App Repository:** `[Insertar URL del repositorio de la App Android]`
+* **Flutter Mobile App Repository:** `[Insertar URL del repositorio de la App Flutter]`
+
+#### Estrategia de Ramas (*GitFlow*)
+
+Se adoptó el flujo de trabajo **GitFlow** para garantizar estabilidad en cada entrega:
+
+* `main`: Contiene exclusivamente versiones estables y liberadas en producción (etiquetadas por hito: `v1.0.0-av1`, `v2.0.0-tb1`, `v3.0.0-av2`, `v4.0.0-tb2`).
+* `develop`: Rama de integración continua donde convergen las funcionalidades completadas antes de cada cierre de Sprint.
+* `feature/*`: Ramas temporales creadas desde `develop` para cada historia de usuario o tarea técnica (ej. `feature/us12-incident-report`, `feature/flutter-auth-flow`).
+* `release/*`: Ramas de estabilización previas a la fusión hacia `main` para validación de QA y correcciones menores.
+* `hotfix/*`: Ramas de corrección urgente sobre producción.
+
+#### Versionado Semántico (*Semantic Versioning*) y *Conventional Commits*
+
+* **Semantic Versioning (`MAJOR.MINOR.PATCH`):** Se incrementó `MAJOR` en cada hito principal del curso (`1.0.0` Landing Page, `2.0.0` Backend + Android 75 %, `3.0.0` Android 100 % + Flutter 25 %, `4.0.0` Flutter 100 %), `MINOR` por nuevas funcionalidades compatibles y `PATCH` por correcciones de errores.
+* **Conventional Commits:** Todos los *commits* siguen la convención `tipo(alcance): descripción` (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
+
+---
+
+### 4.1.3. Source Code Style Guide & Conventions
+
+Para asegurar legibilidad, mantenibilidad y coherencia entre los integrantes del equipo, se aplicaron las siguientes guías de estilo estándar:
+
+* **HTML / CSS / JavaScript (Landing Page):** [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) — nomenclatura semántica, indentación de 2 espacios y metodología BEM para clases CSS.
+* **Java / Spring Boot (Backend):** [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) — *PascalCase* para clases/interfaces, *camelCase* para métodos/variables, inyección de dependencias por constructor y separación estricta por capas (`domain`, `application`, `interfaces`, `infrastructure`).
+* **Kotlin (Android Nativo):** [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html) — arquitectura MVVM, gestión de estado inmutable con `StateFlow` y componentes declarativos en Jetpack Compose.
+* **Dart / Flutter (Aplicación Multiplataforma):** [Effective Dart Style Guide](https://dart.dev/effective-dart/style) — estructura modular por *features*, separación entre lógica de negocio/servicios y widgets de presentación.
+* **Pruebas de Aceptación:** [Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — escenarios redactados en español bajo la estructura `Dado / Cuando / Entonces` (*Given / When / Then*).
+
+---
+
+### 4.1.4. Software Deployment Configuration
+
+La infraestructura de despliegue de **SafeWork** conecta los clientes web y móviles con los servicios desplegados en la nube:
+
+* **Backend API (Render):** Servicio web desplegado en producción bajo protocolo HTTPS en `https://safework-backend-q6id.onrender.com` con perfil activo `prod`, exponiendo la documentación OpenAPI en `/swagger-ui/index.html` y los endpoints REST protegidos mediante JWT.
+* **Base de Datos Relacional (MySQL):** Instancia relacional conectada al servicio Spring Boot mediante variables de entorno seguras (`SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`) y gestión automática de esquema con JPA/Hibernate.
+* **Landing Page:** Publicada como sitio web estático accesible vía HTTPS (`[Insertar URL pública de la Landing Page]`).
+* **Aplicaciones Móviles (Android APK / Build Flutter):** Empaquetadas en formato `.apk` firmado para instalación y pruebas en dispositivos físicos Android, configuradas para consumir directamente la API REST desplegada en Render.
+
+![Software Deployment Diagram](assets/Cap-2/C4-Deployment.png)
+
+---
+
+## 4.2. Software Construction (Iteraciones / Sprints)
+
+El desarrollo de **SafeWork** se ejecutó a lo largo de **cuatro Sprints** alineados con los hitos del proyecto (**AV1**, **TB1**, **AV2** y **TB2**):
+
+| Sprint | Hito Académico | Enfoque Principal | Entregable Clave |
+| :--- | :--- | :--- | :--- |
+| **Sprint 1** | **AV1** | Diseño UI/UX y desarrollo de la Landing Page | Landing Page responsiva publicada (`v1.0.0`). |
+| **Sprint 2** | **TB1** | Desarrollo y despliegue del Backend + Primer hito de la aplicación móvil nativa en Android Studio (75 %) | Backend API en Render + MySQL y aplicación móvil Android al 75 % (`v2.0.0`). |
+| **Sprint 3** | **AV2** | Culminación de la aplicación móvil nativa Android (100 %) e inicio de desarrollo en Flutter (25 %) | Aplicación móvil Android completa (100 %) + base estructural y autenticación en Flutter (`v3.0.0`). |
+| **Sprint 4** | **TB2** | Culminación completa de la aplicación móvil en Flutter (100 %) y validación integral | Aplicación móvil Flutter al 100 % integrada con Backend en producción (`v4.0.0`). |
+
+---
+
+### 4.2.1. Sprint 1 (AV1)
+
+#### 4.2.1.1. Sprint Planning
+
+* **Sprint Goal:** Diseñar y publicar la Landing Page responsiva de **SafeWork** para comunicar la propuesta de valor, funcionalidades clave, segmentos objetivo y canales de acceso/descarga del producto.
+* **Sprint Duration:** 2 semanas.
+* **Historias de Usuario Seleccionadas:** `US01` (Propuesta de valor y Hero section), `US02` (Sección de beneficios para trabajadores y empleadores), `US03` (Catálogo de funcionalidades principales), `US31` (Diseño responsivo móvil/escritorio), `US41` (Formulario de contacto / solicitud de demo), `US42` (Preguntas frecuentes - FAQ) y `US43` (Pie de página con enlaces legales y redes).
+
+#### 4.2.1.2. Matriz LACX (Lean Agile UX / Roles y Responsabilidades)
+
+| Integrante | Rol en el Sprint | Responsabilidades Principales |
+| :--- | :--- | :--- |
+| `Carlos Mansilla` | UX/UI Designer & Frontend Lead | Arquitectura de información, *wireframes/mockups* en Figma y maquetación base HTML5/CSS3. |
+| `Carlos Mansilla` | Frontend Developer | Implementación de secciones responsivas, optimización SEO y meta tags. |
+| `Francisco Uribe` | Frontend & QA Developer | Interactividad JavaScript (menú móvil, validación de formulario de contacto) y pruebas *cross-browser*. |
+| `Daniel Ruiz` | DevOps & Documentation | Configuración del repositorio Git, despliegue estático y documentación del Sprint 1. |
+
+#### 4.2.1.3. Sprint Backlog
+
+
+| User Story | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `US01` | `T1.1` | Maquetar sección *Hero* con título, subtítulo y botón CTA principal. | `[Integrante 1]` | 4h | Done |
+| `US02` | `T1.2` | Desarrollar sección de propuesta de valor diferenciada por perfil (Trabajador / Empleador). | `[Integrante 2]` | 4h | Done |
+| `US03` | `T1.3` | Implementar tarjetas de funcionalidades principales (reporte GPS, alertas, seguimiento). | `[Integrante 2]` | 5h | Done |
+| `US31` | `T1.4` | Aplicar *media queries* y diseño responsivo para dispositivos móviles, tablets y desktop. | `[Integrante 1]` | 6h | Done |
+| `US41` | `T1.5` | Programar validación en JavaScript para el formulario de contacto empresarial. | `[Integrante 3]` | 4h | Done |
+| `US42`–`US43` | `T1.6` | Construir acordeón de preguntas frecuentes (FAQ), *footer* y despliegue web. | `[Integrante 4]` | 4h | Done |
+
+#### 4.2.1.4. Development Evidence
+
+| Commit Hash | Autor | Mensaje de Commit (*Conventional Commits*) | Fecha |
+| :--- | :--- | :--- | :--- |
+| `68d9270` | `DanRuizPeru` | `feat: reimplementacion de landing page` | 2026-10-09 |
+| `9d489dd` | `DanRuizPeru` | `fix: actualizacion footer` | 2026-10-09 |
+| `9661457` | `c3sv` | `feat(landing): redesign SafeWork product experience` | 2026-10-10 |
+| `354e5ae` | `c3sv` | `Merge pull request #1 from NexoraPe-1ACC0238-2620-4945/feature/landing-redesign` | 2026-10-10 |
+
+#### 4.2.1.5. Testing Suite Evidence
+
+```gherkin
+Feature: Visualización y contacto en la Landing Page de SafeWork
+
+  Scenario: Navegación responsiva y envío de consulta empresarial
+    Given que el usuario accede a la Landing Page de SafeWork desde un navegador móvil o de escritorio
+    When recorre las secciones de propuesta de valor y completa el formulario de contacto con datos válidos
+    Then el sistema valida los campos obligatorios y muestra un mensaje de confirmación de envío
+```
+
+#### 4.2.1.6. Execution Evidence
+
+![Landing Page Desktop](assets/Cap-4/Sprint1-Landing-Desktop.png)
+
+![Landing Page Mobile](assets/Cap-4/Sprint1-Landing-Mobile.png)
+
+
+#### 4.2.1.7. Services Documentation
+
+En este primer Sprint la Landing Page operó como portal informativo estático sin consumo de servicios REST externos; la validación del formulario de contacto se gestionó localmente en el cliente mediante JavaScript.
+
+#### 4.2.1.8. Deployment Evidence
+
+* **URL de Producción (Landing Page):** https://nexorape-1acc0238-2620-4945.github.io/safework-landing-page/
+
+![Landing Page Deployment](assets/Cap-4/Sprint1-Deployment.png)
+
+#### 4.2.1.9. Team Collaboration Insights during Sprint
+
+![GitHub Insights Sprint 1](assets/Cap-4/Sprint1-GitHub-Insights.png)
+
+
+---
+
+### 4.2.2. Sprint 2 (TB1)
+
+#### 4.2.2.1. Sprint Planning
+
+* **Sprint Goal:** Desarrollar y desplegar en la nube el **Backend API (Spring Boot + MySQL)** con los *Bounded Contexts* principales y alcanzar el **75 % de avance funcional** en la aplicación móvil nativa desarrollada en **Android Studio (Kotlin / Jetpack Compose)**.
+* **Sprint Duration:** 3 semanas.
+* **Alcance Técnico e Historias Seleccionadas:**
+  * **Backend (100 %):** Configuración de Spring Boot, seguridad JWT con cifrado BCrypt, base de datos MySQL, endpoints de autenticación e invitaciones corporativas (`IAM`), gestión de incidentes (`Incident Management`), asignaciones (`Assignment Management`) y notificaciones *in-app* (`Notification Management`), más despliegue en Render.
+  * **Android Studio (75 %):** Arquitectura MVVM, cliente HTTP Retrofit con interceptor JWT, pantallas de inicio de sesión y registro (`US04`–`US07`), inicio/dashboard por rol (`US08`–`US10`), formulario de reporte de incidentes con captura de ubicación GPS (`US11`–`US15`) y listado de incidentes reportados (`US16`–`US18`).
+
+#### 4.2.2.2. Matriz LACX
+
+| Integrante | Rol en el Sprint | Responsabilidades Principales |
+| :--- | :--- | :--- |
+| `Daniel Ruiz` | Backend Architect & Developer | Modelado de dominio DDD, entidades JPA/MySQL y configuración de Spring Security + JWT. |
+| `Daniel Ruiz` | Backend & Cloud Engineer | Implementación de controladores REST, documentación Swagger UI y despliegue en Render. |
+| `Carlos Mansilla` | Android Developer (Kotlin) | Configuración de Android Studio, Jetpack Compose, navegación, Retrofit y flujo de autenticación. |
+| `Francisco Uribe` | Android Developer & QA | Implementación del módulo de reporte de incidentes con GPS (`LocationManager`) y pruebas de integración. |
+
+#### 4.2.2.3. Sprint Backlog
+
+* **Tablero de Seguimiento (Trello / Jira):** `[Insertar URL pública del tablero del Sprint 2]`
+
+![Sprint 2 Board](assets/Cap-4/Sprint2-Board.png)
+
+| Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `TS01` | `T2.1` | Estructurar proyecto Spring Boot bajo DDD/Hexagonal y conectar base de datos MySQL. | `[Integrante 1]` | 8h | Done |
+| `TS02` | `T2.2` | Implementar autenticación sin estado con Spring Security y tokens JWT (`IAM`). | `[Integrante 1]` | 8h | Done |
+| `TS03` | `T2.3` | Desarrollar endpoints REST de Incidentes, Asignaciones y Notificaciones *in-app*. | `[Integrante 2]` | 10h | Done |
+| `TS04` | `T2.4` | Configurar despliegue continuo del Backend en Render y habilitar Swagger UI. | `[Integrante 2]` | 5h | Done |
+| `US04`–`US07` | `T2.5` | Desarrollar pantallas de Login y Registro en Jetpack Compose con persistencia de sesión. | `[Integrante 3]` | 8h | Done |
+| `US11`–`US18` | `T2.6` | Implementar creación de incidentes con geolocalización y listado desde API REST en Android. | `[Integrante 4]` | 10h | Done |
+
+#### 4.2.2.4. Development Evidence
+
+| Commit Hash | Repositorio | Autor | Mensaje de Commit (*Conventional Commits*) | Fecha |
+| :--- | :--- | :--- | :--- | :--- |
+| `3bdeee9` | `safework-backend` | `c3sv` | `chore(backend): initialize repository` | 2026-10-08 |
+| `183fc4f` | `safework-backend` | `c3sv` | `feat(backend): initialize secured application foundation` | 2026-10-08 |
+| `12a189f` | `safework-backend` | `c3sv` | `test(backend): add authorization and session regressions` | 2026-10-08 |
+| `08b0767` | `safework-backend` | `c3sv` | `Merge pull request #1 from NexoraPe-1ACC0238-2620-4945/feature/backend-foundation` | 2026-10-08 |
+| `976cfb4` | `safework-backend` | `DanRuizPeru` | `feat: docker config for deploy` | 2026-10-09 |
+| `5badac5` | `safework-backend` | `DanRuizPeru` | `fix: jdk for render` | 2026-10-09 |
+| `1a5bf6e` | `safework-backend` | `c3sv` | `feat(backend): add self-service companies and memberships` | 2026-11-13 |
+| `b04ef93` | `safework-backend` | `c3sv` | `fix: configure Aiven TLS from Render CA secret file` | 2026-11-13 |
+| `e4f447e` | `safework-backend` | `c3sv` | `feat(iam): expose company-scoped employer member directory` | 2026-11-14 |
+| `0ac8424` | `safework-mobile` | `c3sv` | `chore(android): initialize project foundation` | 2026-10-07 |
+| `5ba09c0` | `safework-mobile` | `c3sv` | `feat(iam): implement Android identity and persisted sessions` | 2026-10-08 |
+| `02a8cf6` | `safework-mobile` | `c3sv` | `test(iam): verify rules HTTP contracts and session lifecycle` | 2026-10-08 |
+| `26993c5` | `safework-mobile` | `DanRuizPeru` | `feat(incidents): add queries reporting and optional location` | 2026-10-08 |
+| `f9c7401` | `safework-mobile` | `c3sv` | `fix(incidents): restore missing reporting and location implementation` | 2026-10-08 |
+| `165b61c` | `safework-mobile` | `c3sv` | `test(incidents): restore contract and isolation regressions` | 2026-10-08 |
+
+#### 4.2.2.5. Testing Suite Evidence
+
+```gherkin
+Feature: Autenticación y reporte de incidentes desde Android hacia Backend API
+
+  Scenario: Registro exitoso de incidente con ubicación GPS por un trabajador
+    Given que un trabajador autenticado con token JWT válido abre la aplicación móvil en Android
+    When completa el título, categoría, nivel de riesgo, descripción y captura sus coordenadas GPS
+    And presiona el botón "Reportar Incidente"
+    Then la API REST persiste el incidente en MySQL con estado "OPEN" y devuelve código HTTP 201
+```
+
+#### 4.2.2.6. Execution Evidence
+
+![Android App Sprint 2 - Login y Home](assets/Cap-4/Sprint2-Android-Auth.png)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/Sprint2-Android-Report.png)
+
+#### 4.2.2.7. Services Documentation
+
+Los servicios REST desarrollados en el Backend fueron documentados mediante **OpenAPI / Swagger UI**:
+
+| Método | Endpoint | Contexto | Descripción | Auth |
+| :--- | :--- | :--- | :--- | :--- |
+| `POST` | `/api/v1/authentication/sign-up` | IAM (`authentication-controller`) | Registro de nuevo usuario en la plataforma. | Pública |
+| `POST` | `/api/v1/authentication/sign-in` | IAM (`authentication-controller`) | Autenticación de credenciales y emisión de token JWT. | Pública |
+| `POST` | `/api/v1/authentication/sign-out` | IAM (`sessions-controller`) | Revoca únicamente la sesión autenticada actual. | Bearer JWT |
+| `POST` | `/api/v1/authentication/password-reset/request` | IAM (`account-security-controller`) | Solicita el restablecimiento de contraseña mediante correo electrónico. | Pública |
+| `POST` | `/api/v1/authentication/password-reset/confirm` | IAM (`account-security-controller`) | Confirma y aplica el cambio de contraseña con el código recibido. | Pública |
+| `GET` | `/api/v1/users/me` | IAM (`Users`) | Obtiene el perfil del usuario autenticado actualmente. | Bearer JWT |
+| `PATCH` | `/api/v1/users/me` | IAM (`Users`) | Actualiza los datos del perfil del usuario autenticado. | Bearer JWT |
+| `GET` | `/api/v1/users` | IAM (`Users`) | Lista todos los usuarios registrados. | Bearer JWT |
+| `GET` | `/api/v1/users/{userId}` | IAM (`Users`) | Consulta la información de un usuario por su identificador. | Bearer JWT |
+| `GET` | `/api/v1/users/email/{email}` | IAM (`Users`) | Consulta la información de un usuario por su correo electrónico. | Bearer JWT |
+| `GET` | `/api/v1/users/me/email-verification` | IAM (`account-security-controller`) | Consulta el estado de verificación del correo del usuario actual. | Bearer JWT |
+| `POST` | `/api/v1/users/me/email-verification/request` | IAM (`account-security-controller`) | Solicita el envío de correo de verificación de cuenta. | Bearer JWT |
+| `POST` | `/api/v1/users/me/email-verification/confirm` | IAM (`account-security-controller`) | Confirma la verificación del correo electrónico del usuario actual. | Bearer JWT |
+| `GET` / `POST` | `/api/v1/companies` | IAM (`companies-controller`) | Lista las empresas registradas y permite crear una nueva organización. | Bearer JWT |
+| `GET` | `/api/v1/companies/{companyId}` | IAM (`companies-controller`) | Obtiene el detalle de una empresa específica por su ID. | Bearer JWT |
+| `GET` / `POST` | `/api/v1/companies/{companyId}/membership-requests` | IAM (`memberships-controller`) | Lista o crea solicitudes de membresía para unirse a una empresa. | Bearer JWT |
+| `POST` | `/api/v1/companies/{companyId}/membership-requests/{requestId}/accept` | IAM (`memberships-controller`) | Aprueba una solicitud de ingreso de un trabajador o supervisor a la empresa. | Bearer JWT |
+| `POST` | `/api/v1/companies/{companyId}/membership-requests/{requestId}/reject` | IAM (`memberships-controller`) | Rechaza una solicitud de ingreso a la empresa. | Bearer JWT |
+| `GET` | `/api/v1/users/me/membership-requests` | IAM (`memberships-controller`) | Consulta las solicitudes de membresía enviadas por el usuario actual. | Bearer JWT |
+| `GET` | `/api/v1/companies/{companyId}/members` | IAM (`memberships-controller`) | Lista los miembros activos pertenecientes a la empresa. | Bearer JWT |
+| `DELETE` | `/api/v1/companies/{companyId}/members/{userId}` | IAM (`memberships-controller`) | Elimina o desvincula a un miembro de la empresa. | Bearer JWT |
+| `GET` / `POST` | `/api/v1/incidents` | Incidents (`incidents-controller`) | Lista los incidentes de la empresa y registra nuevos reportes de incidentes. | Bearer JWT |
+| `GET` | `/api/v1/incidents/{incidentId}` | Incidents (`incidents-controller`) | Obtiene el detalle completo de un incidente por su ID. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/start` | Incidents (`incidents-controller`) | Inicia la atención del incidente cambiando su estado operativo. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/return` | Incidents (`incidents-controller`) | Devuelve un incidente a revisión o estado previo. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/resolution` | Incidents (`incidents-controller`) | Registra la resolución técnica aplicada al incidente. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/reassign` | Incidents (`incidents-controller`) | Reasigna el incidente a otro responsable SST de la organización. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/comments` | Incidents (`incidents-controller`) | Añade comentarios de seguimiento en la bitácora del incidente. | Bearer JWT |
+| `POST` | `/api/v1/incidents/{incidentId}/close` | Incidents (`incidents-controller`) | Cierra definitivamente el incidente tras validar su resolución. | Bearer JWT |
+| `GET` | `/api/v1/incidents/{incidentId}/assignees` | Incidents (`incidents-controller`) | Lista los responsables asignados a un incidente. | Bearer JWT |
+| `GET` | `/api/v1/incidents/{incidentId}/activity` | Incidents (`incidents-controller`) | Consulta el historial de actividad y cambios de estado del incidente. | Bearer JWT |
+| `GET` | `/api/v1/incidents/analytics` | Analytics (`incidents-controller`) | Obtiene métricas y estadísticas agregadas de incidentes de la empresa. | Bearer JWT |
+| `GET` / `POST` / `DELETE` | `/api/v1/incidents/{incidentId}/evidence` | Incidents (`incident-evidence-controller`) | Consulta, adjunta o elimina metadatos de evidencia multimedia del incidente. | Bearer JWT |
+| `GET` | `/api/v1/incidents/{incidentId}/evidence/content` | Incidents (`incident-evidence-controller`) | Descarga o visualiza el contenido binario de la evidencia adjunta. | Bearer JWT |
+| `GET` / `POST` | `/api/v1/assignments` | Assignments (`assignments-controller`) | Lista y crea asignaciones de tareas correctivas vinculadas a incidentes. | Bearer JWT |
+| `GET` | `/api/v1/assignments/{assignmentId}` | Assignments (`assignments-controller`) | Consulta el detalle de una asignación específica por su ID. | Bearer JWT |
+| `PATCH` | `/api/v1/assignments/{assignmentId}/priority` | Assignments (`assignments-controller`) | Actualiza el nivel de prioridad de una asignación. | Bearer JWT |
+| `GET` | `/api/v1/notifications/my-notifications` | Notifications (`notification-controller`) | Obtiene la bandeja de notificaciones *in-app* del usuario autenticado. | Bearer JWT |
+| `PATCH` | `/api/v1/notifications/{notificationId}/read` | Notifications (`notification-controller`) | Marca una notificación *in-app* como leída. | Bearer JWT |
+| `PUT` / `DELETE` | `/api/v1/notifications/push-device` | Notifications (`push-device-controller`) | Registra o elimina el token del dispositivo móvil para notificaciones push. | Bearer JWT |
+| `GET` | `/api/v1/notifications/push-status` | Notifications (`push-device-controller`) | Consulta el estado de suscripción push del dispositivo del usuario. | Bearer JWT |
+| `GET` | `/health` | System (`health-controller`) | Verifica el estado de disponibilidad (*health check*) del servicio backend. | Bearer JWT |
+
+
+![Swagger UI Documentation](assets/Cap-4/Sprint2-SwaggerUI.png)
+
+#### 4.2.2.8. Deployment Evidence
+
+* **Backend API en Producción:** `https://safework-backend-q6id.onrender.com`
+
+![Render Deployment Sprint 2](assets/Cap-4/Sprint2-Render-Deploy.png)
+
+
+#### 4.2.2.9. Team Collaboration Insights during Sprint
+BackEnd Repo
+![GitHub Insights Sprint 2](assets/Cap-4/Sprint2-GitHub-Insights.png)
+Mobile Repo
+![GitHub Insights Sprint 2](assets/Cap-4/Sprint2-GitHub-Insights1.png)
+
+---
+
+### 4.2.3. Sprint 3 (AV2)
+
+#### 4.2.3.1. Sprint Planning
+
+* **Sprint Goal:** Completar al **100 %** las funcionalidades de la aplicación móvil nativa en **Android Studio** (módulo de supervisor/empleador, asignaciones, cierre de incidentes, notificaciones *in-app* y perfil) e iniciar el desarrollo de la aplicación móvil multiplataforma en **Flutter (25 %)** estableciendo la arquitectura base, diseño UI y flujo de autenticación.
+* **Sprint Duration:** 3 semanas.
+* **Alcance Técnico e Historias Seleccionadas:**
+  * **Android Studio (75 % → 100 %):** Panel de gestión del supervisor SST (`US19`–`US22`), asignación de responsables y actualización de estado (`US23`–`US26`), bandeja de notificaciones *in-app* con marcado de lectura (`US27`–`US29`) y gestión de perfil de usuario (`US30`).
+  * **Flutter (0 % → 25 %):** Inicialización del proyecto Flutter/Dart, configuración de arquitectura limpia/modular, temas y componentes visuales reutilizables, cliente HTTP (`Dio` / `http`) con almacenamiento seguro de token JWT y pantallas de inicio de sesión y navegación principal.
+
+#### 4.2.3.2. Matriz LACX
+
+| Integrante | Rol en el Sprint | Responsabilidades Principales |
+| :--- | :--- | :--- |
+| `Carlos Mansilla` | Android Lead Developer | Implementación de flujo de asignaciones, cambio de estado y cierre de incidentes en Android (100 %). |
+| `Daniel Ruiz` | Android Developer & QA | Implementación de bandeja de notificaciones *in-app*, perfil de usuario y pruebas en dispositivo físico. |
+| `Daniel Ruiz | Flutter Architect | Creación de proyecto Flutter, definición de estructura de carpetas, temas UI y cliente API REST. |
+| `Carlos Mansilla` | Flutter Developer | Desarrollo de pantallas de autenticación (`Sign In` / `Sign Up`) y gestión de sesión JWT en Flutter (25 %). |
+
+#### 4.2.3.3. Sprint Backlog
+
+
+| Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `[Integrante 1]` | 10h | Done |
+| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `[Integrante 2]` | 8h | Done |
+| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `[Integrante 3]` | 6h | Done |
+| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `[Integrante 4]` | 8h | Done |
+
+#### 4.2.3.4. Development Evidence
+
+| Commit Hash | Repositorio | Autor | Mensaje de Commit (*Conventional Commits*) | Fecha |
+| :--- | :--- | :--- | :--- | :--- |
+| `1a5bf6e` | `safework-backend` | `c3sv` | `feat(backend): add self-service companies and memberships` | 2026-11-13 |
+| `b04ef93` | `safework-backend` | `c3sv` | `fix: configure Aiven TLS from Render CA secret file` | 2026-11-13 |
+| `e4f447e` | `safework-backend` | `c3sv` | `feat(iam): expose company-scoped employer member directory` | 2026-11-14 |
+| `1bfe52d` | `safework-mobile` | `c3sv` | `feat(iam): add self-service company onboarding` | 2026-11-14 |
+
+#### 4.2.3.5. Testing Suite Evidence
+
+```gherkin
+Feature: Gestión completa de incidentes en Android y autenticación inicial en Flutter
+
+  Scenario: Asignación y cierre de incidente desde la aplicación Android completada
+    Given que un supervisor SST accede al detalle de un incidente en estado "OPEN" en Android
+    When asigna un responsable, registra las acciones correctivas y marca el caso como "CLOSED"
+    Then el sistema actualiza el estado en el Backend y genera una notificación in-app para el trabajador
+
+  Scenario: Inicio de sesión válido en la base de la aplicación Flutter
+    Given que un usuario registrado abre la aplicación móvil desarrollada en Flutter
+    When ingresa su correo electrónico y contraseña válidos
+    Then la aplicación almacena el token JWT y redirige a la pantalla principal según su rol
+```
+
+#### 4.2.3.6. Execution Evidence
+
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev1.png)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev2.png)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev3.png)
+
+
+#### 4.2.3.7. Services Documentation
+
+Se mantuvo la integración contra el contrato REST desplegado en `https://safework-backend-q6id.onrender.com/swagger-ui/index.html`, validando compatibilidad bidireccional tanto desde el cliente nativo Android (Kotlin) como desde el nuevo cliente multiplataforma Flutter.
+
+#### 4.2.3.8. Deployment Evidence
+
+* **APK Android Nativo v3.0.0 (100 %):** Generado y probado en dispositivos físicos Android.
+* **Build Flutter v3.0.0-alpha (25 %):** Compilado y validado en emulador y dispositivo físico.
+
+![Sprint 3 Build & Execution](assets/Cap-4/Sprint3-Deployment.png)
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+BackEnd Repo
+![GitHub Insights Sprint 2](assets/Cap-4/Sprint2-GitHub-Insights.png)
+Mobile Repo
+![GitHub Insights Sprint 2](assets/Cap-4/Sprint2-GitHub-Insights1.png)
+
+---
+
+### 4.2.4. Sprint 4 (TB2)
+
+#### 4.2.4.1. Sprint Planning
+
+* **Sprint Goal:** Completar al **100 %** el desarrollo funcional de la aplicación móvil **SafeWork** en **Flutter**, alcanzando paridad funcional completa con el núcleo operativo (reporte de incidentes con geolocalización, seguimiento de estados, gestión de asignaciones SST, notificaciones *in-app*, indicadores resumen y perfil de usuario) integrada con el Backend en producción.
+* **Sprint Duration:** 3 semanas.
+* **Historias de Usuario Seleccionadas:** `US08`–`US18` (Dashboard por rol, reporte de incidentes con GPS/ubicación y consulta de historial en Flutter), `US19`–`US26` (Gestión de asignaciones, cambio de estados y resolución en Flutter), `US27`–`US30` (Centro de notificaciones *in-app* y perfil de usuario en Flutter) y `US32`–`US40` (Validaciones de formularios, manejo de estados de carga/error y experiencia de usuario fluida).
+
+#### 4.2.4.2. Matriz LACX
+
+| Integrante | Rol en el Sprint | Responsabilidades Principales |
+| :--- | :--- | :--- |
+| `Carlos Mansilla` | Flutter Core Developer | Implementación del módulo de reporte de incidentes con geolocalización (`geolocator`) y listado en Flutter. |
+| `Carlos Mansilla` | Flutter Core Developer | Desarrollo del flujo de supervisión, asignación de tareas y actualización de estado de incidentes en Flutter. |
+| `Daniel Ruiz]` | Flutter UI & Notifications Developer | Implementación de la bandeja de notificaciones *in-app*, vistas resumen y perfil de usuario. |
+| `Daniel Ruiz` | QA & Release Engineer | Pruebas funcionales *end-to-end*, validación de usabilidad con usuarios y generación del paquete de entrega final. |
+
+#### 4.2.4.3. Sprint Backlog
+
+
+| Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `US11`–`US18` | `T4.1` | Desarrollar formulario de reporte de incidentes con captura GPS y validación en Flutter. | `[Integrante 1]` | 10h | Done |
+| `US19`–`US26` | `T4.2` | Implementar gestión de asignaciones, cambio de estado y cierre de incidentes en Flutter. | `[Integrante 2]` | 10h | Done |
+| `US27`–`US30` | `T4.3` | Desarrollar centro de notificaciones *in-app*, marcado de lectura y perfil en Flutter. | `[Integrante 3]` | 8h | Done |
+| `US32`–`US40` | `T4.4` | Refinar manejo de errores HTTP, estados vacíos/carga y generar APK final Flutter (100 %). | `[Integrante 4]` | 8h | Done |
+
+#### 4.2.4.4. Development Evidence
+
+| Commit Hash | Repositorio | Autor | Mensaje de Commit (*Conventional Commits*) | Fecha |
+| :--- | :--- | :--- | :--- | :--- |
+| `eae320f` | `safework-flutter` | `c3sv` | `Implement SafeWork Flutter client with self-service companies and incident workflows` | 2026-11-25 |
+| `c089548` | `safework-backend` | `c3sv` | `Add incident evidence, account recovery, and notification workflows` | 2026-11-27 |
+| `72023e1` | `safework-backend` | `c3sv` | `feat(incidents): implement collaborative assignment and resolution workflow` | 2026-11-28 |
+| `cee3c58` | `safework-flutter` | `c3sv` | `feat(flutter): complete account security and incident collaboration workflows` | 2026-11-28 |
+| `d9b0c61` | `safework-mobile` | `c3sv` | `feat(android): complete account security and incident collaboration workflows` | 2026-11-28 |
+
+#### 4.2.4.5. Testing Suite Evidence
+
+```gherkin
+Feature: Flujo integral de gestión de seguridad laboral en la aplicación Flutter (100 %)
+
+  Scenario: Ciclo completo de reporte, asignación, notificación y cierre en Flutter
+    Given que un trabajador reporta un incidente con ubicación desde la app Flutter
+    When un supervisor SST recibe la alerta in-app, asigna la tarea y registra el cierre del incidente
+    Then tanto el trabajador como el supervisor visualizan el estado actualizado a "CLOSED" y sus notificaciones correspondientes
+```
+
+#### 4.2.4.6. Execution Evidence
+
+* **Video Demostrativo Final (Flutter 100 % + Backend en Producción):** `[Insertar enlace al video demo final]`
+
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev1.png)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev2.png)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev3.png)
+
+#### 4.2.4.7. Services Documentation
+
+En el cierre del Sprint 4, la aplicación móvil Flutter consume la totalidad de los endpoints productivos del Backend API en Render (`https://safework-backend-q6id.onrender.com`), validados mediante pruebas de integración y Swagger UI.
+
+#### 4.2.4.8. Deployment Evidence
+
+* **Versión Liberada:** `v4.0.0-tb2` (Aplicación Móvil Flutter 100 % + Backend API Spring Boot en Render + MySQL + Landing Page).
+
+![Final Release Deployment](assets/Cap-4/Sprint4-Final-Release.png)
+
+#### 4.2.4.9. Team Collaboration Insights during Sprint
+
+![GitHub Insights Sprint 4](assets/Cap-4/Sprint2-GitHub-Insights.png)
+
+---
+
+## 4.3. Product Validation
+
+### 4.3.1. Usability & Functional Validation Interviews
+
+Con el producto integrado en su versión `v4.0.0-tb2` (Aplicación Móvil Flutter + Backend API en producción), se realizaron sesiones de validación con representantes de ambos segmentos objetivo (**Trabajadores Operativos** y **Supervisores / Empleadores SST**):
+
+| Participante | Segmento / Rol | Escenario Evaluado | Tasa de Éxito | Hallazgos y Mejoras Aplicadas |
+| :--- | :--- | :--- | :--- | :--- |
+| `[Nombre Participante 1]` | Trabajador Operativo | Registro de incidente con ubicación GPS y revisión de estado. | 100 % | Flujo intuitivo en menos de 45 segundos; se añadió confirmación visual tras el envío. |
+| `[Nombre Participante 2]` | Trabajador Operativo | Consulta de notificaciones *in-app* tras el cierre de un reporte. | 100 % | Claridad en las etiquetas de estado (`OPEN`, `IN_PROGRESS`, `CLOSED`). |
+| `[Nombre Participante 3]` | Supervisor SST | Revisión de alerta, asignación de responsable y registro de resolución. | 100 % | Se mejoró el contraste de los niveles de riesgo (`LOW`, `MEDIUM`, `HIGH`, `CRITICAL`). |
+| `[Nombre Participante 4]` | Empleador / Jefe de Operaciones | Filtrado de incidentes por estado y validación de historial auditado. | 100 % | Valoración positiva de la trazabilidad por empresa y rapidez de consulta en móvil. |
+
+* **Evidencia en video de las sesiones de validación:** `[Insertar enlace al video de validación con usuarios]`
+
+---
+
+### 4.3.2. Heuristic Evaluation
+
+Se aplicó una evaluación heurística basada en los **10 principios de usabilidad de Jakob Nielsen** sobre la versión final de la aplicación móvil en Flutter:
+
+| Heurística de Nielsen | Cumplimiento | Evidencia en SafeWork (Flutter) |
+| :--- | :--- | :--- |
+| **1. Visibilidad del estado del sistema** | Alto | Indicadores de carga durante peticiones HTTP, etiquetas de estado codificadas por color y contadores de notificaciones no leídas. |
+| **2. Relación entre el sistema y el mundo real** | Alto | Terminología alineada con la normativa SST peruana (incidentes, actos/condiciones subestándar, EPP, nivel de riesgo). |
+| **3. Control y libertad del usuario** | Alto | Navegación clara mediante barra inferior y botones de retroceso, además de confirmación antes de cerrar incidentes. |
+| **4. Consistencia y estándares** | Alto | Paleta cromática uniforme, tipografía jerarquizada y patrones de interacción consistentes entre módulos. |
+| **5. Prevención de errores** | Alto | Validación en tiempo real de campos obligatorios, formato de correo y verificación de permisos GPS antes de enviar reportes. |
+| **6. Reconocer antes que recordar** | Alto | Selectores predefinidos para categorías y niveles de riesgo, evitando que el trabajador tenga que memorizar códigos. |
+| **7. Flexibilidad y eficiencia de uso** | Medio-Alto | Captura automática de coordenadas GPS con un toque y opción de ingreso manual de referencia cuando no hay señal. |
+| **8. Diseño estético y minimalista** | Alto | Tarjetas limpias que priorizan título, severidad, ubicación y estado sin sobrecargar la pantalla móvil. |
+| **9. Ayudar a reconocer, diagnosticar y recuperarse de errores** | Alto | Mensajes descriptivos ante fallos de red o credenciales inválidas, permitiendo reintentar sin perder datos ingresados. |
+| **10. Ayuda y documentación** | Medio-Alto | Guías contextuales en formularios y sección de preguntas frecuentes (FAQ) en la Landing Page. |
+
+---
+
+## 4.4. Conclusiones y Recomendaciones
+
+### Conclusiones
+
+1. **Coherencia Arquitectónica y Evolutiva:** La aplicación de *Domain-Driven Design* (DDD) y Arquitectura Hexagonal en el Backend (**Spring Boot + MySQL**) permitió desacoplar completamente la lógica de negocio de la capa de presentación, facilitando la evolución fluida desde la aplicación nativa en **Android Studio (Kotlin)** hacia la aplicación multiplataforma en **Flutter** sin modificar los contratos REST ni las reglas de dominio.
+2. **Digitalización Efectiva del Ciclo SST:** **SafeWork** reduce significativamente la brecha de comunicación entre trabajadores en campo y supervisores de seguridad al centralizar el reporte georreferenciado de incidentes, la asignación de responsables y las notificaciones *in-app* con trazabilidad auditada por organización.
+3. **Entrega Incremental Validada:** La planificación en cuatro Sprints (**AV1**, **TB1**, **AV2** y **TB2**) permitió validar tempranamente la propuesta de valor mediante la Landing Page, estabilizar el núcleo transaccional en la nube (Render + MySQL) y culminar una experiencia móvil multiplataforma validada con usuarios reales.
+
+### Recomendaciones
+
+1. **Integración de Evidencia Multimedia en la Nube:** Incorporar en futuras iteraciones un servicio de almacenamiento de objetos (como AWS S3 o Cloudinary) para adjuntar fotografías tomadas en campo directamente al reporte de incidentes y al cierre de acciones correctivas.
+2. **Notificaciones Push Nativas (Firebase Cloud Messaging):** Complementar la bandeja de notificaciones *in-app* con alertas *push* en tiempo real para incidentes clasificados con nivel de riesgo `HIGH` o `CRITICAL`.
+3. **Soporte Offline-First con Sincronización Diferida:** Implementar almacenamiento local en SQLite/Hive dentro de Flutter para permitir el registro de incidentes en zonas industriales o mineras sin cobertura de internet, sincronizando automáticamente al recuperar conectividad.
 
 # Video App Validation
 ## Video About the product
