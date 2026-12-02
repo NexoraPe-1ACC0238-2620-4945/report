@@ -181,7 +181,6 @@
       - [3.1.4.3. Mobile Applications Mock-ups](#3143-mobile-applications-mock-ups)
       - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
       - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
-  - [](#-1)
 - [Capítulo IV: Software Construction, Validation \& Deployment](#capítulo-iv-software-construction-validation--deployment)
   - [4.1. Software Configuration Management](#41-software-configuration-management)
     - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
@@ -247,8 +246,7 @@
 </div>
 
 ---
-<div style="page-break-after: always;">
-
+<div style="page-break-after: always;"></div>
 # Student Outcome
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
@@ -2742,8 +2740,6 @@ La evaluación de la interfaz móvil se complementa con pruebas automatizadas y 
 Las guías de estilo establecen criterios de identidad, consistencia, accesibilidad y comportamiento de los componentes. Se busca que la experiencia sea reconocible entre la Landing Page y ambos clientes móviles, sin exigir que todos los productos utilicen la misma tecnología o exactamente los mismos valores de diseño. Android y Flutter emplean componentes Material 3; el sitio estático utiliza HTML, CSS y JavaScript.
 
 Ambos clientes adoptan un enfoque declarativo de interfaces mediante Jetpack Compose y Flutter, respectivamente (Android Developers, s. f.; Flutter, s. f.). La descripción de las guías de estilo se contrastó con la configuración de los temas de los clientes Android y Flutter y la hoja de estilos de la Landing Page (NexoraPe, 2026a, 2026c, 2026d).
-
-F. Las fuentes técnicas adicionales de frameworks y herramientas utilizadas deben incorporarse a la bibliografía cuando se cierre el capítulo IV, con su cita correspondiente en el texto. Revisar que todos los autores y fechas coincidan. Los enlaces institucionales SUNAFIL y MTPE se conservan del informe; el contenido completo de la página SUNAFIL no pudo reabrirse en la revisión actual. Verificar antes de exportar las cifras y la fecha originales, sin reemplazarlas por cifras de otra publicación.
 
 #### 3.1.1.1. General Style Guidelines
 
