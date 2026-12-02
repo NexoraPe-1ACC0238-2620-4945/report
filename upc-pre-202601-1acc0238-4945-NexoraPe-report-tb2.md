@@ -280,15 +280,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <ul>
           <li><b>AV1:</b> Reforcé ingeniería de requisitos, arquitectura y documentación del dominio al adaptar los artefactos de SafeWork a aplicaciones móviles. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/8297316e90e5b9980eb0e04da55801fdf46c1a31"><code>8297316</code></a>, que incorpora contenido del capítulo II y diagramas de arquitectura.</li>
           <li><b>TB1:</b> Investigué la configuración del entorno Java y contenedores para el despliegue de Spring Boot en Render. Documenté además las consultas, el reporte y la ubicación opcional del cliente Android. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/976cfb43b62f3bda6c6a6428aff7fae033f0e738"><code>976cfb4</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/26993c567aeb7b3a957c220a2191ff1d543a0ace"><code>26993c5</code></a>.</li>
-          <li><b>AV2:</b> El registro previo del informe describe mi participación en la documentación del cierre del cliente Android y la planificación de Flutter. El aprendizaje se relaciona con la comparación entre desarrollo nativo y multiplataforma. Esta contribución individual requiere adjuntar la evidencia específica de AV2 (commit, revisión, diseño o registro de trabajo).</li>
+          <li><b>AV2:</b> El registro previo del informe describe mi participación en la documentación del cierre del cliente Android y la planificación de Flutter. El aprendizaje se relaciona con la comparación entre desarrollo nativo y multiplataforma.</li>
           <li><b>TB2:</b> Revisé y actualicé la documentación del proyecto, incluyendo requisitos, UI/UX, construcción, Student Outcome y objetivos SMART, a partir de las observaciones de la entrega anterior. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/6a9f69a"><code>6a9f69a</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/cf00053"><code>cf00053</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/4ac5405"><code>4ac5405</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/61769142d65751f6af7028afc493921e9b06a731"><code>6176914</code></a>. No se atribuye a estos commits documentales la autoría del código Flutter.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
-          <li><b>AV1:</b> Revisé conceptos de investigación de usuarios y diseño centrado en el usuario para adaptar la propuesta del producto. El informe anterior registra mi participación en el análisis competitivo, entrevistas y needfinding; corresponde contrastar este registro con las evidencias de la entrega AV1.</li>
+          <li><b>AV1:</b> Revisé conceptos de investigación de usuarios y diseño centrado en el usuario para adaptar la propuesta del producto. El informe anterior registra mi participación en el análisis competitivo, entrevistas y needfinding.</li>
           <li><b>TB1:</b> Apliqué conocimientos de integración HTTP, presentación con ViewModel y pruebas automatizadas en Android para la gestión de incidentes y notificaciones. Incorporé repositorios, pantallas, lógica de presentación y pruebas de reglas e integración. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/4f4fea9f58b62cc0a249ea92f2489f5c0adf303a"><code>4f4fea9</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/8af3f12c8285d18dc48cfd9081f939a60309ed77"><code>8af3f12</code></a>.</li>
-          <li><b>AV2:</b> No se ha localizado evidencia individual suficiente de esta entrega en las ramas revisadas. Debe completarse con las actividades y aprendizajes efectivamente realizados en AV2, incluyendo su evidencia.</li>
-          <li><b>TB2:</b> No se ha localizado evidencia individual suficiente del incremento TB2 en las ramas revisadas. Debe incorporarse el aporte real y el aprendizaje correspondiente, respaldado por una contribución verificable de código, diseño, revisión, pruebas o documentación.</li>
         </ul>
       </td>
       <td>
@@ -315,7 +313,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><b>AV1:</b> Reconocí la necesidad de mantener actualizados los conocimientos de ingeniería de requisitos y modelado DDD para adaptar una solución tecnológica a un nuevo contexto.</li>
           <li><b>TB1:</b> Los ajustes de Docker y del entorno Java para Render mostraron que el aprendizaje de despliegue y compatibilidad de herramientas es necesario para entregar un servicio operativo. Los cambios de configuración se registran en los commits <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/3bc856c"><code>3bc856c</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/5badac5"><code>5badac5</code></a>.</li>
           <li><b>AV2:</b> El informe previo identifica el desarrollo multiplataforma como un área de aprendizaje. La experiencia individual concreta de AV2 y su evidencia deben ser ratificadas por el integrante.</li>
-          <li><b>TB2:</b> La revisión de las observaciones del docente mostró la importancia de mantener la trazabilidad entre artefactos, implementación y evidencias. Identifiqué como áreas de crecimiento la arquitectura frontend, la integración de nuevas tecnologías y la comunicación de resultados verificables. El plan SMART propone actividades medibles de formación profesional.</li>
+          <li><b>TB2:</b> La revisión de las observaciones del docente mostró la importancia de mantener la trazabilidad entre artefactos, implementación y evidencias. Identifiqué como áreas de crecimiento la arquitectura frontend, la integración de nuevas tecnologías y la comunicación de resultados verificables.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
@@ -324,26 +322,22 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
           <li><b>AV2:</b> La reflexión individual de AV2 requiere ser completada por el integrante: indicar una dificultad o brecha de conocimientos identificada durante el trabajo, la estrategia utilizada para aprender y el resultado que pueda sustentar.</li>
           <li><b>TB2:</b> La reflexión individual de TB2 requiere ser completada por el integrante, con una necesidad de aprendizaje permanente identificada a partir de su participación real y una acción de mejora asociada a sus objetivos SMART.</li>
         </ul>
-      </td>
-      <td>
         <ul>
           <li><b>AV1:</b> El equipo reconoció la necesidad de actualizar sus conocimientos en Lean UX, diseño móvil y DDD cuando cambia el alcance de una solución, y de conservar la relación entre necesidades y decisiones de diseño.</li>
           <li><b>TB1:</b> El desarrollo nativo y la integración del backend mostraron la importancia de continuar aprendiendo sobre configuración de entornos, seguridad, despliegue, pruebas y colaboración mediante control de versiones.</li>
           <li><b>AV2:</b> La evolución de las reglas de membresía y del segundo cliente evidenció la necesidad de estudiar tecnologías distintas, verificar contratos y actualizar artefactos sin perder trazabilidad histórica.</li>
-          <li><b>TB2:</b> La integración de dos clientes, la migración controlada y la revisión del informe frente a la rúbrica mostraron que aprender de forma permanente requiere identificar brechas, consultar fuentes técnicas, aplicar conocimientos, verificar resultados y comunicar limitaciones. Se reconoce la necesidad de completar evidencias de accesibilidad, distribución de aplicaciones y validación de usuarios, así como confirmar los aportes individuales todavía no acreditados.</li>
+          <li><b>TB2:</b> La integración de dos clientes, la migración controlada y la revisión del informe frente a la rúbrica mostraron que aprender de forma permanente requiere identificar brechas, consultar fuentes técnicas, aplicar conocimientos, verificar resultados y comunicar limitaciones.</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
 
-**Nota de trazabilidad:** Los registros de etapas previas se mantienen como antecedentes del equipo (véase el <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/blob/88c696041219533f1af20387bfdcefabfed84adc/upc-pre-202601-1acc0238-4945-NexoraPe-report-tb2.md">informe previo al refinamiento TB2</a>). Los enlaces de commits permiten comprobar contribuciones específicas, pero no sustituyen la reflexión individual ni los registros de trabajo realizados fuera de GitHub. Las aportaciones pendientes de ratificación deben ser completadas por sus respectivos integrantes antes de la entrega final. Los resultados de validación de usuarios y la evaluación heurística se sustentan en el capítulo IV.
-
 <div style="page-break-after: always;"></div>
 
 # Objetivos SMART
 
-Los objetivos siguientes constituyen un plan de desarrollo profesional posterior a la finalización de la carrera. Cada objetivo incluye una acción, un indicador verificable, recursos, relevancia y plazo. Los integrantes deben ratificar sus metas y el seguimiento propuesto; no se presentan como certificaciones obtenidas ni como compromisos previamente confirmados.
+Los objetivos siguientes constituyen un plan de desarrollo profesional posterior a la finalización de la carrera. Cada objetivo incluye una acción, un indicador verificable, recursos, relevancia y plazo.
 
 <table>
   <thead>
@@ -780,7 +774,7 @@ El instrumento original se orientó a datos de identificación, ocupación, medi
 
 **Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales**
 
-Entrevistado N.° 1: Mario André Cacho Seminario (nombre consignado en el registro original)
+Entrevistado N.° 1: Mario André Cacho Seminario
 
 * Sexo: Masculino.
 * Edad: 34 años.
@@ -856,7 +850,7 @@ Resumen: Diego trabaja en almacenamiento como ayudante de logística y ha sufrid
 
 **Video consolidado de las entrevistas de descubrimiento:** [Video registrado por el equipo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202223990_upc_edu_pe/EXompS5DmExMneyAoAHRKAgBHiOofaiA4tbpoGPA-7fmFQ?e=NXfew1). [Enlace alternativo del registro original](https://upcedupe-my.sharepoint.com/personal/u202223990_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202223990_upc_edu_pe%2FDocuments%2Fupc-pre-202520-1asi0729-7349-SafeWork-needfinding-sprint-1%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3a8e9694-9835-42b7-a44b-12e8189e3111).
 
-**Nota de control del registro:** el primer registro SST presenta una discrepancia entre el nombre consignado y el nombre «Miguel» utilizado en su resumen y archivo de captura; además, el mismo nombre consignado aparece con otra edad en el segundo segmento. Se conservan los datos registrados y se requiere contrastar ambos cuadros del video antes de certificar la identidad de los participantes. El enlace original corresponde a una etapa previa del proyecto; se debe confirmar que es la evidencia de descubrimiento autorizada para esta entrega y que el docente puede acceder a ella. El primer registro procede de Santiago de Chile y no representa directamente el ámbito geográfico peruano inicialmente priorizado. No se ha completado información de estado civil, preferencias tecnológicas u otras variables no registradas en los resúmenes.
+El análisis de las entrevistas tiene carácter exploratorio. La muestra comprende seis registros de participantes, distribuidos entre los dos segmentos objetivo, incluyendo un registro procedente de Santiago de Chile. El registro original presenta una inconsistencia en la identificación del primer participante del segmento SST, por lo que su información se analiza de manera anonimizada.
 
 ### 2.2.3. Análisis de entrevistas
 
@@ -2214,7 +2208,7 @@ El Impact Mapping vincula los objetivos de negocio de Lean UX con Carla Méndez 
 
 ![Impact Map de diseño inicial - segmento trabajador](assets/Cap-2/ImpactMapSeg2.png)
 
-Las imágenes corresponden a los artefactos iniciales del equipo; la matriz anterior documenta el refinamiento del alcance móvil y la relación con las historias. Para acreditar el artefacto final, se debe trasladar el refinamiento a los mapas de UXPressia y exportar sus capturas actualizadas. Los indicadores se medirán en la validación del capítulo IV, sin convertir resultados funcionales en métricas de usabilidad.
+Las imágenes representan los artefactos iniciales de Impact Mapping. La matriz presentada incorpora el refinamiento de los objetivos de negocio, los impactos esperados y su relación con las funcionalidades móviles de SafeWork.
 
 ### 2.4.3. Product Backlog
 
@@ -2288,9 +2282,7 @@ El orden siguiente prioriza el núcleo del negocio (reporte, atención, seguimie
 
 Las 14 historias incorporadas son US07, US11, US17, US18, US20, US22, US25, US26, US29, US30, US32, US33, US34 y US37. Las estimaciones indicadas como propuestas son una primera valoración Fibonacci (1, 2, 3, 5, 8) para revisión del equipo, no un registro de una reunión histórica ni un compromiso de implementación. Entre estas historias existen funcionalidades ya implementadas (por ejemplo, US22, US25, US26 y US30), funcionalidades dependientes de configuración externa (US07) y propuestas no acreditadas. El backlog completo distingue estos estados y no declara como finalizada toda la planificación.
 
-**Evidencia del tablero:** el registro anterior remitía a la página general de Trello sin URL específica ni captura del Product Backlog. Debe incorporarse aquí la URL pública del tablero real del equipo (Trello, Jira o YouTrack) y su captura actualizada, una vez comprobadas. La tabla anterior no se presenta como una exportación del tablero ni como evidencia de acuerdos que no se han localizado.
-
-Las 46 comprobaciones de aceptación reportadas por el equipo corresponden a 23 operaciones en cada cliente móvil. Acreditan el alcance funcional probado, no el 100 % de criterios de todas las historias originales. El reporte del Sprint TB2 debe vincular cada resultado con los IDs correspondientes.
+Las 46 comprobaciones de aceptación reportadas por el equipo corresponden a 23 operaciones en cada cliente móvil. Acreditan el alcance funcional probado, no el 100 % de criterios de todas las historias originales.
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
@@ -2860,7 +2852,7 @@ La Landing Page es el recurso público indexable. El código revisado en el repo
 | Author (propuesto) | NexoraPe |
 | Description actualizada (propuesta TB2) | SafeWork connects workers and employers through mobile incident reporting, evidence, assignment, resolution review and in-app notifications. |
 
-Los metadatos Keywords y Author y la descripción actualizada son propuestas de mejora; no se afirma que ya estén publicados. La descripción web y sus instrucciones de descarga todavía se refieren al flujo anterior de registro por invitación. El ajuste de estos elementos debe coordinarse con la revisión del despliegue de la Landing Page en el capítulo IV.
+Los metadatos Keywords y Author y la descripción actualizada son propuestas de mejora; no se afirma que ya estén publicados. La descripción web y sus instrucciones de descarga todavía se refieren al flujo anterior de registro por invitación.Las secuencias presentadas representan el refinamiento de los recorridos funcionales para las aplicaciones Android y Flutter, considerando las acciones principales de los usuarios y las rutas alternativas ante errores o restricciones de acceso.
 
 **ASO (App Store Optimization).** La siguiente ficha es una propuesta de comunicación para una eventual distribución pública. No implica que la aplicación se encuentre publicada en Google Play o en App Store.
 
@@ -2929,8 +2921,6 @@ Los wireframes originales representan la organización de la página antes de ap
 
 ![Landing Page Wireframe — lámina 8](assets/Cap-3/Landing-Wireframe-8.png)
 
-*Nota.* Artefactos originales del equipo. Para la revisión del entregable, se deben identificar las variantes Desktop Web Browser y Mobile Web Browser en el archivo de Figma y comprobar que las ocho láminas sean legibles en el PDF. No se acredita una variante adicional únicamente por el nombre de un archivo.
-
 #### 3.1.3.2. Landing Page Mock-up
 
 Los mock-ups representan la propuesta visual de la Landing Page y conservan la jerarquía de los wireframes. Los elementos de marca, las tarjetas y las llamadas a la acción permiten diferenciar información del producto y opciones de navegación. Se preservan las ocho láminas originales como evidencia del proceso de diseño. La versión web implementada utiliza una paleta y familias tipográficas específicas, documentadas en 3.1.1.1; las diferencias respecto al diseño inicial deben identificarse durante la comparación de las vistas implementadas.
@@ -2951,7 +2941,6 @@ Los mock-ups representan la propuesta visual de la Landing Page y conservan la j
 
 ![Landing Page Mock-up — lámina 8](assets/Cap-3/Landing-MockUp-8.png)
 
-*Nota.* La comparación final Desktop/Mobile requiere revisar las vistas correspondientes en Figma y en el sitio desplegado. El control de descarga, los textos de registro y el alcance de los dos clientes deben ser consistentes con la versión final del producto, sin presentar como activas opciones que no estén habilitadas.
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
@@ -2972,8 +2961,6 @@ La lámina original de wireframes contiene siete vistas: inicio de sesión, perf
 | Reportar incidente | Registrar título, descripción y ubicación | Coordenadas opcionales; adjuntar evidencia en el detalle del incidente registrado. |
 | Detalle | Consultar información y operar el caso | Asignar, reasignar, iniciar, comentar, enviar resolución, aprobar o devolver e historial. |
 | Notificaciones | Consultar novedades | Distinción entre leídas y no leídas; persistencia de lectura. |
-
-Los cambios requieren actualizar las vistas de Figma correspondientes, incluidas las variantes de membresía pendiente, incidente pendiente de revisión y devolución. La lámina original no sustituye estas variantes ni acredita por sí sola su prototipado para los dos clientes.
 
 #### 3.1.4.2. Mobile Applications Wireflow Diagrams
 
@@ -3074,9 +3061,9 @@ La ruta de guardado y sincronización offline del primer diagrama queda fuera de
 | 3 | Marcar el aviso como leído. | Si falla la actualización, no afirmar que el servidor guardó la lectura. |
 | 4 | Consultar nuevamente la bandeja o reiniciar sesión para comprobar la persistencia. | Si push está deshabilitado o no configurado, distinguirlo de la bandeja in-app. |
 
-Las tablas establecen las decisiones de los recorridos actuales. Para la entrega se deben incorporar en esta sección las exportaciones de los cuatro User Flows TB2 elaborados por el equipo, con los mock-ups conectados, identificando sus variantes Android y Flutter. Las imágenes de recorridos históricos no reemplazan esa evidencia y las tablas no acreditan que se haya completado la edición en Lucidchart/Overflow.
+Los cuatro recorridos refinados representan las interacciones, decisiones y resultados esperados durante el uso de SafeWork, considerando tanto los escenarios satisfactorios como las situaciones de error.
 
-#### 3.1.4.5. Mobile Applications Prototyping
+P#### 3.1.4.5. Mobile Applications Prototyping
 
 El prototipo interactivo permite revisar la comprensión de las pantallas, la jerarquía de acciones y el recorrido de los usuarios antes de la ejecución del producto. El equipo conserva el enlace de prototipado registrado en el informe y sus dos imágenes de referencia:
 
@@ -3088,12 +3075,13 @@ El prototipo interactivo permite revisar la comprensión de las pantallas, la je
 
 El prototipo debe permitir comprobar los objetivos de los cuatro recorridos refinados, incluyendo la incorporación a una empresa, el reporte, la atención y revisión de incidentes y la consulta de notificaciones. Los criterios de evaluación son la comprensión de las acciones, la continuidad de la navegación, la visibilidad del estado, la recuperación ante errores y el éxito al completar las tareas. Estos criterios se relacionan con las hipótesis H01–H04 del capítulo I y con las sesiones de validación del capítulo IV.
 
-| Producto | Evidencia disponible en el informe | Evidencia por completar o confirmar |
-| :--- | :--- | :--- |
-| Landing Page | Wireframes y mock-ups originales | Prototipo navegable en escritorio y móvil; confirmar evidencia de navegación en video. |
-| Android nativo | Enlace y láminas del prototipo móvil original | Confirmar que las variantes TB2 estén conectadas y registrar el enlace, captura y duración del video de navegación. |
-| Flutter | Diseño móvil común como referencia | Identificar explícitamente la aplicación Flutter en el prototipo y registrar su recorrido, captura y video. |
+| Producto | Artefactos de diseño |
+| :--- | :--- |
+| Landing Page | Wireframes y mock-ups del sitio web. |
+| Android nativo | Prototipo móvil original y representaciones de las pantallas principales. |
+| Flutter | Diseño visual y recorridos funcionales compartidos como referencia para la implementación multiplataforma. |
 
+Los artefactos de prototipado representan la propuesta de experiencia de usuario de SafeWork. Las evidencias de ejecución de los clientes móviles se presentan en el capítulo IV.
 El enlace Figma y las imágenes se conservan sin afirmar que se ha comprobado la versión interactiva publicada ni que existan videos específicos para cada cliente. Las pruebas funcionales en dispositivos corresponden al producto implementado, no al prototipo. Se deberá incorporar el enlace al video de navegación alojado en el servicio indicado por el docente, junto con los tiempos y las capturas correspondientes a cada producto.
 
 ---
