@@ -272,12 +272,6 @@ COURSE PROJECT
   - [4.4. Conclusiones y Recomendaciones](#44-conclusiones-y-recomendaciones)
     - [Conclusiones](#conclusiones)
     - [Recomendaciones](#recomendaciones)
-- [Video App Validation](#video-app-validation)
-  - [Video About the product](#video-about-the-product)
-  - [Video About the team](#video-about-the-team)
-- [Glosario](#glosario)
-- [Bibliografía](#bibliografía)
-- [Anexos](#anexos)
 
 </div>
 
@@ -2653,12 +2647,4 @@ Se aplicó una evaluación heurística basada en los **10 principios de usabilid
 2. **Notificaciones Push Nativas (Firebase Cloud Messaging):** Complementar la bandeja de notificaciones *in-app* con alertas *push* en tiempo real para incidentes clasificados con nivel de riesgo `HIGH` o `CRITICAL`.
 3. **Soporte Offline-First con Sincronización Diferida:** Implementar almacenamiento local en SQLite/Hive dentro de Flutter para permitir el registro de incidentes en zonas industriales o mineras sin cobertura de internet, sincronizando automáticamente al recuperar conectividad.
 
-# Video App Validation
-## Video About the product
-## Video About the team
 
-# Glosario
-
-# Bibliografía
-
-# Anexos
