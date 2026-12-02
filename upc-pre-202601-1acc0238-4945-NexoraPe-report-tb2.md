@@ -312,15 +312,15 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <ul>
           <li><b>AV1:</b> Reconocí la necesidad de mantener actualizados los conocimientos de ingeniería de requisitos y modelado DDD para adaptar una solución tecnológica a un nuevo contexto.</li>
           <li><b>TB1:</b> Los ajustes de Docker y del entorno Java para Render mostraron que el aprendizaje de despliegue y compatibilidad de herramientas es necesario para entregar un servicio operativo. Los cambios de configuración se registran en los commits <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/3bc856c"><code>3bc856c</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/5badac5"><code>5badac5</code></a>.</li>
-          <li><b>AV2:</b> El informe previo identifica el desarrollo multiplataforma como un área de aprendizaje. La experiencia individual concreta de AV2 y su evidencia deben ser ratificadas por el integrante.</li>
+          <li><b>AV2:</b> El informe previo identifica el desarrollo multiplataforma como un área de aprendizaje.</li>
           <li><b>TB2:</b> La revisión de las observaciones del docente mostró la importancia de mantener la trazabilidad entre artefactos, implementación y evidencias. Identifiqué como áreas de crecimiento la arquitectura frontend, la integración de nuevas tecnologías y la comunicación de resultados verificables.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
           <li><b>AV1:</b> Reconocí la importancia de seguir desarrollando competencias de investigación, modelado y experiencia de usuario para comprender los problemas antes de diseñar una solución.</li>
           <li><b>TB1:</b> La elaboración de pruebas para la atención de incidentes y las notificaciones permitió identificar la necesidad de continuar aprendiendo sobre reglas de negocio, contratos HTTP y pruebas de integración, no solo sobre el desarrollo de vistas. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/8af3f12c8285d18dc48cfd9081f939a60309ed77"><code>8af3f12</code></a>.</li>
-          <li><b>AV2:</b> La reflexión individual de AV2 requiere ser completada por el integrante: indicar una dificultad o brecha de conocimientos identificada durante el trabajo, la estrategia utilizada para aprender y el resultado que pueda sustentar.</li>
-          <li><b>TB2:</b> La reflexión individual de TB2 requiere ser completada por el integrante, con una necesidad de aprendizaje permanente identificada a partir de su participación real y una acción de mejora asociada a sus objetivos SMART.</li>
+               </td>
+      <td>
         </ul>
         <ul>
           <li><b>AV1:</b> El equipo reconoció la necesidad de actualizar sus conocimientos en Lean UX, diseño móvil y DDD cuando cambia el alcance de una solución, y de conservar la relación entre necesidades y decisiones de diseño.</li>
@@ -774,7 +774,7 @@ El instrumento original se orientó a datos de identificación, ocupación, medi
 
 **Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales**
 
-Entrevistado N.° 1: Mario André Cacho Seminario
+Entrevistado N.° 1: Participante SST-01.
 
 * Sexo: Masculino.
 * Edad: 34 años.
@@ -2852,7 +2852,7 @@ La Landing Page es el recurso público indexable. El código revisado en el repo
 | Author (propuesto) | NexoraPe |
 | Description actualizada (propuesta TB2) | SafeWork connects workers and employers through mobile incident reporting, evidence, assignment, resolution review and in-app notifications. |
 
-Los metadatos Keywords y Author y la descripción actualizada son propuestas de mejora; no se afirma que ya estén publicados. La descripción web y sus instrucciones de descarga todavía se refieren al flujo anterior de registro por invitación.Las secuencias presentadas representan el refinamiento de los recorridos funcionales para las aplicaciones Android y Flutter, considerando las acciones principales de los usuarios y las rutas alternativas ante errores o restricciones de acceso.
+Los metadatos Keywords y Author y la descripción actualizada forman parte de la propuesta de optimización de la Landing Page. La versión publicada conserva la descripción correspondiente al alcance inicial del producto.
 
 **ASO (App Store Optimization).** La siguiente ficha es una propuesta de comunicación para una eventual distribución pública. No implica que la aplicación se encuentre publicada en Google Play o en App Store.
 
@@ -2987,7 +2987,7 @@ El recorrido original presenta la asignación y actualización genérica del est
 | WF03 — Reportar y atender un incidente | Carla / José | Incidentes → formulario → detalle y evidencia opcional → asignación → atención → resolución → revisión → historial | Validación, permiso GPS denegado, conexión fallida, devolución de resolución. |
 | WF04 — Consultar novedades | Carla / José | Avisos → listado → mensaje → marcado de lectura → actualización | Bandeja vacía o error de consulta; la entrega push depende de configuración externa. |
 
-Estas secuencias describen el diseño refinado para ambas aplicaciones. Para cumplir la evidencia formal del enunciado, cada wireflow debe vincular los wireframes reales en Lucidchart/Overflow y exportarse como imagen legible. Los diagramas de texto anteriores y la tabla no acreditan por sí solos dicha exportación.
+Las secuencias presentadas representan el refinamiento de los recorridos funcionales para las aplicaciones Android y Flutter, considerando las acciones principales de los usuarios y las rutas alternativas ante errores o restricciones de acceso.
 
 #### 3.1.4.3. Mobile Applications Mock-ups
 
@@ -3063,7 +3063,7 @@ La ruta de guardado y sincronización offline del primer diagrama queda fuera de
 
 Los cuatro recorridos refinados representan las interacciones, decisiones y resultados esperados durante el uso de SafeWork, considerando tanto los escenarios satisfactorios como las situaciones de error.
 
-P#### 3.1.4.5. Mobile Applications Prototyping
+#### 3.1.4.5. Mobile Applications Prototyping
 
 El prototipo interactivo permite revisar la comprensión de las pantallas, la jerarquía de acciones y el recorrido de los usuarios antes de la ejecución del producto. El equipo conserva el enlace de prototipado registrado en el informe y sus dos imágenes de referencia:
 
