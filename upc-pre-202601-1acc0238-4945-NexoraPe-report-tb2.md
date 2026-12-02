@@ -528,89 +528,117 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
 
 ### 1.1.1. Descripción de la Startup
 
-Retornamos con NexoraPE, un equipo de estudiantes de la Universidad Peruana de Ciencias Aplicadas comprometidos con el desarrollo de soluciones tecnológicas que mejoren la seguridad laboral en el Perú.
+NexoraPE es un equipo de estudiantes de Ingeniería de Software de la Universidad Peruana de Ciencias Aplicadas (UPC), comprometido con el desarrollo de soluciones tecnológicas que contribuyan a mejorar la seguridad laboral en el Perú.
 
-Nuestra misión es ofrecer una plataforma digital que facilite el reporte y seguimiento de incidentes laborales en tiempo real, permitiendo a trabajadores y responsables de seguridad actuar de manera rápida y eficiente para prevenir accidentes y garantizar entornos de trabajo más seguros.
+El equipo desarrolla SafeWork, una solución digital orientada al reporte, seguimiento y gestión colaborativa de incidentes laborales mediante aplicaciones móviles conectadas a un servicio de backend compartido.
 
-Nuestra visión es convertirnos en la herramienta líder en gestión de seguridad laboral en Latinoamérica, ayudando a las empresas a reducir riesgos, cumplir con normativas y proteger la integridad de sus trabajadores mediante el uso de tecnología accesible, intuitiva y confiable.
+**Misión:** ofrecer una plataforma digital accesible e intuitiva que facilite el reporte y seguimiento de incidentes laborales, permitiendo a los trabajadores y responsables de seguridad coordinar su atención y documentar las acciones correctivas de manera oportuna.
 
+**Visión:** convertir a SafeWork en una herramienta de referencia para la gestión de seguridad laboral en Latinoamérica, contribuyendo a la prevención de riesgos, la trazabilidad de los incidentes y la protección de los trabajadores mediante tecnología confiable y accesible.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
 | Foto | Nombre y Apellidos | Código | Carrera | Resumen de Conocimientos y Habilidades |
 | :---: | :--- | :---: | :--- | :--- |
 | ![Daniel](assets/Cap-1/Daniel.jpeg) | **Daniel Elias Ruiz Huisa** | u202210764 | Ingeniería de Software | Soy estudiante de Ingeniería de Software. Me intereso por el desarrollo web y la evolución de tecnologías como los nuevos agentes de inteligencia artificial. Tengo conocimientos en frameworks orientados a Node.js como Astro, Vue y Angular. Domino lenguajes como Python, C++ y TypeScript. Soy una persona responsable que busca siempre generar un ambiente sano y agradable para todos. |
-| ![Carlos Marcelo Mansilla Rivero](https://github.com/BrainSpark-upc/Report/raw/main/assets/chapter-1/carlos.png) | **Carlos Marcelo Mansilla Rivero** | u202414510 | Ingeniería de Software | Soy estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Cuento con conocimientos en programación y desarrollo web utilizando tecnologías como C++, HTML, CSS, JavaScript y Python. Me interesa el desarrollo de software tanto desde la parte técnica como desde el análisis y diseño de soluciones. En el desarrollo de SafeWork aporto en la revisión de consistencia del informe, mejora de redacción, organización de evidencias y alineación de la documentación con los requerimientos y rúbrica del curso. |
+| ![Carlos Marcelo Mansilla Rivero](https://github.com/BrainSpark-upc/Report/raw/main/assets/chapter-1/carlos.png) | **Carlos Marcelo Mansilla Rivero** | u202414510 | Ingeniería de Software | Soy estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Cuento con conocimientos en programación y desarrollo web utilizando tecnologías como C++, HTML, CSS, JavaScript y Python. Me interesa el desarrollo de software tanto desde la parte técnica como desde el análisis y diseño de soluciones. En SafeWork participé en el desarrollo e integración del backend, la implementación de funcionalidades móviles en Kotlin y Flutter, la validación funcional, el despliegue y la revisión de la documentación técnica. |
 | ![Francisco](assets/Cap-1/Foto.jpg) | **Francisco Uribe Linares** | u20211b686 | Ingeniería de Software | Soy estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas. Cuento con conocimientos en programación utilizando Java, Python y C++, así como experiencia en el desarrollo de aplicaciones web y proyectos que integran frontend, backend y bases de datos. Me interesa especialmente el desarrollo de software full stack y backend, además de continuar aprendiendo nuevas tecnologías y buenas prácticas de programación. Me considero una persona responsable, perseverante, adaptable y comprometida con el aprendizaje continuo y el trabajo en equipo. |
 
-
 ## 1.2. Solution Profile
-La aplicación móvil nativa en Android de SafeWork centraliza el reporte y seguimiento de incidentes laborales mediante una interfaz intuitiva, captura estructurada de evidencias y trazabilidad por estados en tiempo real, permitiendo que los trabajadores operativos y responsables de Seguridad y Salud en el Trabajo (SST) actúen de forma oportuna y auditable desde cualquier zona operativa.
+
+SafeWork es una solución móvil para la gestión de incidentes laborales que centraliza la comunicación entre trabajadores operativos y responsables de Seguridad y Salud en el Trabajo (SST). El producto cuenta con dos clientes móviles: una aplicación nativa Android desarrollada en Kotlin y Jetpack Compose, y una aplicación multiplataforma desarrollada en Flutter y Dart, cuya ejecución en Android ha sido validada. Ambos consumen la misma API REST desarrollada en Java y Spring Boot, desplegada en Render, con persistencia en MySQL alojado en Aiven.
+
+La solución permite registrar cuentas sin códigos de invitación, crear empresas, solicitar y aprobar membresías, reportar incidentes con ubicación manual o GPS, adjuntar y descargar evidencia, asignar y reasignar responsables, registrar comentarios, enviar resoluciones para revisión y consultar el historial de actividad. Las notificaciones dentro de la aplicación informan al usuario sobre los eventos que le corresponden y conservan su estado de lectura.
+
+El acceso a la información y las operaciones depende de la identidad autenticada, la empresa y los permisos correspondientes. Los roles operativos son `WORKER` y `EMPLOYER`. El ciclo de atención comprende los estados `OPEN`, `ASSIGNED`, `IN_PROGRESS`, `PENDING_REVIEW` y `CLOSED`. El responsable presenta una resolución y el empleador puede aprobarla para cerrar el incidente o devolverla con observaciones para continuar su atención.
+
+La versión final del alcance funcional probado cuenta con 23 comprobaciones de aceptación satisfactorias en cada cliente móvil, para un total de 46 resultados aprobados reportados por el equipo el 28 de noviembre de 2026. Estos resultados corresponden a pruebas funcionales y no constituyen una medición de impacto laboral ni sustituyen la validación con usuarios representativos. El detalle de ejecución, despliegue y resultados se desarrolla en el capítulo IV.
+
+SafeWork requiere conectividad con la API para sus operaciones de negocio. La recuperación y verificación de correo y las notificaciones push cuentan con implementación técnica, pero su entrega depende de la configuración de servicios externos y no forma parte de la aceptación funcional comprobada. La sincronización offline de reportes no está incluida en el alcance implementado. El producto constituye una herramienta de apoyo a la gestión interna de SST y no reemplaza los procedimientos de emergencia ni las obligaciones legales de las organizaciones.
+
 ### 1.2.1. Antecedentes y problemática
 
 ##### **¿Cuál es el problema? (What)**
 
-En muchas empresas del sector industrial, logístico y de construcción, los incidentes laborales (accidentes, riesgos o fallas de seguridad) no se reportan de manera inmediata o se pierden en trámites burocráticos. Este retraso impide que se tomen acciones correctivas rápidas y expone a los trabajadores a mayores riesgos. Según la Superintendencia Nacional de Fiscalización Laboral **(SUNAFIL, 2024)**, en el Perú se registraron más de 2,800 inspecciones relacionadas a accidentes de trabajo entre el 2023 y 2024, siendo 381 de ellos mortales. 
+En empresas de los sectores industrial, logístico y de construcción, la gestión de incidentes laborales mediante formularios físicos, hojas de cálculo y canales informales puede dificultar el registro oportuno, la conservación de evidencias y la coordinación de acciones correctivas. Cuando la información se distribuye entre distintos medios, resulta más difícil identificar quién está atendiendo un caso y cuál es su estado.
 
- **¿Cuándo ocurre el problema? (When)**
+La Superintendencia Nacional de Fiscalización Laboral (SUNAFIL, 2024) informó que realizó 2,818 inspecciones relacionadas con accidentes de trabajo entre 2023 y 2024, de las cuales 381 correspondieron a accidentes mortales. Estos datos evidencian la importancia de la prevención y la gestión de la seguridad laboral; por sí solos no demuestran que los accidentes hayan sido ocasionados por la falta de digitalización ([SUNAFIL, 2024](https://www.gob.pe/institucion/sunafil/noticias/964567-mas-de-2-800-inspecciones-de-accidentes-de-trabajo-realizo-la-sunafil-entre-el-2023-y-2024)).
 
-El problema ocurre en el día a día de las operaciones de fábricas, almacenes y obras de construcción, especialmente en actividades de alto riesgo (uso de maquinaria, manipulación de materiales, transporte interno). Los incidentes suelen suceder en horarios de alta carga laboral o en turnos nocturnos, cuando la supervisión es limitada y los procedimientos de reporte se vuelven más lentos o poco efectivos.
+**¿Cuándo ocurre el problema? (When)**
 
- **¿Dónde ocurre el problema? (Where)**
+La problemática puede presentarse durante las actividades habituales de fábricas, almacenes y obras de construcción, particularmente cuando se utilizan equipos, se manipulan materiales o se realizan desplazamientos internos. En situaciones que requieren una respuesta rápida, la dependencia de reportes manuales o de comunicaciones aisladas puede retrasar el seguimiento del incidente.
 
-Esta problemática se presenta en empresas medianas y grandes del sector industrial, logístico y de construcción en el Perú, donde la alta rotación de personal y la falta de digitalización dificultan el seguimiento de incidentes. También es frecuente en organizaciones donde la gestión de la seguridad depende de reportes en papel o sistemas fragmentados, lo que genera pérdida de información y baja trazabilidad.
+**¿Dónde ocurre el problema? (Where)**
 
- **¿A quién afecta el problema? (Who)**
+El proyecto se enfoca en empresas peruanas de los sectores industrial, logístico y de construcción, principalmente en entornos donde los trabajadores desarrollan actividades operativas y el personal SST necesita coordinar la atención desde diferentes ubicaciones. Se priorizan organizaciones con procesos de reporte fragmentados o con oportunidades de mejora en su digitalización.
 
-El problema impacta directamente a los trabajadores, quienes enfrentan riesgos de salud y seguridad sin un sistema eficiente para reportarlos. También afecta al personal de seguridad y salud ocupacional, que debe gestionar incidentes sin herramientas modernas de control, y a las empresas, que se ven expuestas a sanciones legales, pérdida de productividad y altos costos asociados a accidentes laborales.
+**¿A quién afecta el problema? (Who)**
 
- **¿Por qué sucede el problema? (Why)**
+Afecta a los trabajadores operativos, quienes necesitan un medio accesible para comunicar incidentes y consultar su atención; a los responsables SST y empleadores, quienes deben organizar los casos, asignar responsables y documentar las acciones correctivas; y a las organizaciones, que requieren información consistente para su gestión preventiva y sus procesos internos de revisión.
 
-La causa principal es la dependencia de procesos manuales (formularios físicos, llamadas telefónicas o correos informales) que retrasan la comunicación. Además, existe una cultura de poca prevención, donde los reportes de incidentes menores no siempre se registran, lo que impide detectar patrones de riesgo a tiempo. A esto se suma la falta de plataformas digitales especializadas en seguridad laboral que integren reporte, seguimiento y análisis en un mismo sistema.
+**¿Por qué sucede el problema? (Why)**
 
- **¿Cómo sucede el problema? (How)**
+Entre las posibles causas se encuentran la dependencia de registros físicos, llamadas y mensajería informal, la falta de estandarización en la información recopilada y la ausencia de un mecanismo centralizado para relacionar cada incidente con su responsable, evidencia y evolución. Estos factores constituyen supuestos del problema que deben contrastarse mediante la investigación de usuarios.
 
-Cuando ocurre un incidente, el trabajador debe llenar formularios en papel o informar verbalmente a un supervisor. Esta información tarda en llegar al área de seguridad, se puede extraviar o se registra de manera incompleta. El seguimiento depende de llamadas o correos aislados, sin trazabilidad clara ni métricas de control. Como resultado, los incidentes se resuelven tarde o se repiten por falta de medidas preventivas oportunas.
+**¿Cómo sucede el problema? (How)**
+
+En un proceso manual, el trabajador comunica el incidente verbalmente o completa un formulario. Posteriormente, el supervisor transmite la información al área correspondiente, se identifica un responsable y se coordinan las acciones correctivas mediante diferentes canales. La ausencia de un registro compartido puede ocasionar duplicidad, pérdida de información o desconocimiento del estado actual del caso.
 
 **¿Cuán grande es el impacto de este problema? (How much)**
 
-El impacto es significativo en términos humanos, legales y económicos. Según el Ministerio de Trabajo y Promoción del Empleo **(MTPE)**, en el año 2022 se registraron 16,458 accidentes laborales, siendo los sectores más afectados la construcción, manufactura y minería. A nivel social, la falta de sistemas efectivos de gestión de incidentes perpetúa entornos de trabajo inseguros y afecta la calidad de vida de miles de trabajadores y sus familias.
+El impacto potencial comprende consecuencias humanas, operativas y económicas: afectación de la salud de los trabajadores, interrupciones de las actividades, esfuerzo administrativo y dificultades para revisar las acciones preventivas. El Ministerio de Trabajo y Promoción del Empleo (MTPE) publica estadísticas nacionales de notificaciones de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales, desagregadas por actividad económica. Estas fuentes permiten contextualizar la magnitud de la problemática y orientar la selección de los sectores objetivo ([MTPE, estadísticas anuales 2025](https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025)).
+
+La [Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/462576-29783), establece el marco legal de prevención de riesgos laborales en el Perú. SafeWork busca contribuir a la organización de información y al seguimiento de incidentes dentro de ese contexto. La reducción efectiva del tiempo de atención, de costos o de accidentes deberá evaluarse mediante estudios de uso y seguimiento; no se presenta como un resultado demostrado de la implementación académica.
 
 ### 1.2.2. Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-> *"Hemos observado que los procesos manuales de reporte (papel, hojas de cálculo y mensajería informal) en empresas industriales, logísticas y de construcción del Perú no garantizan trazabilidad, evidencia estructurada ni atención oportuna de incidentes laborales, lo cual está causando pérdida de información crítica, subregistro y demoras en las acciones preventivas. ¿Cómo podríamos diseñar SafeWork como una aplicación móvil nativa en Android para que los trabajadores operativos y responsables SST reporten, asignen y cierren incidentes con mayor éxito según la reducción del tiempo promedio de registro y el incremento del porcentaje de incidentes atendidos dentro del plazo operativo?"*
+> Hemos identificado que los procesos manuales de reporte de incidentes laborales, basados en papel, hojas de cálculo y mensajería informal, pueden dificultar la conservación de evidencia, la trazabilidad y la coordinación de acciones correctivas en empresas industriales, logísticas y de construcción del Perú. ¿Cómo podríamos diseñar SafeWork como una solución móvil disponible mediante clientes Android nativo y Flutter, que permita a trabajadores y responsables SST reportar, asignar, atender, revisar y cerrar incidentes de manera coordinada, reduciendo el tiempo de registro y mejorando la trazabilidad de los casos?
+
+Los indicadores propuestos para evaluar esta hipótesis son el tiempo promedio de registro, la proporción de usuarios que completan la tarea sin asistencia y el porcentaje de casos de prueba cuyo ciclo de atención puede ser reconstruido a partir del historial registrado.
 
 #### 1.2.2.2. Lean UX Assumptions
 
+Los siguientes supuestos orientan el diseño y la evaluación de SafeWork. Las metas cuantitativas corresponden a resultados esperados, no a beneficios comerciales o laborales ya medidos.
+
 ##### Business Assumptions
-* **Digitalización operativa:** Las empresas de sectores con riesgo operativo (construcción, manufactura, almacenes y logística) buscan reemplazar formularios físicos y hojas de cálculo por herramientas digitales auditables para cumplir con la Ley N.° 29783 (Ley de Seguridad y Salud en el Trabajo) y fiscalizaciones de SUNAFIL.
-* **Escalabilidad B2B:** Un modelo basado en organizaciones aisladas (*multi-tenant* por empresa con registro mediante invitaciones controladas) facilita la adopción corporativa segura sin comprometer la confidencialidad de los reportes internos.
+
+* **Digitalización operativa:** las empresas de construcción, manufactura y logística podrían beneficiarse de sustituir registros fragmentados por un mecanismo digital de reporte y seguimiento que apoye su gestión SST.
+* **Escalabilidad B2B:** un modelo con acceso delimitado por empresa, registro autónomo y aprobación de solicitudes de membresía por el empleador facilita la incorporación de organizaciones sin otorgar privilegios por selección pública de roles.
 
 ##### Business Outcome Assumptions
-* **Reducción de tiempos y costos:** La centralización móvil reducirá en al menos un 50 % el tiempo administrativo dedicado a consolidar reportes de incidentes y evidencias para auditorías internas o inspecciones laborales.
-* **Retención por valor preventivo:** Las organizaciones que logren disminuir su tasa de incidentes sin atender durante los primeros meses renovarán la suscripción operativa de la solución.
+
+* **Reducción de tiempos y costos:** se plantea reducir en al menos 50 % el tiempo administrativo dedicado a consolidar reportes y evidencias, respecto de un proceso manual comparable. Esta meta requiere una medición de referencia y una validación posterior.
+* **Retención por valor preventivo:** se plantea que las organizaciones que perciban mejoras en la trazabilidad y atención de incidentes mantendrán el uso de la solución. Se propone una retención superior al 70 % a seis meses como hipótesis comercial, no como resultado de suscripciones existentes.
 
 ##### User Assumptions
-* **Disponibilidad de dispositivos:** Tanto los trabajadores operativos en campo como los supervisores y responsables SST cuentan con teléfonos inteligentes con sistema operativo Android durante su jornada laboral.
-* **Baja curva de aprendizaje:** Los usuarios operativos priorizan flujos cortos, claros y guiados frente a formularios extensos con terminología técnica compleja.
+
+* **Disponibilidad de dispositivos:** se supone que los trabajadores y responsables SST del segmento inicial cuentan con teléfonos Android compatibles y acceso a internet durante los momentos en que necesitan operar la aplicación.
+* **Baja curva de aprendizaje:** se espera que los usuarios prefieran formularios claros, acciones comprensibles y recorridos cortos para registrar y consultar sus casos.
 
 ##### User Outcome & Benefit Assumptions
-* **Reporte inmediato y confiable:** Los trabajadores reportarán más incidentes y condiciones inseguras si pueden hacerlo en menos de dos minutos desde su teléfono móvil con respaldo inmediato en la nube.
-* **Control y trazabilidad en tiempo real:** Los responsables SST y empleadores tomarán decisiones preventivas más rápidas al recibir notificaciones automáticas y visualizar el ciclo completo de cada caso (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`).
+
+* **Reporte oportuno:** los trabajadores podrían registrar incidentes con menor esfuerzo si disponen de un formulario móvil con descripción, ubicación y evidencia opcional. Se propone que el registro pueda completarse en menos de dos minutos sin asistencia.
+* **Control y trazabilidad:** los responsables SST podrían coordinar mejor la atención si pueden identificar al responsable, revisar comentarios, consultar el historial y recibir notificaciones dentro de la aplicación.
+* **Revisión de resoluciones:** la separación entre la presentación de una resolución y su aprobación permitiría verificar las acciones realizadas antes del cierre del caso.
 
 ##### Feature Assumptions
-* **Núcleo móvil nativo:** Una aplicación móvil nativa en Android (desarrollada en Kotlin y Jetpack Compose) conectada a una API REST segura con autenticación JWT cubre las necesidades críticas de reporte en campo, complementada con una Landing Page informativa para la captación y presentación del producto.
-* **Gestión de ciclo de vida y notificaciones:** El registro estructurado de incidentes, la autoasignación por parte de responsables SST, la actualización de estados y las notificaciones automáticas dentro de la aplicación eliminan la pérdida de seguimiento entre áreas.
+
+* **Núcleo móvil:** dos clientes, Android nativo (Kotlin y Jetpack Compose) y Flutter (Dart), conectados a una API REST compartida mediante HTTPS, permiten cubrir los recorridos operativos principales. Una Landing Page informa sobre la propuesta de valor del producto.
+* **Identidad y acceso:** autenticación mediante JWT y sesiones revocables, creación de empresas, solicitudes de membresía y aprobación por el empleador permiten delimitar las operaciones según organización y rol.
+* **Gestión colaborativa:** el registro con evidencia opcional, la asignación o reasignación, el inicio de atención, los comentarios, la resolución, la revisión y el historial permiten mantener el seguimiento de cada caso.
+* **Notificaciones in-app:** la consulta de eventos y la persistencia del estado de lectura facilitan que cada usuario identifique las novedades que le corresponden.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-* **Creemos que** al permitir a los trabajadores reportar incidentes laborales de manera inmediata y digital desde la aplicación móvil nativa en Android, lograremos que los responsables de seguridad los atiendan más rápido y se reduzca el tiempo de respuesta ante riesgos. **Sabremos que** hemos tenido éxito cuando al menos el 80 % de los usuarios de prueba completen el registro en menos de 2 minutos sin asistencia.
+* **Hipótesis 1 — Eficiencia del reporte.** Creemos que, al permitir a los trabajadores reportar incidentes desde los clientes móviles de SafeWork mediante formularios claros, ubicación manual o GPS y evidencia opcional, reduciremos el esfuerzo de registro. **Sabremos que** hemos tenido éxito cuando al menos el 80 % de los usuarios de prueba complete el registro en menos de dos minutos sin asistencia. Como indicador complementario se propone medir una reducción del 40 % del tiempo de registro respecto de un procedimiento manual comparable.
 
-* **Creemos que** al implementar un módulo móvil de gestión con autoasignación de responsables y actualización de estados (`OPEN` → `ASSIGNED` → `IN_PROGRESS` → `CLOSED`), lograremos mayor control y trazabilidad en la gestión de la seguridad laboral. **Sabremos que** hemos tenido éxito cuando el 100 % de los reportes registrados en validación sean asignados y trazados hasta su cierre.
+* **Hipótesis 2 — Trazabilidad de la atención.** Creemos que, al permitir la asignación y reasignación de responsables, el inicio de atención, el envío de resoluciones y la revisión por el empleador, mejoraremos el control de los casos. **Sabremos que** hemos tenido éxito cuando el 100 % de los casos seleccionados para una prueba controlada del ciclo completo pueda reconstruirse mediante los estados `OPEN` → `ASSIGNED` → `IN_PROGRESS` → `PENDING_REVIEW` → `CLOSED`, incluyendo las devoluciones a atención cuando corresponda.
 
-* **Creemos que** ofrecer un historial accesible de incidentes y notificaciones automáticas dentro de la aplicación ayudará a las empresas a tomar decisiones preventivas más efectivas. **Sabremos que** hemos tenido éxito cuando los usuarios responsables de seguridad y trabajadores consulten el estado y alertas de sus casos de forma recurrente durante la jornada operativa.
+* **Hipótesis 3 — Consulta de información.** Creemos que, al ofrecer una bandeja de notificaciones in-app y un historial de actividad, facilitaremos que trabajadores y empleadores comprendan la evolución de los incidentes. **Sabremos que** hemos tenido éxito cuando al menos el 80 % de los participantes de una validación de usabilidad identifique correctamente el estado actual y la última actividad de un caso de prueba sin asistencia, y pueda consultar y marcar como leída una notificación correspondiente.
+
+Las pruebas funcionales de la versión final comprobaron los mecanismos de registro, asignación, resolución, revisión y notificaciones en ambos clientes. Los umbrales de tiempo, éxito con usuarios representativos y retención requieren evidencia específica antes de declararse alcanzados.
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -618,90 +646,93 @@ El impacto es significativo en términos humanos, legales y económicos. Según 
   <tr>
     <td width="33%" valign="top">
       <b>1. Business Problem</b><br><br>
-      Actualmente, muchas empresas en Perú gestionan incidentes laborales de forma manual y desorganizada, lo que dificulta la prevención de accidentes y el cumplimiento normativo. No existen muchas soluciones digitales, accesibles y estandarizadas que permitan reportar, organizar y dar seguimiento a estos incidentes de forma eficiente. Esta falta de herramientas genera riesgos operativos, pérdida de información y baja transparencia en los entornos laborales.
+      Las organizaciones que gestionan incidentes mediante registros manuales y canales fragmentados pueden presentar dificultades para conservar evidencia, coordinar responsables y conocer el estado de los casos. Se requiere un mecanismo digital que apoye la trazabilidad y la atención oportuna de incidentes laborales.
     </td>
     <td width="34%" rowspan="2" valign="top">
       <b>5. Solutions</b><br><br>
-      SafeWork es una aplicación móvil nativa en Android (desarrollada en Kotlin y Jetpack Compose, respaldada por servicios REST en Spring Boot y una Landing Page informativa) que permite a los trabajadores reportar incidentes, riesgos y fallas de seguridad de forma inmediata desde sus dispositivos móviles. El personal de seguridad recibe estos reportes, asume su atención, actualiza estados y cierra los casos una vez resueltos.
-      <br><br>
+      SafeWork ofrece una aplicación Android nativa y una aplicación Flutter, conectadas a un backend REST compartido, además de una Landing Page informativa.<br><br>
       <b>Características clave:</b>
       <ul>
-        <li>Reporte de incidentes en tiempo real con descripción, ubicación manual o GPS y evidencia</li>
-        <li>Módulo móvil de gestión y autoasignación para responsables de seguridad (SST)</li>
-        <li>Trazabilidad de estados en tiempo real (OPEN, ASSIGNED, IN_PROGRESS, CLOSED)</li>
-        <li>Historial de incidentes por organización con aislamiento multi-empresa</li>
-        <li>Sistema de notificaciones in-app sobre creación y cambios de estado</li>
-        <li>Autenticación segura con JWT y acceso controlado mediante invitaciones corporativas</li>
+        <li>Registro autónomo, autenticación segura y membresías aprobadas por el empleador.</li>
+        <li>Reporte de incidentes con descripción, ubicación manual o GPS y evidencia opcional.</li>
+        <li>Asignación y reasignación de responsables; comentarios e historial de actividad.</li>
+        <li>Resolución, revisión y cierre: OPEN, ASSIGNED, IN_PROGRESS, PENDING_REVIEW y CLOSED.</li>
+        <li>Notificaciones in-app con estado de lectura persistente.</li>
+        <li>Acceso a operaciones e información según empresa, rol y participación en el caso.</li>
       </ul>
     </td>
     <td width="33%" valign="top">
       <b>2. Business Outcomes</b><br><br>
-      Sabremos que estamos resolviendo el problema cuando las empresas comiencen a reportar incidentes laborales a través de la aplicación móvil de forma consistente, reduciendo el tiempo de registro en al menos un 40 %. Esperamos ver un aumento en la trazabilidad de los casos, una mejora en el cumplimiento normativo y una adopción sostenida por parte de empresas medianas, con una tasa de retención superior al 70 % en los primeros seis meses.
+      Se plantea reducir el tiempo de registro en al menos 40 % respecto al procedimiento manual y el esfuerzo administrativo de consolidación en al menos 50 %. Se propone una retención superior al 70 % durante los primeros seis meses de adopción. Estas son metas por validar.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>3. Users</b><br><br>
-      Nos enfocaremos inicialmente en dos segmentos principales dentro de la organización:
       <ol>
-        <li><b>Trabajadores operativos (WORKER)</b> en fábricas, almacenes y obras de construcción que necesitan reportar incidentes de forma rápida y sencilla desde su teléfono Android.</li>
-        <li><b>Personal de seguridad y salud ocupacional / empleadores (EMPLOYER)</b> que gestionan, asumen, dan seguimiento y cierran los reportes.</li>
+        <li><b>Trabajadores operativos (WORKER):</b> reportan incidentes, consultan su atención y pueden asumir tareas cuando son designados responsables.</li>
+        <li><b>Personal SST / empleadores (EMPLOYER):</b> administran las membresías, asignan responsables y revisan las resoluciones de los incidentes de su empresa.</li>
       </ol>
-      Estos perfiles son clave para garantizar la adopción, configuración y uso efectivo de la aplicación móvil.
     </td>
     <td valign="top">
-      <b>4. User Outcomes & Benefits</b><br><br>
-      Los trabajadores buscan nuestra solución para reducir el tiempo y la complejidad al reportar incidentes laborales, contando con respaldo verificable del estado de su caso.<br><br>
-      El personal de seguridad obtiene una herramienta móvil organizada para asumir y gestionar incidentes en campo, mejorando la trazabilidad y los tiempos de respuesta.<br><br>
-      Como cambio de comportamiento esperamos mayor frecuencia en los reportes preventivos, tiempos de atención más cortos y disminución de incidentes repetitivos.
+      <b>4. User Outcomes &amp; Benefits</b><br><br>
+      Los trabajadores esperan disponer de un canal claro para reportar incidentes y conocer su evolución. Los responsables SST necesitan coordinar la atención, identificar responsables y revisar las acciones realizadas. Se espera menor esfuerzo de registro, mayor claridad sobre los estados y mejor trazabilidad.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>6. Hypotheses</b><br><br>
       <ul>
-        <li>Creemos que se logrará una reducción del tiempo de registro en al menos 40 % si los trabajadores operativos reportan incidentes rápidamente mediante la aplicación móvil nativa en Android con ubicación y descripción guiada.</li>
-        <li>Creemos que se mejorará la trazabilidad de los casos si el personal SST gestiona estados y asignaciones directamente desde su dispositivo móvil.</li>
-        <li>Creemos que se logrará mayor confianza en el proceso preventivo si trabajadores y responsables reciben notificaciones automáticas sobre cada avance del caso.</li>
-        <li>Creemos que se alcanzará una adopción sostenida en empresas medianas al contar con una aplicación Android ligera y una Landing Page informativa para el onboarding.</li>
+        <li>Al menos 80 % de usuarios de prueba registra un incidente en menos de dos minutos sin asistencia.</li>
+        <li>El 100 % de los casos seleccionados para probar el ciclo completo conserva trazabilidad de sus transiciones.</li>
+        <li>Al menos 80 % de participantes identifica el estado y la última actividad de un caso y consulta su notificación sin asistencia.</li>
       </ul>
     </td>
     <td valign="top">
       <b>7. What's the most important thing we need to learn first?</b><br><br>
-      ¿Realmente los trabajadores y responsables SST pueden completar el flujo de reporte, asignación y seguimiento desde la aplicación móvil Android en menos de dos minutos y sin fricción operativa?
+      ¿Pueden los trabajadores registrar incidentes de manera autónoma y pueden los responsables y empleadores coordinar su atención y revisión, con información suficiente para comprender el estado y las acciones realizadas?
     </td>
     <td valign="top">
       <b>8. Least Work / Experiments</b><br><br>
-      Validar la usabilidad y tiempos de respuesta con usuarios representativos mediante:
       <ul>
-        <li><b>Prototipo interactivo en Figma:</b> Simulación de flujos móviles de reporte y gestión SST</li>
-        <li><b>MVP móvil Android + pruebas con usuarios:</b> Validación en dispositivo físico conectado al backend desplegado en Render</li>
+        <li>Prototipo interactivo en Figma para revisar la navegación propuesta.</li>
+        <li>Pruebas funcionales de ambos clientes contra el backend integrado.</li>
+        <li>Sesiones con usuarios representativos para medir éxito, tiempo y dificultades de uso.</li>
       </ul>
+      Las pruebas técnicas y las sesiones de usabilidad deben registrarse y evaluarse por separado.
     </td>
   </tr>
 </table>
 
 ## 1.3. Segmentos objetivo
 
-De acuerdo con los boletines estadísticos de notificaciones de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales del **Ministerio de Trabajo y Promoción del Empleo (MTPE)** y los reportes de fiscalización de la **Superintendencia Nacional de Fiscalización Laboral (SUNAFIL)**, en el Perú se notifican anualmente más de **30,000 eventos de siniestralidad laboral**, concentrándose la mayor incidencia en los sectores de **industrias manufactureras, construcción, transporte y almacenamiento, y actividades empresariales**, principalmente en **Lima Metropolitana (más del 60 % de las notificaciones nacionales)**, seguida por regiones industriales como Arequipa, La Libertad y Piura. Asimismo, más del **85 % de los smartphones activos en el país utilizan sistema operativo Android**, lo que respalda la adopción de una solución móvil nativa sin requerir inversión adicional en hardware especializado.
+SafeWork se orienta inicialmente a empresas peruanas de los sectores industrial, logístico y de construcción, donde los trabajadores y responsables SST requieren coordinar el registro y la atención de incidentes. La selección toma como referencia las estadísticas publicadas por el [MTPE](https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025), los reportes de fiscalización de SUNAFIL y el marco de la Ley N.° 29783.
 
-En función de esta realidad operativa, SafeWork define dos segmentos objetivo principales dentro de empresas peruanas sujetas a la Ley N.° 29783:
+Los perfiles demográficos siguientes constituyen segmentos propuestos para la investigación y el diseño del producto. Sus rangos de edad, ubicación, formación y nivel socioeconómico no representan estimaciones estadísticas de toda la población laboral peruana. La versión académica se ha validado en Android; la utilización de Flutter no acredita por sí sola una versión iOS probada.
 
 ### Segmento 1: Personal encargado de la tramitación de accidentes e incidentes laborales (Rol: `EMPLOYER`)
-* **Perfil demográfico:** Profesionales y mandos medios de **25 a 55 años**, ubicados en Lima Metropolitana y centros operativos regionales, pertenecientes mayoritariamente a los niveles socioeconómicos **B y C**, con formación universitaria o especialización técnica en Ingeniería Industrial, Seguridad e Higiene Ocupacional, Administración o Operaciones.
-* **Perfil ocupacional:** Coordinadores de SST, prevencionistas de riesgos, supervisores de planta/obra y gerentes operativos responsables de investigar incidentes, asumir casos, ejecutar medidas correctivas y demostrar cumplimiento normativo ante auditorías internas y fiscalizaciones de SUNAFIL.
+
+* **Perfil demográfico:** profesionales y mandos medios de 25 a 55 años, ubicados principalmente en Lima Metropolitana y centros operativos regionales. Como perfil inicial se consideran los niveles socioeconómicos B y C y formación universitaria o técnica en Ingeniería Industrial, Seguridad e Higiene Ocupacional, Administración u Operaciones.
+* **Perfil ocupacional:** coordinadores SST, prevencionistas de riesgos, supervisores de planta u obra y responsables operativos que necesitan organizar la atención de incidentes, coordinar medidas correctivas y disponer de evidencia de seguimiento.
 * **Características y necesidades:**
-  * Buscan herramientas móviles que simplifiquen el registro, asignación y seguimiento de casos en campo.
-  * Necesitan eliminar la pérdida de información y la duplicidad derivada de formularios en papel, Excel o mensajería informal.
-  * Valoran contar con trazabilidad verificable por estados (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`) y notificaciones inmediatas.
+  * Centralizar la consulta de reportes de su organización.
+  * Administrar la incorporación de trabajadores mediante solicitudes de membresía.
+  * Asignar o reasignar responsables según las necesidades de atención.
+  * Revisar evidencias, comentarios y resoluciones antes de aprobar el cierre del caso.
+  * Consultar el historial de actividad y las notificaciones correspondientes.
 
 ### Segmento 2: Trabajadores afectados por accidentes o incidentes laborales (Rol: `WORKER`)
-* **Perfil demográfico:** Hombres y mujeres de **18 a 55 años**, residentes en zonas urbanas e industriales de Lima Metropolitana y principales ciudades del país, pertenecientes mayoritariamente a los niveles socioeconómicos **C y D**, con instrucción secundaria completa o formación técnica.
-* **Perfil ocupacional:** Operarios de planta, personal de almacén y logística, técnicos de mantenimiento, operarios de construcción y personal de servicios generales expuestos directamente a riesgos físicos, mecánicos o ergonómicos.
+
+* **Perfil demográfico:** hombres y mujeres de 18 a 55 años, residentes en zonas urbanas e industriales de Lima Metropolitana y principales ciudades del país. Como perfil inicial se consideran los niveles socioeconómicos C y D y formación secundaria o técnica.
+* **Perfil ocupacional:** operarios de planta, personal de almacén y logística, técnicos de mantenimiento, operarios de construcción y personal de servicios generales expuestos a riesgos físicos, mecánicos o ergonómicos.
 * **Características y necesidades:**
-  * Utilizan teléfonos inteligentes Android de gama media o entrada como herramienta cotidiana de comunicación.
-  * Necesitan un canal rápido, disponible en su bolsillo y sin pasos burocráticos para reportar un incidente o condición insegura en el momento en que ocurre.
-  * Buscan confianza, transparencia y seguimiento claro sobre el estado de su reporte y quién lo está atendiendo.
+  * Disponer de una aplicación móvil compatible con sus dispositivos Android y con conectividad a internet.
+  * Registrarse, solicitar acceso a su empresa y reportar incidentes mediante un formulario comprensible.
+  * Registrar ubicación y adjuntar evidencia opcional cuando corresponda.
+  * Conocer el estado de sus reportes y consultar su historial de actividad y notificaciones.
+  * Cuando sean asignados como responsables, iniciar la atención, registrar comentarios y presentar una resolución para revisión del empleador.
+
+Ambos segmentos participan en un mismo proceso de atención, con operaciones diferenciadas por permisos. El alcance y los beneficios esperados serán contrastados mediante las entrevistas de investigación y las actividades de validación del producto documentadas en los capítulos II y IV.
 
 ---
 
