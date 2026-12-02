@@ -1,0 +1,102 @@
+@startuml
+skinparam classAttributeIconSize 0
+left to right direction
+class User {
+  -company: Company
+  -fullName: String
+  -emailAddress: EmailAddress
+  -passwordHash: String
+  -roles: Set<Role>
+  -phoneNumber: String
+  -enabled: boolean
+  -securityVersion: long
+  -membershipActive: boolean
+  -profilePictureUrl: String
+  -emailVerifiedAt: Instant
+  +addRole(Role role): User
+  +addRoles(List<Role> roles): User
+  +setFullName(String fullName): void
+  +setRoles(Set<Role> roles): void
+  +setCompany(Company company): void
+  +setMembershipActive(boolean active): void
+  +invalidateSessions(): void
+  +setEnabled(boolean enabled): void
+  +getCompanyId(): Long
+  +getEmail(): String
+}
+class Company {
+  -name: String
+  -active: boolean
+  -registrationCode: RegistrationCode
+  +getRegistrationCode(): String
+}
+class Role {
+  -id: Long
+  -name: Roles
+  +getStringName(): String
+}
+enum Roles {
+  WORKER
+  EMPLOYER
+}
+class MembershipRequest {
+  -id: Long
+  -applicant: User
+  -company: Company
+  -status: Status
+  -createdAt: Instant
+  -decidedAt: Instant
+  -decidedBy: Long
+  -version: long
+  +decide(Status decision,Long actorId): void
+}
+class UserSession {
+  -id: UUID
+  -userId: Long
+  -companyId: Long
+  -securityVersion: long
+  -rolesSnapshot: String
+  -createdAt: Instant
+  -expiresAt: Instant
+  -revokedAt: Instant
+  +rolesOf(User user): String
+  +isActiveFor(User user, Instant now): boolean
+}
+class AccountChallenge {
+  -id: String
+  -tokenHash: String
+  -issuedAt: Instant
+  -expiresAt: Instant
+  -consumedAt: Instant
+  -securityVersion: long
+  +consume(Instant now): void
+}
+class MembershipAudit {
+  -id: UUID
+  -actorId: Long
+  -targetUserId: Long
+  -companyId: Long
+  -action: String
+  -occurredAt: Instant
+}
+class AdministrationAudit {
+  -id: UUID
+  -actorId: Long
+  -targetUserId: Long
+  -action: String
+  -occurredAt: Instant
+}
+class OperatorRecoveryRecord {
+  -id: UUID
+  -targetUserId: Long
+  -operatorName: String
+  -action: String
+  -occurredAt: Instant
+}
+User "0..*" --> "0..1" Company : pertenencia
+User "0..*" --> "0..*" Role : roles
+Role ..> Roles : tipo
+MembershipRequest "0..*" --> "1" User : solicitante
+MembershipRequest "0..*" --> "1" Company : destino
+UserSession "0..*" --> "1" User : userId lógico
+@enduml

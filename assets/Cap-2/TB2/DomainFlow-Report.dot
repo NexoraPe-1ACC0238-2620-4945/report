@@ -1,0 +1,17 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=TB,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Refinamiento: reporte de incidente"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+w [label="Trabajador"];
+app [label="Android / Flutter"];
+iam [label="IAM: autorización"];
+inc [label="Incident Management\nPOST /api/v1/incidents"];
+db [label="MySQL\nIncidente OPEN y evidencia"];
+n [label="Notification Management\nAviso in-app"];
+w -> app [label="reporta"];
+app -> iam [label="identidad"];
+iam -> inc [label="acceso autorizado"];
+inc -> db [label="persiste"];
+inc -> n [label="IncidentCreatedEvent"];
+n -> db [label="persiste aviso"];
+}

@@ -1,0 +1,8 @@
+digraph G {
+graph [bgcolor="white",pad="0.15",rankdir=TB,nodesep="0.22",ranksep="0.4",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Identity and Access Management (IAM) — registros de auditoría"];
+node [shape=plain,fontname="DejaVu Sans"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.65];
+MembershipAudit [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>MembershipAudit</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">-id: UUID<BR ALIGN="LEFT"/>-actorId: Long<BR ALIGN="LEFT"/>-targetUserId: Long<BR ALIGN="LEFT"/>-companyId: Long<BR ALIGN="LEFT"/>-action: String<BR ALIGN="LEFT"/>-occurredAt: Instant</TD></TR></TABLE>>];
+AdministrationAudit [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>AdministrationAudit</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">-id: UUID<BR ALIGN="LEFT"/>-actorId: Long<BR ALIGN="LEFT"/>-targetUserId: Long<BR ALIGN="LEFT"/>-action: String<BR ALIGN="LEFT"/>-occurredAt: Instant</TD></TR></TABLE>>];
+OperatorRecoveryRecord [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>OperatorRecoveryRecord</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">-id: UUID<BR ALIGN="LEFT"/>-targetUserId: Long<BR ALIGN="LEFT"/>-operatorName: String<BR ALIGN="LEFT"/>-action: String<BR ALIGN="LEFT"/>-occurredAt: Instant</TD></TR></TABLE>>];
+}

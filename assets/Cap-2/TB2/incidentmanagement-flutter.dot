@@ -1,0 +1,15 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=TB,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Incident Management — componentes Flutter"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+v [label="incidentmanagement/presentation"];
+u [label="incidentmanagement/application"];
+d [label="incidentmanagement/domain"];
+i [label="incidentmanagement/infrastructure"];
+b [label="Backend REST"];
+v -> u [label="ejecuta caso de uso"];
+u -> d [label="contrato/modelo"];
+i -> d [label="implementa / transforma"];
+u -> i [label="invoca adaptador"];
+i -> b [label="HTTPS / JSON"];
+}

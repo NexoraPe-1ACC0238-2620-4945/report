@@ -1,0 +1,17 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=LR,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Refinamiento: asignación y atención"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+a [label="OPEN"];
+b [label="ASSIGNED"];
+c [label="IN_PROGRESS"];
+e [label="Empleador"];
+u [label="Responsable"];
+h [label="Actividad / notificación"];
+e -> a [label="selecciona miembro"];
+a -> b [label="asignar"];
+b -> c [label="iniciar"];
+u -> c [label="atiende"];
+c -> b [label="reasignar"];
+b -> h [label="registrar"];
+}

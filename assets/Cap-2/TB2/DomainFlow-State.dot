@@ -1,0 +1,17 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=TB,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Ciclo de vida de Incident"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+a [label="OPEN"];
+b [label="ASSIGNED"];
+c [label="IN_PROGRESS"];
+p [label="PENDING_REVIEW"];
+z [label="CLOSED"];
+a -> b [label="asignar"];
+b -> c [label="iniciar atención"];
+c -> b [label="reasignar"];
+b -> b [label="reasignar"];
+c -> p [label="presentar resolución"];
+p -> c [label="devolver con motivo"];
+p -> z [label="aprobar cierre"];
+}

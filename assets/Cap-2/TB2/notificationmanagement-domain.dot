@@ -1,0 +1,9 @@
+digraph G {
+graph [bgcolor="white",pad="0.15",rankdir=TB,nodesep="0.22",ranksep="0.4",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Notification Management — clases de dominio"];
+node [shape=plain,fontname="DejaVu Sans"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.65];
+Notification [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>Notification</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">-id: UUID<BR ALIGN="LEFT"/>-recipientId: String<BR ALIGN="LEFT"/>-subject: String<BR ALIGN="LEFT"/>-body: String<BR ALIGN="LEFT"/>-status: NotificationStatus<BR ALIGN="LEFT"/>-createdAt: Instant<BR ALIGN="LEFT"/>-readAt: Instant<BR ALIGN="LEFT"/>-pushAttempts: int<BR ALIGN="LEFT"/>-nextPushAt: Instant<BR ALIGN="LEFT"/>-pushCompletedAt: Instant<BR ALIGN="LEFT"/>-companyId: Long</TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">+finishPush(boolean sent): void<BR ALIGN="LEFT"/>+retryPush(): void<BR ALIGN="LEFT"/>+markAsRead(): void<BR ALIGN="LEFT"/>+markAsSent(): void</TD></TR></TABLE>>];
+PushDevice [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>PushDevice</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">-id: String<BR ALIGN="LEFT"/>-token: String<BR ALIGN="LEFT"/>-userId: Long<BR ALIGN="LEFT"/>-sessionId: UUID<BR ALIGN="LEFT"/>-registeredAt: Instant</TD></TR></TABLE>>];
+NotificationStatus [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>NotificationStatus</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">&lt;&lt;enumeration&gt;&gt;<BR ALIGN="LEFT"/>PENDING<BR ALIGN="LEFT"/>SENT</TD></TR></TABLE>>];
+Notification -> NotificationStatus [label="tipo"];
+}
