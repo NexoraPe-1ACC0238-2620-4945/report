@@ -517,6 +517,10 @@ El impacto potencial comprende consecuencias humanas, operativas y económicas: 
 
 La [Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/462576-29783), establece el marco legal de prevención de riesgos laborales en el Perú. SafeWork busca contribuir a la organización de información y al seguimiento de incidentes dentro de ese contexto. La reducción efectiva del tiempo de atención, de costos o de accidentes deberá evaluarse mediante estudios de uso y seguimiento; no se presenta como un resultado demostrado de la implementación académica.
 
+La literatura reciente destaca el valor de los registros de incidentes como insumo para identificar riesgos recurrentes y orientar medidas preventivas. Newaz et al. (2025) estudiaron una base de 10 415 incidentes de construcción en Nueva Gales del Sur, Australia, e identificaron patrones de riesgo a partir de registros históricos. Para SafeWork, este antecedente respalda la centralización de los reportes y la conservación del historial de actividad; no permite extrapolar las tasas de accidentes australianas al contexto peruano ni acreditar una reducción de accidentes atribuible a la aplicación.
+
+Muralidhar et al. (2025) evaluaron un enfoque de vigilancia laboral y seguimiento sistemático en 26 centros de trabajo de construcción. Su investigación respalda la importancia de registrar condiciones de riesgo y coordinar las acciones correctivas. En SafeWork, esta perspectiva se refleja en la asignación de responsables, la presentación de resoluciones y su revisión antes del cierre. El proyecto no reproduce el estudio de campo ni demuestra por sí mismo la efectividad preventiva observada en ese contexto.
+
 ### 1.2.2. Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements
@@ -727,6 +731,9 @@ Los siguientes enunciados constituyen una interpretación estratégica del equip
 | Amenazas | Competidores maduros, resistencia al cambio, conectividad variable y exigencias de protección de datos. | Competencia de soluciones locales más enfocadas en determinados recorridos. | Competidores que ofrecen soluciones simplificadas o especializadas. | Competidores adaptados a mercados y necesidades locales. |
 
 **Fuentes de la comparación:** [CetApp GO — soluciones](https://cetappgo.com/soluciones/), [planes](https://cetappgo.com/planes/) y [Google Play](https://play.google.com/store/apps/details?hl=es&id=com.cetap.cetappgo); [LAUS — plataforma](https://www.lausapp.com/), [preguntas frecuentes](https://www.lausapp.com/preguntas-frecuentes) y [App Store](https://apps.apple.com/pe/app/laus-app/id1521181252); [Work Wallet — Incident Reporting](https://www.work-wallet.com/modules/incident-reporting/), [módulos](https://www.work-wallet.com/faqs/what-is-included-with-work-wallets-health-and-safety-software/) y [Google Play](https://play.google.com/store/apps/details?id=com.workwallet). Los precios y capacidades no comprobados mediante una prueba directa se presentan como información comercial o como hipótesis, no como ventajas demostradas de SafeWork.
+
+La comparación se apoya en la información comercial publicada por CetApp GO (s. f.-a, s. f.-b), LAUS (s. f.-a, s. f.-b) y Work Wallet (s. f.-a, s. f.-b). Las prestaciones declaradas por los proveedores se distinguen de las capacidades comprobadas en SafeWork.
+
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
@@ -2726,9 +2733,19 @@ Se adopta un enfoque mobile-first, con jerarquía visual, formularios breves, co
 
 En este capítulo se distingue entre la propuesta de diseño documentada en los artefactos originales y el refinamiento de la experiencia implementada. Los wireframes, mock-ups y diagramas originales se conservan como evidencia de la evolución del diseño. Las capturas de ejecución y los resultados de pruebas de las aplicaciones se presentan en el capítulo IV; no se consideran equivalentes a los artefactos de prototipado.
 
+La elección de un segundo cliente móvil se sustenta en la revisión de alternativas multiplataforma. Jošt y Taneski (2025) analizaron tendencias de adopción, ecosistemas y popularidad de frameworks de desarrollo móvil. Su trabajo ofrece criterios para considerar Flutter junto con el desarrollo nativo. En SafeWork se mantiene Kotlin/Jetpack Compose como cliente Android y se incorpora Flutter/Dart como segundo cliente con una API común, sin afirmar superioridad de rendimiento o compatibilidad iOS no medida (NexoraPe, 2026a, 2026b, 2026c).
+
+La evaluación de la interfaz móvil se complementa con pruebas automatizadas y funcionales. Mahmud et al. (2025) identificaron limitaciones en la adopción de pruebas automatizadas y cobertura en aplicaciones Android. En SafeWork se aplicaron pruebas de reglas de negocio, integración y recorridos funcionales de los clientes, según las evidencias del capítulo IV. La evidencia técnica no sustituye la evaluación de usabilidad ni demuestra por sí sola cobertura completa de código o compatibilidad con todos los dispositivos.
+
 ### 3.1.1. Style Guidelines
 
 Las guías de estilo establecen criterios de identidad, consistencia, accesibilidad y comportamiento de los componentes. Se busca que la experiencia sea reconocible entre la Landing Page y ambos clientes móviles, sin exigir que todos los productos utilicen la misma tecnología o exactamente los mismos valores de diseño. Android y Flutter emplean componentes Material 3; el sitio estático utiliza HTML, CSS y JavaScript.
+
+Ambos clientes adoptan un enfoque declarativo de interfaces mediante Jetpack Compose y Flutter, respectivamente (Android Developers, s. f.; Flutter, s. f.). La descripción de las guías de estilo se contrastó con la configuración de los temas de los clientes Android y Flutter y la hoja de estilos de la Landing Page (NexoraPe, 2026a, 2026c, 2026d).
+
+E. Comunicar al responsable del capítulo IV: incorporar (Nielsen, 1994) en la sección 4.3.2 cuando describa las diez heurísticas. Mantener los resultados de evaluación diferenciados de las recomendaciones de la fuente. No modificar el capítulo IV mientras el compañero trabaja en él.
+
+F. Las fuentes técnicas adicionales de frameworks y herramientas utilizadas deben incorporarse a la bibliografía cuando se cierre el capítulo IV, con su cita correspondiente en el texto. Revisar que todos los autores y fechas coincidan. Los enlaces institucionales SUNAFIL y MTPE se conservan del informe; el contenido completo de la página SUNAFIL no pudo reabrirse en la revisión actual. Verificar antes de exportar las cifras y la fecha originales, sin reemplazarlas por cifras de otra publicación.
 
 #### 3.1.1.1. General Style Guidelines
 
