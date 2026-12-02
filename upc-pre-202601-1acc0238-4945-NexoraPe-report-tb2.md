@@ -68,10 +68,20 @@ COURSE PROJECT
 # Registro de Versiones del Informe
 
 | **Versión** | **Fecha** | **Autor** | **Descripción de modificación** |
-|     ---     |     ---   |     ---   |             ---                 |
-| 1.0 | 18/09/2026 | R. Daniel| Se adapto el proyecto utilizado anteriormente a la nueva plantilla de contenidos |
-| 1.1 | 18/09/2026 | C. Mansilla | Se revisó y actualizó la estructura inicial del informe, realizando ajustes en la presentación del proyecto y organización de los contenidos. |
-| 1.2 | 18/09/2026 | F. Uribe | Se revisó y complementó el contenido del informe, realizando ajustes en la redacción, organización de la información y documentación del proyecto SafeWork. |
+| :---: | :---: | :--- | :--- |
+| `1.0` | 18/09/2026 | D. Ruiz | Se adaptó el proyecto utilizado anteriormente a la nueva plantilla de contenidos, redefiniendo la problemática y la solución orientada a dispositivos móviles. |
+| `1.1` | 18/09/2026 | C. Mansilla | Se revisó y actualizó la estructura inicial del informe (Capítulo I), realizando ajustes en la presentación de la startup, objetivos SMART y segmentos objetivo. |
+| `1.2` | 18/09/2026 | F. Uribe | Se revisó y complementó el análisis competitivo, el diseño de entrevistas y las conclusiones de *needfinding* (secciones 2.1 a 2.3). |
+| `1.3` | 09/10/2026 | D. Ruiz | Se documentó la especificación de requerimientos (*To-Be Scenario Mapping*, *User Stories*, *Impact Mapping* y *Product Backlog* en sección 2.4) y el despliegue de la Landing Page del Sprint 1 (AV1). |
+| `1.4` | 10/10/2026 | C. Mansilla | Se elaboró el modelado estratégico y táctico DDD (*EventStorming*, *Context Mapping*, diagramas C4 y los *Bounded Contexts* hasta la sección 2.6) junto con las evidencias de rediseño de la Landing Page. |
+| `1.5` | 10/10/2026 | F. Uribe | Se completaron las guías de estilo, arquitectura de información y diseño UI/UX de la Landing Page y prototipos móviles (Capítulo III), además de las pruebas de validación del Sprint 1. |
+| `2.0` | 12/10/2026 | D. Ruiz | Se incorporó la configuración de entorno, estrategia *GitFlow*, despliegue del Backend API en Render con MySQL y documentación de endpoints REST (Swagger UI) correspondientes al Sprint 2 (TB1). |
+| `2.1` | 12/10/2026 | C. Mansilla | Se documentó el desarrollo del primer hito de la aplicación móvil nativa en Android Studio (75 %), matriz LACX, *Sprint Backlog* y evidencias de ejecución del Sprint 2. |
+| `2.2` | 12/10/2026 | F. Uribe | Se añadieron las pruebas de aceptación Gherkin, capturas de integración del módulo de reporte de incidentes con GPS en Android y métricas de colaboración del Sprint 2. |
+| `3.0` | 14/11/2026 | D. Ruiz | Se documentó la culminación al 100 % de la aplicación móvil nativa en Android Studio y la configuración arquitectónica inicial del cliente multiplataforma en Flutter (Sprint 3 - AV2). |
+| `3.1` | 15/11/2026 | C. Mansilla | Se completó el registro de *commits*, evidencias de ejecución de asignaciones/notificaciones en Android (100 %) y el avance del 25 % en autenticación y navegación en Flutter. |
+| `4.0` | 28/11/2026 | D. Ruiz | Se documentó la culminación al 100 % de la aplicación móvil en Flutter, su integración completa con los servicios productivos del Backend y la liberación de la versión `v4.0.0-tb2` (Sprint 4 - TB2). |
+| `4.1` | 01/12/2026 | C. Mansilla | Se incorporaron las sesiones de validación funcional y usabilidad con usuarios reales, la evaluación heurística de Nielsen (sección 4.3), conclusiones y recomendaciones finales (sección 4.4). |
 
 
 
@@ -81,7 +91,25 @@ COURSE PROJECT
 **URL del repositorio para el Project Report:** [Reporte](https://github.com/NexoraPe-1ACC0238-2620-4945/report.git) 
 
 
-**TB1**
+### AV1 (Sprint 1 — Landing Page)
+![GitHub Insights Sprint 1](assets/Cap-4/Sprint1-GitHub-Insights.png)
+
+### TB1 (Sprint 2 — Backend API & Android 75 %)
+**Backend Repository (`safework-backend`):**
+![GitHub Insights Sprint 2 - Backend](assets/Cap-4/Sprint2-GitHub-Insights.png)
+
+**Mobile Repository (`safework-mobile`):**
+![GitHub Insights Sprint 2 - Mobile](assets/Cap-4/Sprint2-GitHub-Insights1.png)
+
+### AV2 (Sprint 3 — Android 100 % & Flutter 25 %)
+**Backend Repository (`safework-backend`):**
+![GitHub Insights Sprint 3 - Backend](assets/Cap-4/Sprint2-GitHub-Insights.png)
+
+**Mobile Repository (`safework-mobile`):**
+![GitHub Insights Sprint 3 - Mobile](assets/Cap-4/Sprint2-GitHub-Insights1.png)
+
+### TB2 (Sprint 4 — Flutter 100 %)
+![GitHub Insights Sprint 4](assets/Cap-4/Sprint4-GitHub-Insights.png)
 
 ---
 
@@ -91,6 +119,10 @@ COURSE PROJECT
 
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
+    - [AV1 (Sprint 1 — Landing Page)](#av1-sprint-1--landing-page)
+    - [TB1 (Sprint 2 — Backend API \& Android 75 %)](#tb1-sprint-2--backend-api--android-75-)
+    - [AV2 (Sprint 3 — Android 100 % \& Flutter 25 %)](#av2-sprint-3--android-100---flutter-25-)
+    - [TB2 (Sprint 4 — Flutter 100 %)](#tb2-sprint-4--flutter-100-)
 - [Contenido](#contenido)
 - [Objetivos SMART](#objetivos-smart)
 - [Objetivos SMART](#objetivos-smart-1)
@@ -272,6 +304,12 @@ COURSE PROJECT
   - [4.4. Conclusiones y Recomendaciones](#44-conclusiones-y-recomendaciones)
     - [Conclusiones](#conclusiones)
     - [Recomendaciones](#recomendaciones)
+- [Video App Validation](#video-app-validation)
+  - [Video About the product](#video-about-the-product)
+  - [Video About the team](#video-about-the-team)
+- [Glosario](#glosario)
+- [Bibliografía](#bibliografía)
+- [Anexos](#anexos)
 
 </div>
 
@@ -305,41 +343,30 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
       <td>
         <p><b>Ruiz Huisa, Daniel Elias</b></p>
         <ul>
-          <li><b>TB1:</b> Reforce conceptos de arquitectura de software y ahonede en nuevos orientados a architecturas moviles. Adapte estos conocimientos para darle una nueva forma al proyecto</li>
-          <li><b>TP:</b> Investigué y profundicé en patrones de diseño arquitectónico para backend y móviles, aplicando mejores prácticas para la estructuración y despliegue de los servicios backend y la integración con la primera versión de la aplicación móvil y Landing Page.</li>
+          <li><b>AV1:</b> Reforcé conceptos de ingeniería de requerimientos, arquitectura de software y diseño web responsivo, adaptando estos conocimientos para estructurar la base documental y el despliegue inicial de la Landing Page de SafeWork.</li>
+          <li><b>TB1:</b> Investigué y profundicé en patrones de diseño arquitectónico para backend (DDD y Arquitectura Hexagonal en Spring Boot) y aplicaciones móviles nativas en Android, aplicando mejores prácticas en el despliegue de servicios REST en Render y su integración con la primera versión de la app móvil (75 %).</li>
+          <li><b>AV2:</b> Actualicé conocimientos sobre desarrollo multiplataforma con Flutter/Dart y gestión de estado reactivo, aplicándolos en la culminación de la aplicación móvil nativa Android (100 %) y la estructuración inicial del cliente Flutter (25 %).</li>
+          <li><b>TB2:</b> Consolidé conocimientos avanzados sobre consumo de APIs seguras con JWT, geolocalización móvil, manejo de evidencias multimedia y validación de usabilidad, logrando completar al 100 % la aplicación móvil en Flutter integrada con el backend en producción.</li>
         </ul>
         <p><b>Mansilla Rivero, Carlos Marcelo</b></p>
         <ul>
-          <li>
-            <b>TB1:</b> Revisé y reforcé conceptos relacionados con el análisis y diseño de
-            soluciones de software, el desarrollo de aplicaciones móviles y la documentación
-            técnica. Apliqué estos conocimientos en la adaptación de SafeWork al nuevo enfoque
-            móvil, así como en la revisión de la estructura, consistencia y organización del
-            informe de acuerdo con los requerimientos del curso.
-          </li>
-          <li><b>TP:</b> Investigué y apliqué conceptos avanzados de diseño de experiencia e interacción de usuario (UX/UI) enfocados en interfaces móviles, así como patrones de arquitectura RESTful para el desarrollo e integración de servicios backend. Apliqué estos conocimientos en el prototipado de la primera aplicación móvil, la estructuración e implementación de la Landing Page y en la configuración y despliegue del Backend de SafeWork.</li>
-          <li><b>TB2:</b> [Aporte correspondiente a TB2 sobre actualización de conceptos y conocimientos]</li>
-          <li><b>TF:</b> [Aporte correspondiente a TF sobre actualización de conceptos y conocimientos]</li>
+          <li><b>AV1:</b> Revisé y reforcé conceptos relacionados con el análisis y diseño de soluciones de software, diseño UI/UX responsivo y documentación técnica. Apliqué estos conocimientos en la adaptación de SafeWork al nuevo enfoque móvil, la maquetación de la Landing Page y la consistencia del informe.</li>
+          <li><b>TB1:</b> Investigué y apliqué conceptos avanzados de diseño de experiencia e interacción de usuario (UX/UI) enfocados en interfaces móviles, así como patrones de arquitectura RESTful para el desarrollo e integración de servicios backend y la primera versión de la aplicación móvil en Android Studio.</li>
+          <li><b>AV2:</b> Profundicé en arquitectura modular en Kotlin/Jetpack Compose y fundamentos del ecosistema Flutter/Dart, aplicando estos conocimientos en el cierre funcional de la aplicación Android (100 %) y en la implementación de los módulos de autenticación y navegación en Flutter (25 %).</li>
+          <li><b>TB2:</b> Apliqué conceptos de desarrollo móvil multiplataforma en Flutter, pruebas de aceptación funcionales, evaluación heurística de usabilidad y gestión de versiones, completando al 100 % los flujos operativos de SafeWork y la documentación final del proyecto.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
-          <li><b>TB1:</b> Revisé conceptos fundamentales de ingeniería de requerimientos e interfaces de usuario para la adaptación del proyecto SafeWork a un entorno enfocado en dispositivos móviles.</li>
-          <li><b>TP:</b> Profundicé en conceptos sobre diseño centrado en el usuario, arquitectura de componentes para el frontend web y prácticas de despliegue de servicios en la nube. Estos conocimientos me permitieron contribuir de forma activa en el diseño de las pantallas clave de la aplicación móvil (Capítulo 3), el desarrollo y maquetación de la Landing Page responsiva y la verificación de la integración con los endpoints del backend desplegado (Capítulo 4).</li>
-          <li><b>TB2:</b> [Aporte correspondiente a TB2 sobre actualización de conceptos y conocimientos]</li>
-          <li><b>TF:</b> [Aporte correspondiente a TF sobre actualización de conceptos y conocimientos]</li>
+          <li><b>AV1:</b> Revisé conceptos fundamentales de ingeniería de requerimientos, diseño centrado en el usuario y maquetación web responsiva para la adaptación del proyecto SafeWork y el desarrollo de la Landing Page.</li>
+          <li><b>TB1:</b> Profundicé en conceptos sobre arquitectura de componentes móviles, estándares de consumo de APIs REST y despliegue de servicios en la nube, contribuyendo en el diseño de pantallas móviles (Capítulo III), la integración con el backend desplegado y las pruebas iniciales del Sprint 2 (Capítulo IV).</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>
-            <b>TB1:</b> El equipo revisó los conceptos y lineamientos necesarios para adaptar
-            SafeWork a una solución orientada a dispositivos móviles, actualizando la
-            problemática, la propuesta de solución y la documentación del proyecto según
-            la nueva estructura del curso.
-          </li>
-          <li><b>TP:</b> El equipo investigó, actualizó y aplico nuevos conceptos de diseño de interfaces móviles (UX/UI), maquetación web adaptable y arquitectura de microservicios/APIs RESTful. Con ello, se desarrollaron los wireframes, mockups y prototipos del Capítulo 3, así como la implementación del backend desplegado y la primera versión de la Landing Page en el Capítulo 4.</li>
-          <li><b>TB2:</b> [Acción realizada por el equipo en TB2 para la actualización de conceptos]</li>
-          <li><b>TF:</b> [Acción realizada por el equipo en TF para la actualización de conceptos]</li>
+          <li><b>AV1:</b> El equipo revisó los conceptos y lineamientos necesarios para adaptar SafeWork a una solución orientada a dispositivos móviles, actualizando la problemática, el modelado DDD/UX y desarrollando la Landing Page responsiva del producto.</li>
+          <li><b>TB1:</b> El equipo investigó y aplicó nuevos conceptos de arquitectura backend en Spring Boot/MySQL y desarrollo nativo en Android Studio (Kotlin/Jetpack Compose), logrando desplegar la API en Render y completar el 75 % de la aplicación móvil nativa.</li>
+          <li><b>AV2:</b> El equipo adquirió y aplicó conocimientos sobre el framework multiplataforma Flutter/Dart, logrando finalizar al 100 % la aplicación móvil nativa Android e implementar la arquitectura base y autenticación en Flutter (25 %).</li>
+          <li><b>TB2:</b> El equipo consolidó sus competencias en desarrollo móvil multiplataforma, integración continua y validación de experiencia de usuario, completando al 100 % la aplicación móvil en Flutter conectada con los servicios productivos de SafeWork.</li>
         </ul>
       </td>
     </tr>
@@ -354,47 +381,36 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
       <td>
         <p><b>Ruiz Huisa, Daniel Elias</b></p>
         <ul>
-          <li><b>TB1:</b> Reconozco la importancia del constante y permanente aprendizaje del desarrolador. Adaptandose a nuevos stacks tecnologicso que cumplen propositos distintos segun las necesidades del proyecto.</li>
-          <li><b>TP:</b> Reconocí la importancia de la autoformación continua para dominar el despliegue de infraestructuras backend y su comunicación con aplicaciones móviles y entornos web, garantizando la escalabilidad y disponibilidad del sistema SafeWork.</li>
+          <li><b>AV1:</b> Reconozco la importancia del aprendizaje continuo del desarrollador para adaptarse a nuevos enfoques de ingeniería de software y tecnologías web que respondan a las necesidades reales de seguridad laboral.</li>
+          <li><b>TB1:</b> Reconocí la importancia de la autoformación continua para dominar el despliegue de infraestructuras backend en la nube (Render y MySQL) y su comunicación segura mediante JWT con aplicaciones móviles.</li>
+          <li><b>AV2:</b> Identifiqué la necesidad de actualizarme constantemente ante la evolución de los frameworks de desarrollo móvil, asumiendo el aprendizaje autodidacta de Dart y Flutter para iniciar la migración multiplataforma sin detener la entrega del cliente Android.</li>
+          <li><b>TB2:</b> Reafirmé que el aprendizaje permanente es indispensable para resolver retos de integración en tiempo real, validación con usuarios y optimización de flujos móviles complejos en entornos productivos.</li>
         </ul>
         <p><b>Mansilla Rivero, Carlos Marcelo</b></p>
         <ul>
-          <li>
-            <b>TB1:</b> Reconocí la importancia de mantener una actualización constante de
-            conocimientos debido a la evolución de las tecnologías y metodologías utilizadas
-            en el desarrollo de software. Durante la elaboración de la TB1 reforcé conocimientos
-            relacionados con aplicaciones móviles, análisis de requerimientos y documentación
-            de soluciones, aplicándolos directamente en el desarrollo y adaptación del proyecto
-            SafeWork.
-          </li>
-          <li><b>TP:</b> Reconocí la importancia del aprendizaje autodidacta y la adopción de nuevas herramientas de desarrollo y despliegue. Para esta entrega, aprendí a utilizar tecnologías de despliegue en la nube y herramientas de prototipado interactivo de alta fidelidad, asegurando que los servicios backend quedaran operativos y la interfaz móvil respondiera a las necesidades de los trabajadores y del personal SST.</li>
-          <li><b>TB2:</b> [Aporte correspondiente a TB2 sobre aprendizaje permanente]</li>
-          <li><b>TF:</b> [Aporte correspondiente a TF sobre aprendizaje permanente]</li>
+          <li><b>AV1:</b> Reconocí la importancia de mantener una actualización constante de conocimientos debido a la evolución de las metodologías ágiles, herramientas de prototipado UI/UX y estándares de desarrollo web responsivo aplicados en la primera entrega.</li>
+          <li><b>TB1:</b> Reconocí la importancia del aprendizaje autodidacta al adoptar herramientas de desarrollo móvil nativo en Android Studio y despliegue en la nube, asegurando que los servicios backend y la interfaz móvil respondieran a las necesidades de trabajadores y supervisores SST.</li>
+          <li><b>AV2:</b> Comprendí la relevancia de dominar múltiples ecosistemas tecnológicos al complementar el desarrollo nativo en Kotlin con el aprendizaje práctico de Flutter para garantizar la portabilidad de SafeWork.</li>
+          <li><b>TB2:</b> Consolidé el hábito de aprendizaje autónomo mediante la investigación de patrones de gestión de estado en Flutter, pruebas heurísticas de usabilidad y validación funcional con usuarios reales para asegurar la calidad del producto final.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
-          <li><b>TB1:</b> Reconocí la necesidad de aprender de forma autónoma nuevas herramientas de modelado y diseño UX/UI para abordar los desafíos del desarrollo móvil.</li>
-          <li><b>TP:</b> Identifiqué la necesidad de mantener un aprendizaje continuo frente a la evolución de frameworks de diseño web y desarrollo móvil. Durante el desarrollo del TP, investigué de forma autónoma mejores prácticas de maquetación móvil, estándares de consumo de APIs y pruebas de interfaz, permitiendo validar la correcta integración entre la Landing Page y los servicios backend desplegados.</li>
-          <li><b>TB2:</b> [Aporte correspondiente a TB2 sobre aprendizaje permanente]</li>
-          <li><b>TF:</b> [Aporte correspondiente a TF sobre aprendizaje permanente]</li>
+          <li><b>AV1:</b> Reconocí la necesidad de aprender de forma autónoma nuevas herramientas de modelado, diseño UX/UI y estándares web para abordar los desafíos iniciales del proyecto SafeWork.</li>
+          <li><b>TB1:</b> Identifiqué la necesidad de mantener un aprendizaje continuo frente a la evolución de frameworks de desarrollo móvil y estándares de consumo de APIs, permitiendo validar la integración entre la aplicación Android y el backend desplegado.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>
-            <b>TB1:</b> El equipo investigó y revisó los conocimientos necesarios para adaptar
-            el proyecto a los requerimientos del curso, identificando la necesidad de continuar
-            aprendiendo nuevas herramientas, tecnologías y prácticas de desarrollo móvil durante
-            las siguientes etapas de SafeWork.
-          </li>
-          <li><b>TP:</b> El equipo reconoció la necesidad de un aprendizaje constante ante el cambio de enfoque hacia una solución móvil. Se asumió el reto de aprender e integrar nuevas herramientas para el prototipado interactivo de UI/UX, el desarrollo de la Landing Page y la configuración y despliegue del backend en un entorno de producción/pruebas.</li>
-          <li><b>TB2:</b> [Acción realizada por el equipo en TB2 para fomentar el aprendizaje permanente]</li>
-          <li><b>TF:</b> [Acción realizada por el equipo en TF para fomentar el aprendizaje permanente]</li>
+          <li><b>AV1:</b> El equipo investigó y revisó los conocimientos necesarios para adaptar el proyecto a los requerimientos del curso, estableciendo una base sólida en diseño UX/UI, arquitectura DDD y desarrollo web responsivo.</li>
+          <li><b>TB1:</b> El equipo reconoció la necesidad de un aprendizaje constante ante el desarrollo móvil nativo y backend cloud, asumiendo el reto de integrar Spring Boot, MySQL, Render y Android Studio en un entorno funcional.</li>
+          <li><b>AV2:</b> El equipo demostró adaptabilidad tecnológica al incorporar el aprendizaje de Flutter y Dart de forma paralela al cierre de la aplicación nativa en Android Studio.</li>
+          <li><b>TB2:</b> El equipo reafirmó su compromiso con el aprendizaje continuo al dominar el desarrollo completo en Flutter y ejecutar procesos formales de validación funcional y heurística con usuarios finales.</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
+
 
 
 <div style="page-break-after: always;">
@@ -2647,4 +2663,12 @@ Se aplicó una evaluación heurística basada en los **10 principios de usabilid
 2. **Notificaciones Push Nativas (Firebase Cloud Messaging):** Complementar la bandeja de notificaciones *in-app* con alertas *push* en tiempo real para incidentes clasificados con nivel de riesgo `HIGH` o `CRITICAL`.
 3. **Soporte Offline-First con Sincronización Diferida:** Implementar almacenamiento local en SQLite/Hive dentro de Flutter para permitir el registro de incidentes en zonas industriales o mineras sin cobertura de internet, sincronizando automáticamente al recuperar conectividad.
 
+# Video App Validation
+## Video About the product
+## Video About the team
 
+# Glosario
+
+# Bibliografía
+
+# Anexos
