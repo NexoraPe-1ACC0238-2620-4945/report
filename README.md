@@ -122,6 +122,9 @@ COURSE PROJECT
     - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+      - [Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales ($n = 3$)](#segmento-objetivo-1-personal-encargado-de-la-tramitación-de-accidentes-e-incidentes-laborales-n--3)
+      - [Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales ($n = 3$)](#segmento-objetivo-2-trabajadores-afectados-por-accidentes-o-incidentes-laborales-n--3)
+      - [Conclusiones consolidadas de ambos segmentos](#conclusiones-consolidadas-de-ambos-segmentos)
   - [2.3. Needfinding](#23-needfinding)
     - [2.3.1. User Personas](#231-user-personas)
     - [2.3.2. User Task Matrix](#232-user-task-matrix)
@@ -130,80 +133,69 @@ COURSE PROJECT
     - [2.3.5. Big Picture EventStorming](#235-big-picture-eventstorming)
     - [2.3.6. Ubiquitous Language](#236-ubiquitous-language)
   - [2.4. Requirements specification](#24-requirements-specification)
-    - [2.4.1. User Stories](#241-user-stories)
-    - [2.4.2. Impact Mapping](#242-impact-mapping)
-    - [2.4.3. Product Backlog](#243-product-backlog)
+    - [2.4.1. To-Be Scenario Mapping](#241-to-be-scenario-mapping)
+      - [Escenario To-Be 1: Reporte In-Situ y Seguimiento por parte del Trabajador (`WORKER`)](#escenario-to-be-1-reporte-in-situ-y-seguimiento-por-parte-del-trabajador-worker)
+      - [Escenario To-Be 2: Recepción, Asignación y Cierre por parte del Personal SST (`EMPLOYER`)](#escenario-to-be-2-recepción-asignación-y-cierre-por-parte-del-personal-sst-employer)
+    - [2.4.2. User Stories](#242-user-stories)
+    - [2.4.3. Impact Mapping](#243-impact-mapping)
+    - [2.4.4. Impact Mapping](#244-impact-mapping)
+    - [2.4.5. Product Backlog](#245-product-backlog)
   - [2.5. Strategic-Level Domain-Driven Design](#25-strategic-level-domain-driven-design)
-    - [2.5.1. EventStorming](#251-eventstorming)
-      - [2.5.1.1. Candidate Context Discovery](#2511-candidate-context-discovery)
-      - [2.5.1.2. Domain Message Flows Modeling](#2512-domain-message-flows-modeling)
-        - [Escenario 1: Reporte In-Situ de Incidente o Accidente](#escenario-1-reporte-in-situ-de-incidente-o-accidente)
+        - [2.5.1. EventStorming](#251-eventstorming)
+          - [2.5.1.1. Candidate Context Discovery](#2511-candidate-context-discovery)
+          - [2.5.1.2. Domain Message Flows Modeling](#2512-domain-message-flows-modeling)
+          - [Escenario 1: Reporte In-Situ de Incidente o Accidente](#escenario-1-reporte-in-situ-de-incidente-o-accidente)
           - [Descripción del Flujo](#descripción-del-flujo)
           - [Justificación Arquitectónica](#justificación-arquitectónica)
-        - [Escenario 2: Asignación de Responsable y Evaluación de SLA](#escenario-2-asignación-de-responsable-y-evaluación-de-sla)
+          - [Escenario 2: Asignación de Responsable y Gestión de Tareas de Mitigación](#escenario-2-asignación-de-responsable-y-gestión-de-tareas-de-mitigación)
           - [Descripción del Flujo](#descripción-del-flujo-1)
           - [Justificación Arquitectónica](#justificación-arquitectónica-1)
-        - [Escenario 3: Actualización de Estado, Resolución y Cierre del Caso](#escenario-3-actualización-de-estado-resolución-y-cierre-del-caso)
+          - [Escenario 3: Actualización de Estado, Resolución y Cierre del Caso](#escenario-3-actualización-de-estado-resolución-y-cierre-del-caso)
           - [Descripción del Flujo](#descripción-del-flujo-2)
           - [Justificación Arquitectónica](#justificación-arquitectónica-2)
-      - [2.5.1.3. Bounded Context Canvases](#2513-bounded-context-canvases)
-    - [2.5.2. Context Mapping](#252-context-mapping)
-    - [2.5.3. Software Architecture](#253-software-architecture)
-      - [2.5.3.1. Software Architecture Context Level Diagrams](#2531-software-architecture-context-level-diagrams)
-      - [2.5.3.2. Software Architecture Container Level Diagrams](#2532-software-architecture-container-level-diagrams)
-      - [2.5.3.3. Software Architecture Deployment Diagrams](#2533-software-architecture-deployment-diagrams)
+          - [2.5.1.3. Bounded Context Canvases](#2513-bounded-context-canvases)
+        - [2.5.2. Context Mapping](#252-context-mapping)
+        - [2.5.3. Software Architecture](#253-software-architecture)
+          - [2.5.3.1. Software Architecture Context Level Diagrams](#2531-software-architecture-context-level-diagrams)
+          - [2.5.3.2. Software Architecture Container Level Diagrams](#2532-software-architecture-container-level-diagrams)
+          - [2.5.3.3. Software Architecture Deployment Diagrams](#2533-software-architecture-deployment-diagrams)
   - [2.6. Tactical-Level Domain-Driven Design](#26-tactical-level-domain-driven-design)
-    - [Organización de capas en Android](#organización-de-capas-en-android)
-    - [2.6.1. Bounded Context: Identity and Access Management](#261-bounded-context-identity-and-access-management)
-      - [2.6.1.1. Domain Layer](#2611-domain-layer)
-      - [2.6.1.2. Interface Layer](#2612-interface-layer)
-      - [2.6.1.3. Application Layer](#2613-application-layer)
-      - [2.6.1.4. Infrastructure Layer](#2614-infrastructure-layer)
-      - [2.6.1.5. Bounded Context Software Architecture Component Level Diagrams](#2615-bounded-context-software-architecture-component-level-diagrams)
-      - [2.6.1.6. Bounded Context Software Architecture Code Level Diagrams](#2616-bounded-context-software-architecture-code-level-diagrams)
-        - [2.6.1.6.1. Bounded Context Domain Layer Class Diagrams](#26161-bounded-context-domain-layer-class-diagrams)
-        - [2.6.1.6.2. Bounded Context Database Design Diagram](#26162-bounded-context-database-design-diagram)
+    - [2.6.1. Bounded Context: Identity and Access Management (IAM)](#261-bounded-context-identity-and-access-management-iam)
+      - [2.6.1.1. Ubiquitous Language](#2611-ubiquitous-language)
+      - [2.6.1.2. Domain Model Elements (Tactical Patterns)](#2612-domain-model-elements-tactical-patterns)
+      - [2.6.1.3. Bounded Context Component Diagram](#2613-bounded-context-component-diagram)
+      - [2.6.1.4. Bounded Context Domain Layer Class Diagram](#2614-bounded-context-domain-layer-class-diagram)
+      - [2.6.1.5. Bounded Context Database Design Diagram](#2615-bounded-context-database-design-diagram)
     - [2.6.2. Bounded Context: Incident Management](#262-bounded-context-incident-management)
-      - [2.6.2.1. Domain Layer](#2621-domain-layer)
-      - [2.6.2.2. Interface Layer](#2622-interface-layer)
-      - [2.6.2.3. Application Layer](#2623-application-layer)
-      - [2.6.2.4. Infrastructure Layer](#2624-infrastructure-layer)
-      - [2.6.2.5. Bounded Context Software Architecture Component Level Diagrams](#2625-bounded-context-software-architecture-component-level-diagrams)
-      - [2.6.2.6. Bounded Context Software Architecture Code Level Diagrams](#2626-bounded-context-software-architecture-code-level-diagrams)
-        - [2.6.2.6.1. Bounded Context Domain Layer Class Diagrams](#26261-bounded-context-domain-layer-class-diagrams)
-        - [2.6.2.6.2. Bounded Context Database Design Diagram](#26262-bounded-context-database-design-diagram)
-    - [2.6.3. Bounded Context: Notification Management](#263-bounded-context-notification-management)
-      - [2.6.3.1. Domain Layer](#2631-domain-layer)
-      - [2.6.3.2. Interface Layer](#2632-interface-layer)
-      - [2.6.3.3. Application Layer](#2633-application-layer)
-      - [2.6.3.4. Infrastructure Layer](#2634-infrastructure-layer)
-      - [2.6.3.5. Bounded Context Software Architecture Component Level Diagrams](#2635-bounded-context-software-architecture-component-level-diagrams)
-      - [2.6.3.6. Bounded Context Software Architecture Code Level Diagrams](#2636-bounded-context-software-architecture-code-level-diagrams)
-        - [2.6.3.6.1. Bounded Context Domain Layer Class Diagrams](#26361-bounded-context-domain-layer-class-diagrams)
-        - [2.6.3.6.2. Bounded Context Database Design Diagram](#26362-bounded-context-database-design-diagram)
-    - [2.6.4. Bounded Context: AnalyticsBC](#264-bounded-context-analyticsbc)
-      - [2.6.4.1. Domain Layer](#2641-domain-layer)
-      - [2.6.4.2. Interface Layer](#2642-interface-layer)
-      - [2.6.4.3. Application Layer](#2643-application-layer)
-      - [2.6.4.4. Infrastructure Layer](#2644-infrastructure-layer)
-      - [2.6.4.5. Bounded Context Software Architecture Component Level Diagrams](#2645-bounded-context-software-architecture-component-level-diagrams)
-      - [2.6.4.6. Bounded Context Software Architecture Code Level Diagrams](#2646-bounded-context-software-architecture-code-level-diagrams)
-        - [2.6.4.6.1. Bounded Context Domain Layer Class Diagrams](#26461-bounded-context-domain-layer-class-diagrams)
-        - [2.6.4.6.2. Bounded Context Database Design Diagram](#26462-bounded-context-database-design-diagram)
-    - [2.6.5. Bounded Context: ProfileBC](#265-bounded-context-profilebc)
-      - [2.6.5.1. Domain Layer](#2651-domain-layer)
-      - [2.6.5.2. Interface Layer](#2652-interface-layer)
-      - [2.6.5.3. Application Layer](#2653-application-layer)
-      - [2.6.5.4. Infrastructure Layer](#2654-infrastructure-layer)
-      - [2.6.5.5. Bounded Context Software Architecture Component Level Diagrams](#2655-bounded-context-software-architecture-component-level-diagrams)
-      - [2.6.5.6. Bounded Context Software Architecture Code Level Diagrams](#2656-bounded-context-software-architecture-code-level-diagrams)
-        - [2.6.5.6.1. Bounded Context Domain Layer Class Diagrams](#26561-bounded-context-domain-layer-class-diagrams)
-        - [2.6.5.6.2. Bounded Context Database Design Diagram](#26562-bounded-context-database-design-diagram)
+      - [2.6.2.1. Ubiquitous Language](#2621-ubiquitous-language)
+      - [2.6.2.2. Domain Model Elements (Tactical Patterns)](#2622-domain-model-elements-tactical-patterns)
+      - [2.6.2.3. Bounded Context Component Diagram](#2623-bounded-context-component-diagram)
+      - [2.6.2.4. Bounded Context Domain Layer Class Diagram](#2624-bounded-context-domain-layer-class-diagram)
+      - [2.6.2.5. Bounded Context Database Design Diagram](#2625-bounded-context-database-design-diagram)
+    - [2.6.3. Bounded Context: Assignment Management](#263-bounded-context-assignment-management)
+      - [2.6.3.1. Ubiquitous Language](#2631-ubiquitous-language)
+      - [2.6.3.2. Domain Model Elements (Tactical Patterns)](#2632-domain-model-elements-tactical-patterns)
+      - [2.6.3.3. Bounded Context Component Diagram](#2633-bounded-context-component-diagram)
+      - [2.6.3.4. Bounded Context Domain Layer Class Diagram](#2634-bounded-context-domain-layer-class-diagram)
+      - [2.6.3.5. Bounded Context Database Design Diagram](#2635-bounded-context-database-design-diagram)
+    - [2.6.4. Bounded Context: Analytics Management](#264-bounded-context-analytics-management)
+      - [2.6.4.1. Ubiquitous Language](#2641-ubiquitous-language)
+      - [2.6.4.2. Domain Model Elements (Tactical Patterns)](#2642-domain-model-elements-tactical-patterns)
+      - [2.6.4.3. Bounded Context Component Diagram](#2643-bounded-context-component-diagram)
+      - [2.6.4.4. Bounded Context Domain Layer Class Diagram](#2644-bounded-context-domain-layer-class-diagram)
+      - [2.6.4.5. Bounded Context Database Design Diagram](#2645-bounded-context-database-design-diagram)
+    - [2.6.5. Bounded Context: Inquiries Management](#265-bounded-context-inquiries-management)
+      - [2.6.5.1. Ubiquitous Language](#2651-ubiquitous-language)
+      - [2.6.5.2. Domain Model Elements (Tactical Patterns)](#2652-domain-model-elements-tactical-patterns)
+      - [2.6.5.3. Bounded Context Component Diagram](#2653-bounded-context-component-diagram)
+      - [2.6.5.4. Bounded Context Domain Layer Class Diagram](#2654-bounded-context-domain-layer-class-diagram)
+      - [2.6.5.5. Bounded Context Database Design Diagram](#2655-bounded-context-database-design-diagram)
+  - [](#)
 - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
   - [3.1. Product design](#31-product-design)
     - [3.1.1. Style Guidelines](#311-style-guidelines)
       - [3.1.1.1. General Style Guidelines](#3111-general-style-guidelines)
-        - [2.6.3.6.2. Bounded Context Database Design Diagram](#26362-bounded-context-database-design-diagram-1)
+        - [2.6.3.6.2. Bounded Context Database Design Diagram](#26362-bounded-context-database-design-diagram)
 - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design-1)
   - [3.1. Product design](#31-product-design-1)
     - [3.1.1. Style Guidelines](#311-style-guidelines-1)
@@ -817,10 +809,9 @@ Work Wallet: Aplicación todo-en-uno para la gestión digital de procesos de seg
 
   <tr>
     <td><b>Canales de distribución (Web y/o Móvil)</b></td>
-    <td>Plataforma web responsive</td>
-    <td>Plataforma web y aplicación móvil</td>
-    <td>Plataforma web con módulos móviles</td>
-    <td>Web y aplicación móvil (iOS y Android)</td>
+    <td>Aplicación móvil nativa en Android y </td>
+    <td>Landing Page web responsiva</td>
+    <td>Aplicacion movil con version en flutter</td>
   </tr>
 
   <tr>
@@ -956,7 +947,7 @@ Aprovechará las debilidades de otros sistemas como su alta complejidad, precios
 
 **Segmento objetivo \#1: Personal encargado de la tramitación de accidentes e incidentes laborales** 
 
-Entrevistado N°1: Miguel Angel Saucedo Zambrano
+Entrevistado N°1: Mario André Cacho Seminario
 
 * Sexo: Masculino  
 * Edad: 34 años  
@@ -1061,30 +1052,39 @@ El video completo de las entrevistas puede ser visualizado en el siguiente link:
 
 ### 2.2.3. Análisis de entrevistas
 
-De acuerdo con la información recopilada de las entrevistas, realizamos el siguiente análisis de entrevistas:
+De acuerdo con la información recopilada en las entrevistas realizadas a ambos segmentos (3 participantes por segmento, $N = 6$), se consolidaron los hallazgos cuantitativos y cualitativos de cada grupo:
 
-* **Segmento objetivo \#1:**
+#### Segmento objetivo #1: Personal encargado de la tramitación de accidentes e incidentes laborales ($n = 3$)
 
-**Hallazgos:**
-**Uso de métodos informales:** actualmente se emplean Excel, WhatsApp o formularios en papel para recibir y procesar reportes (caso Luis, Nicole y Miguel).  
-**Reportes incompletos:** la información llega con datos faltantes, lo que complica el seguimiento adecuado de los casos.  
-**Pérdida de información:** los formularios físicos o archivos mal gestionados se extravían o se dañan, generando riesgos de coordinación.  
-**Dificultad en la consolidación de datos:** procesar la información de forma manual o dispersa hace que elaborar informes sea lento y poco confiable.  
-**Valor percibido de SafeWork:** todos coinciden en que una aplicación digital centralizada facilitaría enormemente su trabajo, asegurando reportes completos y organizados.
+| Indicador / Hallazgo identificado | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
+| :--- | :---: | :---: | :--- |
+| Uso de métodos manuales o informales (papel, Excel o WhatsApp) | 3 / 3 | **100.0 %** | Miguel (papel), Nicole (papel y Excel) y Luis (Excel y WhatsApp) |
+| Reportes que llegan incompletos o sin datos clave para el seguimiento | 3 / 3 | **100.0 %** | Los tres entrevistados reportan vacíos de información en los registros |
+| Extravío o deterioro físico de formularios antes de consolidar informes | 2 / 3 | **66.7 %** | Miguel (formularios dañados/perdidos) y Nicole (pérdida antes de cierre) |
+| Percepción positiva de adopción de una app móvil centralizada (SafeWork) | 3 / 3 | **100.0 %** | Coinciden en que agilizaría la trazabilidad y consolidación de casos |
 
-* **Segmento objetivo \#2:** 
+**Síntesis cualitativa del Segmento #1:**
+* **Uso de métodos informales:** Se emplean Excel, WhatsApp o formularios en papel para recibir y procesar reportes, lo que fragmenta la operación.
+* **Reportes incompletos y pérdida de información:** Los formularios físicos o archivos dispersos se extravían, se dañan o llegan sin datos obligatorios, complicando las acciones preventivas y auditorías.
+* **Valor percibido de SafeWork:** El 100 % coincide en que una aplicación móvil centralizada garantizaría reportes estructurados, completos y trazables en tiempo real.
 
-**Hallazgos:**  
-**Problemas técnicos**: los sistemas actuales pueden fallar o ser poco confiables (caso Mario).  
-**Falta de claridad**: los trabajadores no siempre saben qué hacer en el momento del accidente (caso Sebastián).  
-**Valor percibido de SafeWork**: ambos coinciden en que una plataforma externa facilitaría el proceso, ya sea por ser más confiable o por ofrecer seguimiento claro.  
-**Necesidad de accesibilidad**: los trabajadores quieren poder reportar y dar seguimiento de manera rápida, sencilla y sin depender exclusivamente del área de la empresa.
+---
 
-* Conclusiones de ambos segmentos:
+#### Segmento objetivo #2: Trabajadores afectados por accidentes o incidentes laborales ($n = 3$)
 
-El segmento de personal SST enfrenta problemas recurrentes de desorganización, pérdida de información y falta de uniformidad en los reportes debido al uso de métodos manuales o informales. Existe una clara percepción de que una herramienta como SafeWork podría optimizar la gestión de reportes, mejorar la trazabilidad y reducir riesgos derivados de información incompleta o extraviada.
+| Indicador / Hallazgo identificado | Frecuencia absoluta | Porcentaje | Evidencia en entrevistas |
+| :--- | :---: | :---: | :--- |
+| Dificultades o lentitud para registrar el reporte en el momento del evento | 2 / 3 | **66.7 %** | Mario (fallas y lentitud del sistema) y Diego (falta de formato claro) |
+| Uso de registros rudimentarios o dependientes de terceros | 2 / 3 | **66.7 %** | Diego (cuadernos en almacén) y Sebastián (gestión interna sin registro propio) |
+| Falta de guía clara sobre los pasos inmediatos tras ocurrir el incidente | 2 / 3 | **66.7 %** | Sebastián (confusión inicial) y Diego (desconocimiento de qué datos anotar) |
+| Percepción positiva sobre contar con una app móvil con trazabilidad en tiempo real | 3 / 3 | **100.0 %** | Mario, Sebastián y Diego destacan la rapidez y el seguimiento del estado |
 
-Por otro lado, para el segmento 2, las entrevistas muestran que, aunque la gestión interna de accidentes puede funcionar en algunos casos, existen fallas técnicas y vacíos en la experiencia del trabajador que generan frustración o confusión. Una herramienta como SafeWork representa una oportunidad clara para mejorar la confiabilidad del proceso de reporte frente a fallas en los sistemas empresariales, guiar al trabajador en los pasos a seguir inmediatamente después del accidente y por último brindar trazabilidad y registro histórico, aumentando la seguridad y confianza de los trabajadores en la gestión de sus incidentes.
+**Síntesis cualitativa del Segmento #2:**
+* **Fallas técnicas y falta de estandarización:** Los canales actuales presentan demoras o carecen de un formato guiado en el momento crítico del accidente.
+* **Necesidad de accesibilidad y seguimiento:** Los trabajadores valoran poder registrar un incidente desde su teléfono móvil en pocos pasos y consultar en tiempo real el estado de atención de su caso.
+
+#### Conclusiones consolidadas de ambos segmentos
+El personal SST enfrenta desorganización, extravío de evidencias y sobrecarga operativa al consolidar reportes manuales. Por su parte, los trabajadores operativos experimentan incertidumbre y demoras al no contar con una herramienta móvil inmediata y confiable. SafeWork responde directamente a ambos segmentos mediante una aplicación móvil nativa en Android que estandariza la captura en campo y mantiene trazabilidad transparente de cada caso desde su apertura hasta su cierre.
 
 
 ## 2.3. Needfinding
@@ -1113,7 +1113,7 @@ Se presentan en esta sección los resultados del análisis de la información re
   
 - Falta de trazabilidad en los procesos de gestión de incidentes.
 
-* Requerimientos para una plataforma ideal:  
+* Necesidades para una solución móvil ideal:
 - Un sistema digital centralizado y seguro para registrar los incidentes.
   
 - Formularios estructurados que obliguen a completar todos los campos necesarios.
@@ -1148,12 +1148,12 @@ Se presentan en esta sección los resultados del análisis de la información re
 
 - Dependencia total de las áreas internas de la empresa, lo que genera vulnerabilidad cuando fallan sus sistemas.
 
-* Requerimientos para una plataforma ideal:  
+* Necesidades para una solución móvil ideal:
 - Interfaz simple y rápida que permita registrar un reporte en pocos pasos.
 
 - Guía paso a paso para que el trabajador sepa qué hacer en cada situación.
 
-- Confiabilidad técnica (sin fallas, carga ligera, accesible desde web y móvil).
+- Confiabilidad técnica (sin fallas, carga ligera y disponible directamente desde la aplicación móvil Android).
 
 - Funcionalidad de seguimiento en tiempo real para ver el estado del caso.
 
@@ -1162,6 +1162,8 @@ Se presentan en esta sección los resultados del análisis de la información re
 - Seguridad de datos que brinde confianza en el manejo de la información sensible.
 
 ### 2.3.1. User Personas
+
+A partir de los patrones hallados en las entrevistas y el análisis demográfico, se definieron dos *User Personas* representativos de los perfiles operativos y de supervisión de SafeWork:
 
 **User Persona del Personal encargado de la tramitación de accidentes e incidentes laborales:** 
 ![imgs](assets/Cap-2/CarlaMendez-UserPersona.png)
@@ -1187,7 +1189,11 @@ En esta se presenta el user task matrix, herramienta centrada en los segmentos o
 | Comunicarme con responsables (supervisor, médico laboral, etc.) | Often | High | Sometimes | High |
 | Reportar condiciones inseguras (antes que un accidente ocurra) | Sometimes | High | Often | High |
 
+**Análisis de la matriz de tareas:** Se observa una clara complementariedad operativa entre ambos perfiles. Mientras **José Ramírez (Trabajador)** concentra su alta frecuencia e importancia en el reporte inmediato de incidentes, condiciones inseguras y consulta de alertas sobre el avance de su caso, **Carla Méndez (Personal SST)** prioriza la revisión continua de reportes entrantes, la asignación de responsables, el seguimiento de medidas correctivas y la consolidación de información para auditorías.
+
 ### 2.3.3. User Journey Mapping
+
+Los siguientes mapas de experiencia detallan las fases, puntos de contacto, emociones y oportunidades de mejora de ambos segmentos desde la ocurrencia del incidente hasta su cierre:
 
 **User Journey Mapping Personal encargado de la tramitación de accidentes e incidentes laborales:**  
 ![imgs](assets/Cap-2/JourneyMap1.jpg)
@@ -1196,6 +1202,8 @@ En esta se presenta el user task matrix, herramienta centrada en los segmentos o
 ![imgs](assets/Cap-2/JourneyMap2.jpg)
 
 ### 2.3.4. Empathy Mapping
+
+Los mapas de empatía sintetizan lo que piensan, sienten, ven, dicen y hacen ambos perfiles frente a la gestión de seguridad laboral en su entorno diario:
 
 **Empathy mapping de Personal encargado de la tramitación de accidentes e incidentes laborales:**  
 ![imgs](assets/Cap-2/EmpathyMap1.png)
@@ -1302,7 +1310,28 @@ Cualidad del sistema que permite a los trabajadores conocer en todo momento el e
 ---
 
 ## 2.4. Requirements specification
-### 2.4.1. User Stories
+
+### 2.4.1. To-Be Scenario Mapping
+
+El *To-Be Scenario Mapping* proyecta el flujo operativo futuro de SafeWork para ambos perfiles principales, eliminando los reportes manuales en papel o mensajería informal y reemplazándolos por trazabilidad digital desde la aplicación móvil nativa en Android:
+
+#### Escenario To-Be 1: Reporte In-Situ y Seguimiento por parte del Trabajador (`WORKER`)
+
+| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos) | Feeling (Emociones) | Oportunidades / Solución SafeWork |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Detección y Registro Inmediato** | Abre la app móvil SafeWork en su teléfono Android, selecciona *Reportar incidente*, ingresa título, descripción y captura ubicación GPS o manual. | *"Necesito dejar constancia rápida de este riesgo antes de que alguien salga herido."* | Alerta, pero enfocado y seguro de tener una herramienta directa. | Formulario móvil guiado en pocos pasos con validación de campos obligatorios y captura puntual de coordenadas GPS. |
+| **2. Confirmación y Respaldo** | Envía el formulario y recibe confirmación inmediata del registro en la nube. | *"Ya quedó registrado oficialmente con fecha y ubicación; no se va a perder."* | Tranquilidad y respaldo institucional. | Persistencia inmediata vía API REST segura con aislamiento por empresa (`companyId`) y estado inicial `OPEN`. |
+| **3. Seguimiento y Notificación** | Consulta la lista *Mis reportes* y revisa las notificaciones cuando un responsable SST asume o actualiza el caso. | *"Puedo ver exactamente quién está atendiendo mi reporte y en qué etapa va."* | Confianza y transparencia. | Consulta de detalle en tiempo real (`OPEN` → `ASSIGNED` → `IN_PROGRESS` → `CLOSED`) y bandeja de notificaciones in-app. |
+
+#### Escenario To-Be 2: Recepción, Asignación y Cierre por parte del Personal SST (`EMPLOYER`)
+
+| Fase del Escenario | Doing (Acciones del Usuario) | Thinking (Pensamientos) | Feeling (Emociones) | Oportunidades / Solución SafeWork |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Recepción y Priorización** | Recibe notificación de nuevo incidente, abre el listado de reportes de su organización y revisa el detalle y ubicación. | *"Tengo toda la información estructurada desde el primer minuto sin perseguir papeles."* | Control y claridad operativa. | Listado centralizado de incidentes de la empresa con vista detallada de descripción, reportante y ubicación. |
+| **2. Autoasignación e Inicio de Atención** | Asume la responsabilidad del caso (*Asignarme incidente*) e inicia la intervención en campo (*Iniciar atención*). | *"El trabajador y el equipo ya saben que este caso está bajo mi gestión."* | Responsabilidad y agilidad. | Transición auditada de estados (`OPEN` → `ASSIGNED` → `IN_PROGRESS`) vinculada al usuario autenticado. |
+| **3. Resolución y Cierre Auditado** | Ejecuta las medidas correctivas en planta/obra y marca el incidente como cerrado (*Cerrar incidente*). | *"El ciclo quedó documentado con fecha de cierre y notificación automática al reportante."* | Satisfacción y cumplimiento normativo. | Cierre validado con registro de `completionDate` y notificación automática al trabajador reportante. |
+
+### 2.4.2. User Stories
 
 * EPICS
 
@@ -1326,55 +1355,81 @@ Las Epic definidas para SafeWork están orientadas a cubrir las necesidades prin
 
 * User Stories
 
-| Epic / Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Epic ID) |
+| Epic / Story ID | Título | Descripción | Criterios de Aceptación | User Priority | Relacionado con (Epic ID) |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| **US01** | Navegación Intuitiva en Landing Movilizada | Como visitante, deseo que la landing page sea 100% responsiva con menús táctiles para conocer la app. | **Escenario 01:** Given el usuario entra a la landing desde su smartphone, When abre el menú desplegable, Then ve accesos a “Beneficios”, “Descargar App” y “Contacto”.<br><br>**Escenario 02:** Given el usuario toca un elemento del menú, When interactúa con él, Then el botón muestra retroalimentación visual inmediata. | Medium | EP01 |
+| **US02** | Visualización de Beneficios Móviles | Como visitante, deseo ver cómo la app agiliza el reporte en campo para conocer su valor. | **Escenario 01:** Given el usuario está en la landing, When desliza verticalmente, Then ve íconos y textos sobre captura con cámara, GPS y alertas push. | Medium | EP01 |
+| **US03** | Testimonios en Pantalla Móvil | Como visitante, deseo leer testimonios formateados para pantallas pequeñas para ganar confianza. | **Escenario 01:** Given el usuario revisa la landing, When llega al carrusel de testimonios, Then puede deslizar horizontalmente (*swipe*) entre las opiniones. | Medium | EP01 |
+| **US04** | Registro de Usuario en App | Como usuario nuevo, deseo registrarme desde la app con mis datos corporativos para crear mi cuenta. | **Escenario 01:** Given el usuario abre la app por primera vez, When completa el formulario de registro y acepta términos, Then su cuenta se crea y se inicia su sesión. | High | EP02 |
+| **US05** | Iniciar Sesión con Biometría | Como usuario, deseo iniciar sesión con credenciales o biometría (huella/FaceID) para ingresar rápido. | **Escenario 01:** Given el usuario ya se registró, When ingresa credenciales o usa autenticación biométrica, Then accede a su panel principal. | High | EP02 |
+| **US06** | Selección de Rol en la App | Como usuario nuevo, deseo elegir si soy "Trabajador" o "Personal SST" para ajustar la interfaz. | **Escenario 01:** Given el usuario está registrándose, When selecciona su rol, Then la app adapta las pestañas principales según los permisos del rol. | High | EP02 |
+| **US07** | Recuperación de Contraseña en Móvil | Como usuario, deseo solicitar el restablecimiento de mi clave mediante código/enlace desde la app. | **Escenario 01:** Given el usuario no recuerda su clave, When toca "Olvidé mi contraseña" e ingresa su correo, Then recibe un token/código para cambiarla.<br><br>**Escenario 02:** Given el usuario ingresa el código recibido, When valida e ingresa una nueva contraseña, Then recupera su acceso. | High | EP03 |
+| **US08** | Validación de Contraseña Segura | Como usuario, deseo que la app valide que mi clave cumple requisitos de seguridad al crearla. | **Escenario 01:** Given el usuario escribe una clave débil, When la app la analiza, Then muestra alertas en tiempo real sobre los requisitos faltantes.<br><br>**Escenario 02:** Given la clave cumple con los criterios, When confirma el registro, Then la cuenta se crea exitosamente. | High | EP02 |
+| **US09** | Reporte In-Situ con Cámara y GPS | Como trabajador, deseo tomar fotos y usar mi ubicación GPS para reportar un accidente al instante. | **Escenario 01:** Given el trabajador abre la función de reporte, When toma la foto con la cámara del celular y activa el GPS, Then los datos se adjuntan automáticamente al formulario. | High | EP04 |
+| **US10** | Reporte Rápido de Incidente Menor | Como trabajador, deseo reportar un incidente menor mediante un formulario corto de pocos toques. | **Escenario 01:** Given el trabajador selecciona "Incidente Menor", When completa la descripción rápida y ubicación, Then puede enviar el reporte sin requerir adjuntos obligatorios. | High | EP04 |
+| **US11** | Agregar Referencias de Ubicación Externa | Como trabajador, deseo adjuntar un enlace o coordenada externa si el incidente ocurrió fuera de la ruta habitual. | **Escenario 01:** Given el trabajador llena un reporte, When pega una URL de mapa o selecciona un punto en el mapa, Then la coordenada queda vinculada al caso. | Medium | EP04 |
+| **US12** | Revisión de Reportes para SST | Como personal SST, deseo ver una lista priorizada de reportes en mi smartphone para actuar rápido. | **Escenario 01:** Given el usuario SST abre la app, When accede al listado de casos, Then observa tarjetas visuales ordenadas por nivel de urgencia. | High | EP05 |
+| **US13** | Asignación de Responsables en Móvil | Como personal SST, deseo asignar un caso a un técnico desde la app para delegar su atención. | **Escenario 01:** Given el personal SST revisa un caso, When selecciona "Asignar responsable" y elige un usuario, Then el sistema envía una alerta push al asignado. | High | EP05 |
+| **US14** | Actualización Táctil de Estado | Como personal SST, deseo cambiar el estado de un caso tocando un selector para reflejar avances. | **Escenario 01:** Given el personal SST actualiza un caso, When cambia el estado a "En proceso" o "Resuelto", Then la interfaz refresca el estado en la base de datos local y remota. | High | EP05 |
+| **US15** | Visualización del Estado en Tiempo Real | Como trabajador, deseo consultar el estado de mi reporte dentro de la app para saber su avance. | **Escenario 01:** Given el trabajador abre la pestaña "Mis Reportes", When toca sobre su caso, Then visualiza el estado actual y quién lo tiene a cargo. | High | EP05 |
+| **US16** | Historial Personal de Reportes | Como trabajador, deseo ver un historial de todos mis reportes pasados con filtros simples. | **Escenario 01:** Given el trabajador entra a su perfil, When presiona "Historial de Reportes", Then la app muestra una lista cronológica con badges de estado final. | Medium | EP06 |
+| **US17** | FAQ Interactivo en la App | Como usuario, deseo un menú desplegable de FAQ en la app para resolver dudas comunes. | **Escenario 01:** Given el usuario entra al módulo de ayuda, When navega por las categorías de preguntas, Then puede desplegar y leer las respuestas con un toque. | Low | EP07 |
+| **US18** | Chatbot Integrado en la App | Como usuario, deseo conversar con un asistente virtual dentro de la app para consultas inmediatas. | **Escenario 01:** Given el usuario tiene dudas, When abre la pestaña de chat, Then el bot responde sus consultas con mensajes predeterminados e IA. | Low | EP07 |
+| **US19** | Edición de Perfil desde el Teléfono | Como usuario, deseo editar mi información de contacto directamente en la app. | **Escenario 01:** Given el usuario está en la vista de perfil, When modifica su teléfono o datos y toca "Guardar", Then su información se actualiza.<br><br>**Escenario 02:** Given el usuario vuelve a ingresar al perfil, When carga la pantalla, Then observa los datos modificados. | Medium | EP08 |
+| **US20** | Foto de Perfil desde la Galería/Cámara | Como usuario, deseo subir o tomar una foto desde mi smartphone para mi avatar. | **Escenario 01:** Given el usuario edita su perfil, When otorga permisos de cámara/galería y elige una imagen, Then la foto se procesa y guarda como avatar. | Medium | EP08 |
+| **US21** | Notificaciones Push por Cambio de Estado | Como trabajador, deseo recibir una notificación push en mi teléfono cuando mi caso cambie de estado. | **Escenario 01:** Given el trabajador tiene la app cerrada o en segundo plano, When el área SST actualiza su caso, Then recibe una alerta push instantánea en la barra de su móvil. | High | EP09 |
+| **US22** | Avisos e Indicadores In-App | Como trabajador, deseo ver badges de alerta dentro de la app sobre actualizaciones de mis reportes. | **Escenario 01:** Given el reporte del usuario sigue en revisión, When el usuario abre la app, Then observa una tarjeta/banner indicando la etapa actual.<br><br>**Escenario 02:** Given el reporte fue cerrado, When abre la app, Then observa un aviso de confirmación de cierre. | Medium | EP08 |
+| **US23** | Adjuntar Archivos Móviles (SST) | Como personal SST, deseo adjuntar PDFs o imágenes de inspección usando el gestor de archivos del móvil. | **Escenario 01:** Given el personal SST edita un caso, When presiona "Adjuntar Documento" y selecciona un archivo, Then el archivo se sube y asocia al registro. | Medium | EP10 |
+| **US24** | Captura Instantánea de Evidencias | Como trabajador, deseo tomar y adjuntar múltiples fotos al momento de realizar el reporte. | **Escenario 01:** Given el trabajador está creando un reporte, When presiona el ícono de cámara y captura 2 o más fotos, Then estas se previsualizan y se envían con la alerta. | High | EP10 |
+| **US25** | Notas Internas en la Ficha del Caso | Como personal SST, deseo redactar notas internas en la app para dejar registro del seguimiento. | **Escenario 01:** Given el personal SST inspecciona el lugar, When escribe una nota interna y guarda, Then se almacena con marca de tiempo y nombre del auditor.<br><br>**Escenario 02:** Given otro miembro SST abre el caso, When consulta la sección de notas, Then observa los comentarios en orden cronológico. | Medium | EP09 |
+| **US26** | Línea de Tiempo Visual del Caso | Como trabajador, deseo ver un gráfico de línea de tiempo dentro de la app para entender las etapas transcurridas. | **Escenario 01:** Given el trabajador abre el detalle de su reporte, When revisa la línea de tiempo, Then ve íconos de avance con fechas (Enviado -> En Revisión -> Resuelto).<br><br>**Escenario 02:** Given hay un cambio de etapa, When se actualiza el registro, Then la línea de tiempo marca la nueva fase como completada. | Medium | EP09 |
+| **US27** | Vista Detallada de Incidente Móvil | Como personal SST, deseo ver todos los detalles (mapa, fotos, datos) en una sola vista adaptada a mi smartphone. | **Escenario 01:** Given el personal SST selecciona un reporte de la lista, When abre el detalle, Then ve una pantalla optimizada con galería de fotos, ubicación en mapa y datos del emisor. | High | EP12 |
+| **US28** | Tarjetas de Métricas Rápidas en App | Como administrador/SST, deseo ver tarjetas resumidas de métricas en mi celular para evaluación rápida. | **Escenario 01:** Given el usuario tiene perfil administrador, When entra al Dashboard móvil, Then observa tarjetas resumen (KPIs) e indicadores visuales simples.<br><br>**Escenario 02:** Given el usuario aplica un filtro de fechas, When confirma, Then las tarjetas recalculan los valores en pantalla. | Medium | EP07 |
+| **US29** | Encriptación de Datos Local y Remota | Como administrador, deseo que los reportes guardados en el dispositivo se encripten para proteger la información. | **Escenario 01:** Given la app almacena reportes localmente, When la información se escribe en el almacenamiento del teléfono, Then se guarda encriptada mediante AES. | Medium | EP13 |
+| **US30** | Cambio de Contraseña desde la App | Como usuario, deseo cambiar mi clave desde los ajustes de la app para mantener la cuenta segura. | **Escenario 01:** Given el usuario entra a "Seguridad" en la app, When ingresa su clave actual y la nueva contraseña, Then se valida el cambio.<br><br>**Escenario 02:** Given la clave se actualiza correctamente, When vuelve a abrir la app, Then el inicio de sesión solicita los nuevos accesos. | Medium | EP02 |
+| **US31** | Adaptabilidad en Pantallas Móviles | Como visitante, deseo que la landing page responda de forma fluida a distintos tamaños de smartphone o tablet. | **Escenario 01:** Given el usuario abre la landing desde cualquier modelo móvil, When navega verticalmente, Then el contenido y botones se reescalan sin desbordes. | Medium | EP01 |
+| **US32** | Actualización de Área/Departamento | Como usuario, deseo seleccionar/editar mi área de trabajo dentro del perfil de la app. | **Escenario 01:** Given el usuario está en la configuración de su cuenta, When selecciona su nuevo departamento de un desplegable y guarda, Then la app actualiza sus datos de área.<br><br>**Escenario 02:** Given el usuario revisa su perfil, When abre la vista principal, Then observa el nombre del área actualizada. | Medium | EP08 |
+| **US33** | Cierre de Sesión por Inactividad Móvil | Como usuario, deseo que la app bloquee o cierre mi sesión tras inactividad para evitar accesos no autorizados en mi teléfono. | **Escenario 01:** Given el usuario deja la app abierta sin interactuar por 15 minutos, When intenta realizar una acción, Then la app solicita nuevamente credenciales o biometría.<br><br>**Escenario 02:** Given el usuario autentica su identidad nuevamente, When ingresa, Then es devuelto a la pantalla donde se encontraba. | Medium | EP02 |
+| **US34** | Comprobante de Reporte Generado | Como trabajador, deseo ver un modal/pantalla de confirmación tras enviar un reporte para estar seguro del envío. | **Escenario 01:** Given el trabajador presiona "Enviar Reporte", When la app procesa el envío, Then se despliega una pantalla con el número de ticket generado. | Medium | EP04 |
+| **US35** | Buscador y Filtros Táctiles de Reportes | Como personal SST, deseo un buscador con filtros táctiles en la app para encontrar reportes específicos. | **Escenario 01:** Given el usuario SST abre el listado de casos, When escribe el nombre de un trabajador o tipo de falta en la barra de búsqueda, Then la app filtra y muestra únicamente las coincidencias. | Medium | EP05 |
+| **US36** | Validación de Campos en Registro de Incidente | Como trabajador, deseo que la aplicación valide los campos obligatorios antes de enviar un reporte para asegurar que la información esté completa. | **Escenario 01:** Given el trabajador omite un campo obligatorio (título, descripción o ubicación), When intenta enviar el reporte, Then la aplicación indica los datos pendientes y evita el registro incompleto.<br><br>**Escenario 02:** Given el trabajador completa todos los campos requeridos, When presiona enviar, Then el formulario se procesa con éxito. | High | EP06 |
+| **US37** | Buscador por Palabras Clave en FAQ | Como usuario, deseo buscar temas específicos dentro de la sección de ayuda de la app. | **Escenario 01:** Given el usuario usa el buscador de la FAQ, When escribe "GPS", Then se muestran solo las preguntas relacionadas con la ubicación.<br><br>**Escenario 02:** Given el usuario escribe un término sin coincidencias, When busca, Then la app muestra el mensaje "No se encontraron resultados". | Low | EP07 |
+| **US38** | Notificación Push por Asignación de Caso | Como personal SST/Técnico, deseo recibir una notificación push cuando se me asigna un caso. | **Escenario 01:** Given al usuario se le asigna un caso nuevo, When la acción se registra, Then el teléfono emite una alerta push indicando el nuevo número de caso. | High | EP09 |
+| **US39** | Filtro Rápido por Estado (Pestañas) | Como personal SST, deseo filtrar la lista de reportes mediante pestañas o chips para agilizar la gestión. | **Escenario 01:** Given el personal SST está en la app, When presiona la pestaña "Abiertos", Then solo se muestran las tarjetas de reportes en estado abierto.<br><br>**Escenario 02:** Given el personal SST cambia a la pestaña "Cerrados", When la app refresca, Then la lista cambia inmediatamente a los casos finalizados. | High | EP05 |
+| **US40** | Registro de Auditoría de Acciones Móviles | Como administrador, deseo que cada acción realizada en la app quede registrada en un log seguro para trazabilidad. | **Escenario 01:** Given un usuario aprueba, modifica o crea un reporte desde la app, When se completa la solicitud, Then se envía un evento cifrado al log de auditoría con ID del dispositivo, usuario y hora. | High | EP13 |
+| **US41** | Botones de Acción (CTA) Móviles | Como visitante de la landing page, deseo botones de acción adaptados al toque digital para interactuar fácilmente. | **Escenario 01:** Given el usuario navega la landing en su smartphone, When observa los botones "Descargar App" o "Probar Demo", Then estos se muestran destacados en pantalla.<br><br>**Escenario 02:** Given el usuario hace clic en el CTA de descarga, When interactúa, Then es redirigido a la tienda de aplicaciones o flujo correspondiente.<br><br>**Escenario 03:** Given la resolución móvil varia, When la página carga, Then el tamaño del botón CTA se adapta al ancho de pantalla. | Medium | EP01 |
+| **US42** | Sección FAQ Desplegable en Landing Móvil | Como visitante, deseo ver una sección de FAQ tipo acordeón en la landing para leer información sin saturar la pantalla. | **Escenario 01:** Given el usuario navega la landing, When llega a la sección FAQ, Then observa las preguntas categorizadas.<br><br>**Escenario 02:** Given el usuario toca una pregunta, When se activa el toque, Then la respuesta se despliega hacia abajo sin cambiar de página.<br><br>**Escenario 03:** Given el usuario necesita más detalles, When llega al final de la FAQ, Then observa un botón para contactar al equipo por soporte móvil. | Medium | EP01 |
+| **US43** | Visualización de Planes y Membresías Móviles | Como visitante, deseo comparar planes corporativos mediante tarjetas deslizables en mi smartphone. | **Escenario 01:** Given el usuario busca planes en la landing, When entra a la sección de membresías, Then visualiza las alternativas estructuradas en tarjetas.<br><br>**Escenario 02:** Given el usuario revisa las funciones del plan, When desliza lateralmente, Then puede comparar precios y características.<br><br>**Escenario 03:** Given el usuario escoge un plan, When presiona "Seleccionar Plan", Then se abre el flujo móvil de registro o contacto comercial. | Medium | EP01 |
+
+* Technical Stories
+
+| Story ID | Título | Descripción | Criterios de Aceptación | Priority |
 | :---: | :--- | :--- | :--- | :---: |
-| **US01** | Navegación Intuitiva en Landing Movilizada | Como visitante, deseo que la landing page sea 100% responsiva con menús táctiles para conocer la app. | **Escenario 01:** Given el usuario entra a la landing desde su smartphone, When abre el menú desplegable, Then ve accesos a “Beneficios”, “Descargar App” y “Contacto”.<br><br>**Escenario 02:** Given el usuario toca un elemento del menú, When interactúa con él, Then el botón muestra retroalimentación visual inmediata. | EP01 |
-| **US02** | Visualización de Beneficios Móviles | Como visitante, deseo ver cómo la app agiliza el reporte en campo para conocer su valor. | **Escenario 01:** Given el usuario está en la landing, When desliza verticalmente, Then ve íconos y textos sobre captura con cámara, GPS y alertas push. | EP01 |
-| **US03** | Testimonios en Pantalla Móvil | Como visitante, deseo leer testimonios formateados para pantallas pequeñas para ganar confianza. | **Escenario 01:** Given el usuario revisa la landing, When llega al carrusel de testimonios, Then puede deslizar horizontalmente (*swipe*) entre las opiniones. | EP01 |
-| **US04** | Registro de Usuario en App | Como usuario nuevo, deseo registrarme desde la app con mis datos corporativos para crear mi cuenta. | **Escenario 01:** Given el usuario abre la app por primera vez, When completa el formulario de registro y acepta términos, Then su cuenta se crea y se inicia su sesión. | EP02 |
-| **US05** | Iniciar Sesión con Biometría | Como usuario, deseo iniciar sesión con credenciales o biometría (huella/FaceID) para ingresar rápido. | **Escenario 01:** Given el usuario ya se registró, When ingresa credenciales o usa autenticación biométrica, Then accede a su panel principal. | EP02 |
-| **US06** | Selección de Rol en la App | Como usuario nuevo, deseo elegir si soy "Trabajador" o "Personal SST" para ajustar la interfaz. | **Escenario 01:** Given el usuario está registrándose, When selecciona su rol, Then la app adapta las pestañas principales según los permisos del rol. | EP02 |
-| **US07** | Recuperación de Contraseña en Móvil | Como usuario, deseo solicitar el restablecimiento de mi clave mediante código/enlace desde la app. | **Escenario 01:** Given el usuario no recuerda su clave, When toca "Olvidé mi contraseña" e ingresa su correo, Then recibe un token/código para cambiarla.<br><br>**Escenario 02:** Given el usuario ingresa el código recibido, When valida e ingresa una nueva contraseña, Then recupera su acceso. | EP03 |
-| **US08** | Validación de Contraseña Segura | Como usuario, deseo que la app valide que mi clave cumple requisitos de seguridad al crearla. | **Escenario 01:** Given el usuario escribe una clave débil, When la app la analiza, Then muestra alertas en tiempo real sobre los requisitos faltantes.<br><br>**Escenario 02:** Given la clave cumple con los criterios, When confirma el registro, Then la cuenta se crea exitosamente. | EP02 |
-| **US09** | Reporte In-Situ con Cámara y GPS | Como trabajador, deseo tomar fotos y usar mi ubicación GPS para reportar un accidente al instante. | **Escenario 01:** Given el trabajador abre la función de reporte, When toma la foto con la cámara del celular y activa el GPS, Then los datos se adjuntan automáticamente al formulario. | EP04 |
-| **US10** | Reporte Rápido de Incidente Menor | Como trabajador, deseo reportar un incidente menor mediante un formulario corto de pocos toques. | **Escenario 01:** Given el trabajador selecciona "Incidente Menor", When completa la descripción rápida y ubicación, Then puede enviar el reporte sin requerir adjuntos obligatorios. | EP04 |
-| **US11** | Agregar Referencias de Ubicación Externa | Como trabajador, deseo adjuntar un enlace o coordenada externa si el incidente ocurrió fuera de la ruta habitual. | **Escenario 01:** Given el trabajador llena un reporte, When pega una URL de mapa o selecciona un punto en el mapa, Then la coordenada queda vinculada al caso. | EP04 |
-| **US12** | Revisión de Reportes para SST | Como personal SST, deseo ver una lista priorizada de reportes en mi smartphone para actuar rápido. | **Escenario 01:** Given el usuario SST abre la app, When accede al listado de casos, Then observa tarjetas visuales ordenadas por nivel de urgencia. | EP05 |
-| **US13** | Asignación de Responsables en Móvil | Como personal SST, deseo asignar un caso a un técnico desde la app para delegar su atención. | **Escenario 01:** Given el personal SST revisa un caso, When selecciona "Asignar responsable" y elige un usuario, Then el sistema envía una alerta push al asignado. | EP05 |
-| **US14** | Actualización Táctil de Estado | Como personal SST, deseo cambiar el estado de un caso tocando un selector para reflejar avances. | **Escenario 01:** Given el personal SST actualiza un caso, When cambia el estado a "En proceso" o "Resuelto", Then la interfaz refresca el estado en la base de datos local y remota. | EP05 |
-| **US15** | Visualización del Estado en Tiempo Real | Como trabajador, deseo consultar el estado de mi reporte dentro de la app para saber su avance. | **Escenario 01:** Given el trabajador abre la pestaña "Mis Reportes", When toca sobre su caso, Then visualiza el estado actual y quién lo tiene a cargo. | EP05 |
-| **US16** | Historial Personal de Reportes | Como trabajador, deseo ver un historial de todos mis reportes pasados con filtros simples. | **Escenario 01:** Given el trabajador entra a su perfil, When presiona "Historial de Reportes", Then la app muestra una lista cronológica con badges de estado final. | EP06 |
-| **US17** | FAQ Interactivo en la App | Como usuario, deseo un menú desplegable de FAQ en la app para resolver dudas comunes. | **Escenario 01:** Given el usuario entra al módulo de ayuda, When navega por las categorías de preguntas, Then puede desplegar y leer las respuestas con un toque. | EP07 |
-| **US18** | Chatbot Integrado en la App | Como usuario, deseo conversar con un asistente virtual dentro de la app para consultas inmediatas. | **Escenario 01:** Given el usuario tiene dudas, When abre la pestaña de chat, Then el bot responde sus consultas con mensajes predeterminados e IA. | EP07 |
-| **US19** | Edición de Perfil desde el Teléfono | Como usuario, deseo editar mi información de contacto directamente en la app. | **Escenario 01:** Given el usuario está en la vista de perfil, When modifica su teléfono o datos y toca "Guardar", Then su información se actualiza.<br><br>**Escenario 02:** Given el usuario vuelve a ingresar al perfil, When carga la pantalla, Then observa los datos modificados. | EP08 |
-| **US20** | Foto de Perfil desde la Galería/Cámara | Como usuario, deseo subir o tomar una foto desde mi smartphone para mi avatar. | **Escenario 01:** Given el usuario edita su perfil, When otorga permisos de cámara/galería y elige una imagen, Then la foto se procesa y guarda como avatar. | EP08 |
-| **US21** | Notificaciones Push por Cambio de Estado | Como trabajador, deseo recibir una notificación push en mi teléfono cuando mi caso cambie de estado. | **Escenario 01:** Given el trabajador tiene la app cerrada o en segundo plano, When el área SST actualiza su caso, Then recibe una alerta push instantánea en la barra de su móvil. | EP09 |
-| **US22** | Avisos e Indicadores In-App | Como trabajador, deseo ver badges de alerta dentro de la app sobre actualizaciones de mis reportes. | **Escenario 01:** Given el reporte del usuario sigue en revisión, When el usuario abre la app, Then observa una tarjeta/banner indicando la etapa actual.<br><br>**Escenario 02:** Given el reporte fue cerrado, When abre la app, Then observa un aviso de confirmación de cierre. | EP08 |
-| **US23** | Adjuntar Archivos Móviles (SST) | Como personal SST, deseo adjuntar PDFs o imágenes de inspección usando el gestor de archivos del móvil. | **Escenario 01:** Given el personal SST edita un caso, When presiona "Adjuntar Documento" y selecciona un archivo, Then el archivo se sube y asocia al registro. | EP10 |
-| **US24** | Captura Instantánea de Evidencias | Como trabajador, deseo tomar y adjuntar múltiples fotos al momento de realizar el reporte. | **Escenario 01:** Given el trabajador está creando un reporte, When presiona el ícono de cámara y captura 2 o más fotos, Then estas se previsualizan y se envían con la alerta. | EP10 |
-| **US25** | Notas Internas en la Ficha del Caso | Como personal SST, deseo redactar notas internas en la app para dejar registro del seguimiento. | **Escenario 01:** Given el personal SST inspecciona el lugar, When escribe una nota interna y guarda, Then se almacena con marca de tiempo y nombre del auditor.<br><br>**Escenario 02:** Given otro miembro SST abre el caso, When consulta la sección de notas, Then observa los comentarios en orden cronológico. | EP09 |
-| **US26** | Línea de Tiempo Visual del Caso | Como trabajador, deseo ver un gráfico de línea de tiempo dentro de la app para entender las etapas transcurridas. | **Escenario 01:** Given el trabajador abre el detalle de su reporte, When revisa la línea de tiempo, Then ve íconos de avance con fechas (Enviado -> En Revisión -> Resuelto).<br><br>**Escenario 02:** Given hay un cambio de etapa, When se actualiza el registro, Then la línea de tiempo marca la nueva fase como completada. | EP09 |
-| **US27** | Vista Detallada de Incidente Móvil | Como personal SST, deseo ver todos los detalles (mapa, fotos, datos) en una sola vista adaptada a mi smartphone. | **Escenario 01:** Given el personal SST selecciona un reporte de la lista, When abre el detalle, Then ve una pantalla optimizada con galería de fotos, ubicación en mapa y datos del emisor. | EP12 |
-| **US28** | Tarjetas de Métricas Rápidas en App | Como administrador/SST, deseo ver tarjetas resumidas de métricas en mi celular para evaluación rápida. | **Escenario 01:** Given el usuario tiene perfil administrador, When entra al Dashboard móvil, Then observa tarjetas resumen (KPIs) e indicadores visuales simples.<br><br>**Escenario 02:** Given el usuario aplica un filtro de fechas, When confirma, Then las tarjetas recalculan los valores en pantalla. | EP07 |
-| **US29** | Encriptación de Datos Local y Remota | Como administrador, deseo que los reportes guardados en el dispositivo se encripten para proteger la información. | **Escenario 01:** Given la app almacena reportes localmente, When la información se escribe en el almacenamiento del teléfono, Then se guarda encriptada mediante AES. | EP13 |
-| **US30** | Cambio de Contraseña desde la App | Como usuario, deseo cambiar mi clave desde los ajustes de la app para mantener la cuenta segura. | **Escenario 01:** Given el usuario entra a "Seguridad" en la app, When ingresa su clave actual y la nueva contraseña, Then se valida el cambio.<br><br>**Escenario 02:** Given la clave se actualiza correctamente, When vuelve a abrir la app, Then el inicio de sesión solicita los nuevos accesos. | EP02 |
-| **US31** | Adaptabilidad en Pantallas Móviles | Como visitante, deseo que la landing page responda de forma fluida a distintos tamaños de smartphone o tablet. | **Escenario 01:** Given el usuario abre la landing desde cualquier modelo móvil, When navega verticalmente, Then el contenido y botones se reescalan sin desbordes. | EP01 |
-| **US32** | Actualización de Área/Departamento | Como usuario, deseo seleccionar/editar mi área de trabajo dentro del perfil de la app. | **Escenario 01:** Given el usuario está en la configuración de su cuenta, When selecciona su nuevo departamento de un desplegable y guarda, Then la app actualiza sus datos de área.<br><br>**Escenario 02:** Given el usuario revisa su perfil, When abre la vista principal, Then observa el nombre del área actualizada. | EP08 |
-| **US33** | Cierre de Sesión por Inactividad Móvil | Como usuario, deseo que la app bloquee o cierre mi sesión tras inactividad para evitar accesos no autorizados en mi teléfono. | **Escenario 01:** Given el usuario deja la app abierta sin interactuar por 15 minutos, When intenta realizar una acción, Then la app solicita nuevamente credenciales o biometría.<br><br>**Escenario 02:** Given el usuario autentica su identidad nuevamente, When ingresa, Then es devuelto a la pantalla donde se encontraba. | EP02 |
-| **US34** | Comprobante de Reporte Generado | Como trabajador, deseo ver un modal/pantalla de confirmación tras enviar un reporte para estar seguro del envío. | **Escenario 01:** Given el trabajador presiona "Enviar Reporte", When la app procesa el envío, Then se despliega una pantalla con el número de ticket generado. | EP04 |
-| **US35** | Buscador y Filtros Táctiles de Reportes | Como personal SST, deseo un buscador con filtros táctiles en la app para encontrar reportes específicos. | **Escenario 01:** Given el usuario SST abre el listado de casos, When escribe el nombre de un trabajador o tipo de falta en la barra de búsqueda, Then la app filtra y muestra únicamente las coincidencias. | EP05 |
-| **US36** | Validación de Campos en Registro de Incidente | Como trabajador, deseo que la app me señale qué campos faltan llenar antes de enviar un reporte. | **Escenario 01:** Given el trabajador olvida colocar la descripción obligatoria, When intenta enviar, Then la app resalta el campo vacío en rojo y bloquea el envío.<br><br>**Escenario 02:** Given el trabajador completa todos los campos requeridos, When presiona enviar, Then el formulario se procesa con éxito. | EP06 |
-| **US37** | Buscador por Palabras Clave en FAQ | Como usuario, deseo buscar temas específicos dentro de la sección de ayuda de la app. | **Escenario 01:** Given el usuario usa el buscador de la FAQ, When escribe "GPS", Then se muestran solo las preguntas relacionadas con la ubicación.<br><br>**Escenario 02:** Given el usuario escribe un término sin coincidencias, When busca, Then la app muestra el mensaje "No se encontraron resultados". | EP07 |
-| **US38** | Notificación Push por Asignación de Caso | Como personal SST/Técnico, deseo recibir una notificación push cuando se me asigna un caso. | **Escenario 01:** Given al usuario se le asigna un caso nuevo, When la acción se registra, Then el teléfono emite una alerta push indicando el nuevo número de caso. | EP09 |
-| **US39** | Filtro Rápido por Estado (Pestañas) | Como personal SST, deseo filtrar la lista de reportes mediante pestañas o chips para agilizar la gestión. | **Escenario 01:** Given el personal SST está en la app, When presiona la pestaña "Abiertos", Then solo se muestran las tarjetas de reportes en estado abierto.<br><br>**Escenario 02:** Given el personal SST cambia a la pestaña "Cerrados", When la app refresca, Then la lista cambia inmediatamente a los casos finalizados. | EP05 |
-| **US40** | Registro de Auditoría de Acciones Móviles | Como administrador, deseo que cada acción realizada en la app quede registrada en un log seguro para trazabilidad. | **Escenario 01:** Given un usuario aprueba, modifica o crea un reporte desde la app, When se completa la solicitud, Then se envía un evento cifrado al log de auditoría con ID del dispositivo, usuario y hora. | EP13 |
-| **US41** | Botones de Acción (CTA) Móviles | Como visitante de la landing page, deseo botones de acción adaptados al toque digital para interactuar fácilmente. | **Escenario 01:** Given el usuario navega la landing en su smartphone, When observa los botones "Descargar App" o "Probar Demo", Then estos se muestran destacados en pantalla.<br><br>**Escenario 02:** Given el usuario hace clic en el CTA de descarga, When interactúa, Then es redirigido a la tienda de aplicaciones o flujo correspondiente.<br><br>**Escenario 03:** Given la resolución móvil varia, When la página carga, Then el tamaño del botón CTA se adapta al ancho de pantalla. | EP01 |
-| **US42** | Sección FAQ Desplegable en Landing Móvil | Como visitante, deseo ver una sección de FAQ tipo acordeón en la landing para leer información sin saturar la pantalla. | **Escenario 01:** Given el usuario navega la landing, When llega a la sección FAQ, Then observa las preguntas categorizadas.<br><br>**Escenario 02:** Given el usuario toca una pregunta, When se activa el toque, Then la respuesta se despliega hacia abajo sin cambiar de página.<br><br>**Escenario 03:** Given el usuario necesita más detalles, When llega al final de la FAQ, Then observa un botón para contactar al equipo por soporte móvil. | EP01 |
-| **US43** | Visualización de Planes y Membresías Móviles | Como visitante, deseo comparar planes corporativos mediante tarjetas deslizables en mi smartphone. | **Escenario 01:** Given el usuario busca planes en la landing, When entra a la sección de membresías, Then visualiza las alternativas estructuradas en tarjetas.<br><br>**Escenario 02:** Given el usuario revisa las funciones del plan, When desliza lateralmente, Then puede comparar precios y características.<br><br>**Escenario 03:** Given el usuario escoge un plan, When presiona "Seleccionar Plan", Then se abre el flujo móvil de registro o contacto comercial. | EP01 |
+| **TS01** | Arquitectura Modular y Capas DDD en Android | Como desarrollador, deseo estructurar la aplicación móvil en módulos `business` (Domain/Application) y `app` (Presentation/Infrastructure) para desacoplar la lógica de negocio de Android y Jetpack Compose. | **Escenario 01:** Given el módulo `business` compilado en Kotlin/JVM, When se ejecutan las pruebas unitarias, Then no existen dependencias hacia clases de `android.*` ni de transporte HTTP. | High |
+| **TS02** | Autenticación JWT, Sesiones Revocables y Almacenamiento Cifrado | Como desarrollador, deseo implementar sesiones persistidas con JWT firmado en el backend y almacenamiento cifrado con AES-GCM / Android Keystore en el cliente móvil para proteger la identidad y el aislamiento multi-empresa. | **Escenario 01:** Given un token JWT válido almacenado en `EncryptedSessionStore`, When el servidor revoca la sesión o responde `401 Unauthorized`, Then la app invalida la sesión local y redirige al inicio de sesión. | High |
+| **TS03** | API RESTful de Incidentes, Asignaciones y Notificaciones | Como desarrollador, deseo implementar los endpoints REST en Spring Boot con validación de DTOs, aislamiento por `companyId`, control de roles (`WORKER`/`EMPLOYER`) y documentación OpenAPI/Swagger para soportar el flujo completo de incidentes. | **Escenario 01:** Given una petición autenticada contra `/api/v1/incidents` o `/api/v1/assignments`, When cumple las reglas de rol y empresa, Then persiste en MySQL y retorna el código HTTP y esquema JSON definidos en el contrato. | High |
+| **TS04** | Despliegue Continuo en Nube (Backend en Render y Landing Page HTTPS) | Como desarrollador, deseo configurar el despliegue público del backend Spring Boot en Render conectado a MySQL y publicar la Landing Page responsiva vía HTTPS para garantizar disponibilidad en validación. | **Escenario 01:** Given los servicios desplegados en producción, When se consulta `/swagger-ui/index.html` y la URL de la landing, Then ambos responden correctamente bajo HTTPS. | High |
+| **TS05** | Soporte de Internacionalización (`i18n`) y Accesibilidad (`a11y`) | Como desarrollador, deseo externalizar las cadenas de texto en inglés (`en_US`) y español (`es_419`) e incorporar atributos semánticos de accesibilidad en la app Android y la Landing Page. | **Escenario 01:** Given el cambio de idioma del dispositivo o selector de idioma, When se renderizan las vistas principales, Then los textos, etiquetas y descripciones de accesibilidad se adaptan sin truncamientos. | Medium |
 
-### 2.4.2. Impact Mapping
+* Spike Stories
 
-Se realizaron los siguientes cuadros en la herramienta Canva Whiteboard, el link original puede ser observado aquí: 
+| Spike ID | Título | Descripción | Entregable / Criterio de Resolución | Priority |
+| :---: | :--- | :--- | :--- | :---: |
+| **SP01** | Investigación de Captura Puntual de Ubicación con Android `LocationManager` | Como desarrollador, deseo evaluar la API nativa `LocationManager` y el manejo de permisos en tiempo de ejecución (`ACCESS_FINE_LOCATION` / `ACCESS_COARSE_LOCATION`) sin dependencias propietarias de Google Play Services para garantizar compatibilidad en dispositivos Android. | **Criterio:** Prototipo técnico validado en dispositivo físico con manejo de permiso concedido, GPS desactivado y respaldo de entrada textual manual. | High |
+| **SP02** | Investigación de Cifrado Local con Jetpack Security (`EncryptedSharedPreferences` / Keystore) | Como desarrollador, deseo analizar las mejores prácticas de cifrado simétrico AES-256 GCM respaldado por Android Keystore para almacenar de forma segura el token de sesión JWT vinculado al entorno de API. | **Criterio:** Implementación de `EncryptedSessionStore` verificada mediante pruebas automatizadas y reinicio de proceso en dispositivo físico. | High |
+
+### 2.4.3. Impact Mapping
+
+### 2.4.4. Impact Mapping
+
+El *Impact Mapping* alinea los objetivos de negocio de SafeWork con los actores clave, los impactos esperados en su comportamiento y los entregables funcionales de la solución. Se elaboraron los mapas en Canva Whiteboard (**[Ver Impact Mapping en Canva Whiteboard](https://www.canva.com/)**):
+
+* **Objetivo (Goal):** Reducir en al menos un 40 % el tiempo de registro y atención de incidentes laborales mediante trazabilidad digital móvil en empresas industriales, logísticas y de construcción.
+* **Actores (Actors):** Trabajadores operativos (`WORKER`), Personal de Seguridad y Salud en el Trabajo / Empleadores (`EMPLOYER`) y Administradores de organización (`ADMIN`).
+* **Impactos (Impacts):**
+  * *En Trabajadores:* Reportar incidentes y condiciones inseguras en menos de 2 minutos desde el lugar del evento y dar seguimiento transparente al estado de su caso.
+  * *En Personal SST:* Recibir alertas inmediatas, asumir responsabilidad sobre casos abiertos y documentar su avance hasta el cierre sin pérdida de evidencia.
+* **Entregables (Deliverables):** Aplicación móvil nativa en Android (autenticación segura, reporte con ubicación, consulta de estados, autoasignación, cierre y notificaciones) y Landing Page informativa responsiva.
 
 **Impact Map Segmento 1:** **Personal encargado de la tramitación de accidentes e incidentes laborales**  
 ![imgs](assets/Cap-2/ImpactMapSeg1.png)
@@ -1382,633 +1437,381 @@ Se realizaron los siguientes cuadros en la herramienta Canva Whiteboard, el link
 **Impact Map Segmento 2:** **Trabajadores afectados por accidentes o incidentes laborales**  
 ![imgs](assets/Cap-2/ImpactMapSeg2.png)
 
-### 2.4.3. Product Backlog
+### 2.4.5. Product Backlog
 
-Se utilizó la escala Fibonacci para la estimación de los Story Points. En total se tuvieron **93** Story Points.
+Se utilizó la escala Fibonacci (1, 2, 3, 5, 8) para la estimación de esfuerzo de las historias de usuario, historias técnicas y spikes priorizados en el tablero de gestión del equipo (**[Ver tablero del Product Backlog en Trello](https://trello.com/)** — *insertar enlace público y captura del tablero*). En total, el Product Backlog consolidado suma **155 Story Points** distribuidos en tres sprints incrementales:
 
-| \#Orden | Epic / Story ID | Título | Descripción | Story Points (1/2/3/5/8) |
-| :---: | :---: | ----- | ----- | :---: |
-| 4 | US04 | Registro de Usuario | Como usuario nuevo, deseo registrarme con correo y usuario para crear una cuenta en SafeWork. | 5 |
-| 5 | US05 | Inicio de Sesión Seguro | Como usuario, deseo iniciar sesión con mis credenciales para acceder a mis funcionalidades. | 5 |
-| 6 | US06 | Roles Diferenciados | Como usuario, deseo seleccionar mi rol (trabajador o personal SST) para personalizar la experiencia. | 5 |
-| 9 | US09 | Reportar Accidente | Como trabajador, deseo registrar un accidente laboral con fotos y detalles para notificar de inmediato a la empresa. | 8 |
-| 10 | US10 | Reportar Incidente | Como trabajador, deseo reportar un incidente menor para que quede registrado y pueda prevenir futuros accidentes. | 5 |
-| 11 | US11 | Inclusión de Referencias Externas | Como trabajador, deseo incluir un enlace de referencia en mi reporte para brindar mayor contexto o la ubicación exacta del incidente mediante un mapa externo. | 5 |
-| 12 | US12 | Revisión de Reportes | Como personal SST, deseo revisar todos los reportes enviados para priorizar los más urgentes. | 5 |
-| 13 | US13 | Asignación de Responsables | Como personal SST, deseo asignar responsables a cada caso para garantizar el seguimiento. | 5 |
-| 14 | US14 | Actualización de Estado | Como personal SST, deseo cambiar el estado de un reporte (pendiente, en proceso, cerrado) para llevar control de avances. | 3 |
-| 15 | US15 | Visualizar Estado del Reporte | Como trabajador, deseo ver en qué estado está mi reporte para mantenerme informado. | 3 |
-| 16 | US16 | Historial de Reportes | Como trabajador, deseo consultar mis reportes anteriores para tener un registro personal. | 3 |
-| 21 | US21 | Notificaciones en Tiempo Real | Como usuario, deseo recibir notificaciones push cuando mi reporte cambie de estado. | 8 |
-| 23 | US23 | Adjuntar Documentos | Como personal SST, deseo adjuntar documentos técnicos al reporte para que quede registrado todo el proceso. | 5 |
-| 24 | US24 | Adjuntar Evidencias | Como trabajador, deseo adjuntar fotos al momento de reportar un accidente para mostrar lo ocurrido. | 5 |
-| 25 | US25 | Notas internas en el caso | Como personal de SST, deseo añadir notas internas a los casos para poder documentar hallazgos o comentarios relevantes sin necesidad de un chat. | 5 |
-| 27 | US27 | Visualizar Detalles del reporte | Como personal SST, deseo ver detalles sobre los reportes enviados. | 3 |
-| 28 | US28 | Visualización de reportes en pantalla | Como administrador, deseo visualizar los reportes directamente en pantalla en lugar de exportarlos, para tomar decisiones rápidas. | 5 |
-| 32 | US32 | Actualización de área/departamento en perfil | Como usuario, deseo actualizar el área o departamento al que pertenezco para que la información de mi perfil refleje correctamente mi puesto en la organización. | 2 |
-| 36 | US36 | Validación de campos obligatorios en registro | Como usuario, deseo que el sistema me obligue a completar los campos requeridos (nombre, fecha, lugar, etc.) para asegurar que la información esté completa realizar un reporte | 3 |
-| 39 | US39 | Filtro por estado de casos | Como personal de SST, deseo filtrar los casos por estado (abierto, en proceso, cerrado) para gestionar mejor la carga de trabajo. | 3 |
-| 40 | US40 | Registro de Auditoría | Como administrador, deseo tener un historial de todas las acciones en la plataforma para auditorías. | 5 |
+| #Orden | Story ID | Título | Descripción | Story Points | Sprint |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| 1 | **US01** | Navegación Intuitiva en Landing Movilizada | Como visitante, deseo que la landing page sea 100 % responsiva con menús táctiles para conocer la app. | 3 | Sprint 1 |
+| 2 | **US02** | Visualización de Beneficios Móviles | Como visitante, deseo ver cómo la app agiliza el reporte en campo para conocer su valor. | 2 | Sprint 1 |
+| 3 | **US31** | Adaptabilidad en Pantallas Móviles (Landing) | Como visitante, deseo que la landing page responda de forma fluida a distintos tamaños de smartphone o tablet. | 3 | Sprint 1 |
+| 4 | **US41** | Botones de Acción (CTA) Móviles | Como visitante de la landing page, deseo botones de acción adaptados al toque digital para interactuar fácilmente. | 2 | Sprint 1 |
+| 5 | **TS01** | Arquitectura Modular y Capas DDD en Android | Como desarrollador, deseo estructurar la app móvil en módulos `business` y `app` desacoplados. | 5 | Sprint 1 |
+| 6 | **SP02** | Investigación de Cifrado Local con Keystore | Como desarrollador, deseo validar el almacenamiento seguro AES-GCM para tokens JWT en Android. | 3 | Sprint 1 |
+| 7 | **TS02** | Autenticación JWT y Sesiones Revocables | Como desarrollador, deseo implementar sesiones persistidas con JWT firmado y cifrado local en Android. | 8 | Sprint 1 |
+| 8 | **US04** | Registro de Usuario en App | Como usuario nuevo, deseo registrarme desde la app mediante invitación corporativa para crear mi cuenta. | 5 | Sprint 1 |
+| 9 | **US05** | Iniciar Sesión Seguro | Como usuario, deseo iniciar sesión con mis credenciales para acceder a mi panel según mi rol. | 5 | Sprint 1 |
+| 10 | **US06** | Selección y Gestión de Rol | Como usuario, deseo que la aplicación adapte sus vistas y permisos según mi rol (`WORKER` o `EMPLOYER`). | 5 | Sprint 1 |
+| 11 | **US08** | Validación de Contraseña Segura | Como usuario, deseo que la app valide que mi clave cumple requisitos de seguridad al registrarme. | 3 | Sprint 1 |
+| 12 | **US19** | Edición de Perfil desde el Teléfono | Como usuario, deseo consultar y editar mis datos de contacto directamente en la app. | 3 | Sprint 1 |
+| 13 | **SP01** | Investigación de Ubicación con `LocationManager` | Como desarrollador, deseo validar la captura puntual de coordenadas GPS y permisos en Android. | 3 | Sprint 1 |
+| 14 | **TS03** | API RESTful de Incidentes y Asignaciones | Como desarrollador, deseo implementar los endpoints REST en Spring Boot con aislamiento por empresa y OpenAPI. | 8 | Sprint 1 |
+| 15 | **US09** | Reporte In-Situ con Ubicación GPS o Manual | Como trabajador, deseo registrar incidentes desde mi smartphone usando ubicación GPS o textual manual. | 8 | Sprint 1 |
+| 16 | **US10** | Reporte Rápido de Incidente Menor | Como trabajador, deseo reportar un incidente mediante un formulario corto y guiado de pocos toques. | 5 | Sprint 1 |
+| 17 | **US36** | Validación de Campos en Registro de Incidente | Como trabajador, deseo que la app valide los campos obligatorios antes de enviar un reporte. | 3 | Sprint 1 |
+| 18 | **US15** | Visualización del Estado en Tiempo Real | Como trabajador, deseo consultar el estado de mis reportes dentro de la app para conocer su avance. | 3 | Sprint 1 |
+| 19 | **US27** | Vista Detallada de Incidente Móvil | Como personal SST o trabajador, deseo ver todos los detalles del incidente en una vista optimizada para móvil. | 3 | Sprint 1 |
+| 20 | **US12** | Revisión de Reportes para SST | Como personal SST, deseo ver la lista de reportes de mi organización en mi smartphone para actuar rápido. | 5 | Sprint 2 |
+| 21 | **US13** | Asignación de Responsables en Móvil | Como personal SST, deseo autoasignarme un caso abierto desde la app para asumir su atención. | 5 | Sprint 2 |
+| 22 | **US14** | Actualización Táctil de Estado | Como personal SST, deseo iniciar y cerrar un incidente (`ASSIGNED` → `IN_PROGRESS` → `CLOSED`) desde la app. | 5 | Sprint 2 |
+| 23 | **US21** | Notificaciones por Cambio de Estado | Como usuario, deseo recibir notificaciones in-app cuando se registre o actualice el estado de un caso. | 5 | Sprint 2 |
+| 24 | **US38** | Notificación por Asignación de Caso | Como personal SST, deseo visualizar alertas sobre asignaciones y actualizaciones de incidentes. | 3 | Sprint 2 |
+| 25 | **US03** | Testimonios en Pantalla Móvil (Landing) | Como visitante, deseo leer testimonios formateados para pantallas pequeñas para ganar confianza. | 2 | Sprint 2 |
+| 26 | **US42** | Sección FAQ Desplegable en Landing | Como visitante, deseo consultar preguntas frecuentes en formato acordeón en la landing page. | 3 | Sprint 2 |
+| 27 | **US43** | Visualización de Planes en Landing | Como visitante, deseo comparar planes corporativos en la landing page. | 3 | Sprint 2 |
+| 28 | **TS04** | Despliegue Continuo en Nube (Render y Landing) | Como desarrollador, deseo desplegar el backend en Render con MySQL y la Landing Page vía HTTPS. | 5 | Sprint 2 |
+| 29 | **TS05** | Internacionalización (`i18n`) y Accesibilidad (`a11y`) | Como desarrollador, deseo soportar `en_US` y `es_419` junto con etiquetas de accesibilidad en app y landing. | 5 | Sprint 2 |
+| 30 | **US16** | Historial Personal de Reportes | Como trabajador, deseo consultar el historial cronológico de mis reportes con filtros por estado. | 3 | Sprint 3 |
+| 31 | **US35** | Buscador y Filtros Táctiles de Reportes | Como personal SST, deseo buscar y filtrar reportes por palabras clave o estado en la app. | 5 | Sprint 3 |
+| 32 | **US39** | Filtro Rápido por Estado (Pestañas) | Como personal SST, deseo filtrar la lista de reportes mediante pestañas (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`). | 3 | Sprint 3 |
+| 33 | **US24** | Captura y Adjunto Multimedia en Nube | Como trabajador, deseo adjuntar evidencia fotográfica directamente desde la cámara del dispositivo. | 8 | Sprint 3 |
+| 34 | **US23** | Adjuntar Documentos Técnicos (SST) | Como personal SST, deseo adjuntar informes PDF o evidencias documentales al cierre del caso. | 5 | Sprint 3 |
+| 35 | **US28** | Tarjetas de Métricas Rápidas en App | Como personal SST o administrador, deseo visualizar indicadores resumen (KPIs) de incidentes en pantalla. | 5 | Sprint 3 |
+| 36 | **US40** | Registro de Auditoría de Acciones | Como administrador, deseo consultar el historial auditado de acciones críticas realizadas en la plataforma. | 5 | Sprint 3 |
+
+*(Nota: Las historias complementarias de biometría `US07`, chatbot `US18`, cambio de contraseña in-app `US30` y modo offline con sincronización diferida `US29` quedan planificadas en el Product Backlog como evolución futura posterior al MVP).*
 
 
 ## 2.5. Strategic-Level Domain-Driven Design
-### 2.5.1. EventStorming
+
+##### 2.5.1. EventStorming
 
 Proceso del Design-Level EventStorming:
+* Partimos del Big Picture Event Storming como base exploratoria del dominio de seguridad y salud ocupacional.
+* Ordenamos de manera cronológica los eventos de dominio, tomando en cuenta el *happy path* operativo.
+* Se colocaron dudas y posibles riesgos/extensiones a futuro sobre el dominio en algunas partes del flujo.
 
-Partimos del Big Picture Event Storming, como base
+###### 2.5.1.1. Candidate Context Discovery
 
-<img width="888" height="969" alt="Captura de pantalla 2025-09-19 193005" src="https://github.com/user-attachments/assets/3a9c223e-5a86-42f6-a656-62edb6014dc7" />
+* Se buscaron eventos importantes que indiquen un cambio de estado o de responsabilidad en el contexto.
+* Se añadieron comandos que desencadenan eventos junto con sus actores principales (`Worker` y `Employer` / `Supervisor`).
+* El equipo añadió *policies* o reglas de negocio que automatizan la ejecución de eventos de dominio.
+* Se añadieron *read models* (vistas de datos) que asisten al usuario en la toma de decisiones y ejecución de comandos.
 
-Ordenamos de manera cronologíca los eventos de dominio, tuvimos en cuenta el 'happy path'.
+<img width="1238" height="869" alt="Candidate Context Discovery - EventStorming" src="https://github.com/user-attachments/assets/c4346d99-f430-426b-b6ba-c910b5e13c23" />
 
-<img width="1665" height="837" alt="Captura de pantalla 2025-09-19 194846" src="https://github.com/user-attachments/assets/653c0ba7-fb66-417c-900d-828fd06457d0" />
+> **Nota:** En esta etapa exploratoria se eliminó el recorte residual de otro dominio ajeno al proyecto y se conservaron únicamente los flujos pertenecientes a **SafeWork** (gestión de usuarios, incidentes, asignaciones, notificaciones y candidatos futuros como analítica y consultas).
 
-Se colocó dudas/posibles problemas a futuro sobre el dominio en algunas partes del flujo
+* Se identificaron agregados principales (`User`, `Incident`, `Assignment`, `Notification`) y sistemas externos o capacidades futuras (como almacenamiento multimedia en la nube).
 
-<img width="1762" height="951" alt="Captura de pantalla 2025-09-19 195737" src="https://github.com/user-attachments/assets/17b13a87-9c28-4e49-b2af-dcebd18f893a" />
+###### 2.5.1.2. Domain Message Flows Modeling
 
-#### 2.5.1.1. Candidate Context Discovery
-
-Se buscó eventos importantes que indiquen un cambio en el contexto.
-
-<img width="1101" height="842" alt="Captura de pantalla 2025-09-19 201748" src="https://github.com/user-attachments/assets/592d82bb-1505-46f3-9f72-29ea3ef67594" />
-
-Se añadió comandos que desencadenen eventos y tambien agregamos sus actores
-
-<img width="1546" height="695" alt="Captura de pantalla 2025-09-19 212519" src="https://github.com/user-attachments/assets/457d1e48-9f20-4402-a752-55db5aad9510" />
-
-<img width="1288" height="884" alt="Captura de pantalla 2025-09-19 212552" src="https://github.com/user-attachments/assets/6fc64959-d118-4174-a0e9-971bab965e04" />
-
-<img width="564" height="204" alt="Captura de pantalla 2025-09-19 221438" src="https://github.com/user-attachments/assets/36f32016-3b6b-46d0-877d-9ad9bfbce242" />
-
-Se equipo añadió 'policies' o reglas de negocio que hacen que se ejecuten eventos de dominio
-
-<img width="886" height="907" alt="Captura de pantalla 2025-09-19 223550" src="https://github.com/user-attachments/assets/101ae7b9-5c4b-41c1-9ead-c6b1953c79de" />
-
-<img width="1667" height="665" alt="Captura de pantalla 2025-09-19 223615" src="https://github.com/user-attachments/assets/975057e6-eb8a-4218-a3b6-2939677a66aa" />
-
-<img width="1147" height="726" alt="Captura de pantalla 2025-09-19 223624" src="https://github.com/user-attachments/assets/b7d32622-f539-4e41-a1e6-841c0bed1a7e" />
-
-<img width="1645" height="703" alt="Captura de pantalla 2025-09-19 223654" src="https://github.com/user-attachments/assets/9fad0aad-fbfb-44f0-ab66-4b0738493420" />
-
-Se añadió read models, son la vista de datos o 'views' que ayudarán al usuario con la ejecución de comandos
-<img width="1238" height="869" alt="Captura de pantalla 2025-09-19 230749" src="https://github.com/user-attachments/assets/c4346d99-f430-426b-b6ba-c910b5e13c23" />
-
-<img width="1260" height="598" alt="Captura de pantalla 2025-09-19 230805" src="https://github.com/user-attachments/assets/e7ac4a05-a46c-4e10-b1cd-546c29a5e473" />
-<img width="1584" height="646" alt="Captura de pantalla 2025-09-19 230929" src="https://github.com/user-attachments/assets/c6d61487-5e4e-45c4-8320-bdff22619956" />
-
-<img width="1248" height="698" alt="Captura de pantalla 2025-09-19 231216" src="https://github.com/user-attachments/assets/533aeba4-d436-4766-99bb-783a1458671f" />
-
-
-<img width="1765" height="335" alt="Captura de pantalla 2025-09-19 231454" src="https://github.com/user-attachments/assets/773e4adf-7ec9-431a-870d-afad72233b93" />
-
-<img width="1704" height="612" alt="Captura de pantalla 2025-09-19 231604" src="https://github.com/user-attachments/assets/ad6f7ffe-5bb5-466f-88ce-6d5ed74175f2" />
-
-Se identifico sistemas externos, tales como el servicio de guardado de imagenes en la nube, por ahora va como "Cloud Storage"
-
-<img width="1720" height="867" alt="Captura de pantalla 2025-09-19 232402" src="https://github.com/user-attachments/assets/6000d670-f2f7-408e-9bc4-43128d9d393f" />
-
-<img width="1686" height="344" alt="Captura de pantalla 2025-09-19 232414" src="https://github.com/user-attachments/assets/2e4369dd-cf11-4fdb-939e-6160f4e18754" />
-
-<img width="1660" height="646" alt="Captura de pantalla 2025-09-19 233559" src="https://github.com/user-attachments/assets/39acdbd3-b116-4a1e-a71a-66e21fd075e8" />
-
-
-Se identifico los aggregates
-
-<img width="1135" height="849" alt="Captura de pantalla 2025-09-19 233815" src="https://github.com/user-attachments/assets/82d0bb24-af97-4b17-9db5-df1b115accc0" />
-
-<img width="1097" height="895" alt="Captura de pantalla 2025-09-19 233836" src="https://github.com/user-attachments/assets/ad91e710-c9fd-47a7-979f-713a2ef3527b" />
-
-<img width="1744" height="777" alt="Captura de pantalla 2025-09-19 233848" src="https://github.com/user-attachments/assets/d6a7f7c0-1c97-4b20-9e3f-a1256a7293da" />
-
-#### 2.5.1.2. Domain Message Flows Modeling
-
-El modelado de flujo de mensajes del dominio (*Domain Message Flow Modelling*) define la coreografía de comunicación asíncrona y reactiva entre los Bounded Contexts de SafeWork. Muestra la secuencia de interacciones entre Comandos (🟦), Eventos de Dominio (🟧), Actores (👤) y Sistemas (⚙️) para los tres escenarios principales del sistema:
+El modelado de flujo de mensajes del dominio (*Domain Message Flow Modeling*) define la coreografía de comunicación orientada a eventos y comandos entre los **tres Bounded Contexts consolidados** de SafeWork (**Identity and Access Management**, **Incident Management** y **Notification Management**). Muestra la secuencia de interacciones entre Comandos (🟦), Eventos de Dominio (🟧), Actores (👤) y Sistemas (⚙️) para los tres escenarios principales del sistema:
 
 ---
 
-##### Escenario 1: Reporte In-Situ de Incidente o Accidente
-
-Abarca el flujo inicial desde que un trabajador registra un incidente o accidente desde la aplicación móvil hasta su creación en el dominio central, el almacenamiento de evidencia multimedia y el envío asíncrono a analítica.
-
-![imgs](./assets/Cap-2/MessageFlowReporte%20In-Situ%20de%20Incidente%20o%20Accidente.png)
+###### Escenario 1: Reporte In-Situ de Incidente o Accidente
+Abarca el flujo inicial desde que un trabajador autenticado registra un incidente desde la aplicación móvil Android hasta su creación en el dominio central y la generación de alertas internas.
 
 ###### Descripción del Flujo
-1. **[1. Command] Registrar Incidente:** El **Trabajador** interactúa con la **Mobile Application** para ingresar la descripción del evento y capturar fotografías/coordenadas GPS in-situ.
-2. **[2. Command] Crear Incidente:** La **Mobile Application** emite la solicitud estructurada hacia el Bounded Context de gestión de incidentes (**IncidentsBC**).
-3. **[3. Event] IncidentReported:** **IncidentsBC** procesa la solicitud y emite el evento de dominio `IncidentReportedEvent`. El contexto de analítica (**AnalyticsBC**) consume este evento de forma asíncrona para actualizar los indicadores KPI y patrones de riesgo en tiempo real.
-4. **[4. Command] Guardar Evidencia:** De forma paralela, **IncidentsBC** delega la persistencia de las imágenes adjuntas al servicio externo **Cloud Storage**.
+1. **[1. Command] Registrar Incidente:** El **Trabajador** (autenticado vía **Identity and Access Management**) interactúa con la **Mobile Application (Android - Kotlin/Jetpack Compose)** para ingresar título, categoría, nivel de riesgo, descripción y coordenadas GPS/ubicación del evento.
+2. **[2. Command] Crear Incidente (`CreateIncident`):** La **Mobile Application** envía la solicitud estructurada mediante API REST hacia el Bounded Context de gestión de incidentes (**Incident Management**).
+3. **[3. Event] `IncidentCreated`:** **Incident Management** valida las reglas de negocio del agregado `Incident`, persiste el registro en estado `OPEN` dentro de **MySQL** y emite el evento de dominio `IncidentCreatedEvent`.
+4. **[4. Command] Generar Notificación In-App:** El contexto de notificaciones (**Notification Management**) suscribe el evento interno y registra una alerta *in-app* dirigida a los supervisores/empleadores de la organización.
+
+*(Inserta aquí tu imagen actualizada del flujo del Escenario 1 desde `assets/`)*
+![Domain Message Flow - Escenario 1](assets/Cap-2/DomainMessageFlow-Escenario1.png)
 
 ###### Justificación Arquitectónica
-* **Aislamiento del Core Domain (`IncidentsBC`):** Se evita sobrecargar el microservicio principal de incidentes con tareas de cálculo estadístico o procesamiento pesado de imágenes.
-* **Procesamiento Asíncrono de Métricas (`AnalyticsBC`):** Al emitir `IncidentReportedEvent`, el módulo de analítica procesa el evento sin bloquear la respuesta inmediata que recibe el usuario en la app móvil.
+* **Aislamiento del Core Domain (`Incident Management`):** Mantiene las reglas de validación, ubicación e integridad del reporte dentro de un límite transaccional claro, sin acoplarlo a la lógica de presentación ni a la gestión de bandejas de alertas.
+* **Desacoplamiento mediante Eventos Internos (`Notification Management`):** Al reaccionar ante `IncidentCreatedEvent`, el módulo de notificaciones registra las alertas *in-app* de manera desacoplada sin comprometer la operación principal de registro del incidente.
 
 ---
 
-##### Escenario 2: Asignación de Responsable y Evaluación de SLA
-
-Representa la reacción del sistema ante la llegada de un nuevo reporte, ejecutando la asignación de un supervisor SST responsable y evaluando los plazos del Acuerdo de Nivel de Servicio (SLA).
-
-![imgs](./assets/Cap-2/MessageFlowAsignación%20de%20Responsable%20y%20Evaluación%20de%20SLA.png)
+###### Escenario 2: Asignación de Responsable y Gestión de Tareas de Mitigación
+Representa la reacción operativa ante la llegada de un nuevo reporte, ejecutando la asignación de un responsable SST y el seguimiento de la acción correctiva dentro de **Incident Management**.
 
 ###### Descripción del Flujo
-1. **[1. Event] IncidentReported:** El Bounded Context de asignaciones (**AssignmentBC**) escucha la emisión del evento publicado por **IncidentsBC**.
-2. **[2. Command] Asignar Responsable SST:** El motor de reglas de SLA (`SlaEngine`) evalúa el nivel de severidad del caso y ejecuta el comando para vincular a un especialista SST responsable.
-3. **[3. Event] AssignmentCreated:** **AssignmentBC** emite el evento de dominio `AssignmentCreatedEvent` tras completar la vinculación exitosamente.
-4. **[4 & 5. Commands] Enviar Alerta Push & Notificar Asignación:** El Bounded Context de notificaciones (**NotificationBC**) procesa el evento, construye el mensaje y utiliza el **Notification Gateway** (FCM/SMS) para despachar una alerta Push en tiempo real al smartphone del **Personal SST** asignado.
+1. **[1. Event] `IncidentCreated`:** El **Supervisor / Employer** visualiza el nuevo incidente pendiente en su panel dentro de **Incident Management**.
+2. **[2. Command] Asignar Responsable (`AssignIncident` / `CreateAssignment`):** El supervisor selecciona un responsable SST, define las acciones de mitigación y establece una fecha límite de atención dentro del agregado `Incident` / `Assignment`.
+3. **[3. Event] `IncidentAssigned`:** **Incident Management** actualiza el estado del incidente (a `ASSIGNED` / `IN_PROGRESS`), guarda la trazabilidad de la asignación en **MySQL** y publica el evento de dominio `IncidentAssignedEvent`.
+4. **[4. Command] Notificar Asignación In-App:** **Notification Management** procesa `IncidentAssignedEvent` y registra una notificación *in-app* en la bandeja del responsable asignado para que inicie la intervención en campo.
+
+*(Inserta aquí tu imagen actualizada del flujo del Escenario 2 desde `assets/`)*
+![Domain Message Flow - Escenario 2](assets/Cap-2/DomainMessageFlow-Escenario2.png)
 
 ###### Justificación Arquitectónica
-* **Separación de Responsabilidades (*Separation of Concerns*):** Las reglas operativas de asignación y SLA residen de forma independiente en **AssignmentBC**, permitiendo modificar la lógica de delegación de trabajo sin alterar la entidad base del incidente.
-* **Desacoplamiento de Servicios de Notificación:** **AssignmentBC** ignora la infraestructura física empleada para enviar alertas (SMS, Push o Email); únicamente notifica el hecho de negocio `AssignmentCreatedEvent`.
+* **Cohesión Transaccional (`Incident Management`):** Unificar la gestión de incidentes y sus asignaciones dentro del mismo Bounded Context evita inconsistencias de estado entre un reporte y sus tareas correctivas asociadas.
+* **Trazabilidad Operativa:** Cada delegación queda vinculada directamente al ciclo de vida del incidente y genera notificación inmediata en la aplicación.
 
 ---
 
-##### Escenario 3: Actualización de Estado, Resolución y Cierre del Caso
-
-Abarca el trabajo del responsable SST al aplicar medidas correctivas, actualizar el estado del caso en el ciclo de vida del reporte e informar la resolución al trabajador afectado.
-
-![imgs](./assets/Cap-2/MessageFlowActualización%20de%20Estado,%20Resolución%20y%20Cierre%20del%20Caso.png)
+###### Escenario 3: Actualización de Estado, Resolución y Cierre del Caso
+Abarca el trabajo del responsable SST al aplicar medidas correctivas, actualizar el avance de la asignación, cerrar el caso e informar la resolución al trabajador reportante.
 
 ###### Descripción del Flujo
-1. **[1 & 2. Commands] Resolver Incidente & Actualizar Estado:** El **Personal SST** registra las acciones preventivas/correctivas en la **Mobile Application**, la cual envía la orden de actualización a **IncidentsBC** para cambiar el estado a *RESUELTO*.
-2. **[3. Event] IncidentStatusUpdated:** **IncidentsBC** valida la transición a través de su máquina de estados (`IncidentStateMachine`) y emite `IncidentStatusUpdatedEvent`. **AnalyticsBC** captura el evento para medir los tiempos reales de resolución.
-3. **[4 & 5. Commands / Event] Cerrar Caso & IncidentClosed:** Tras la validación final, se ejecuta el comando de cierre y se emite el evento definitivo `IncidentClosedEvent`.
-4. **[6 & 7. Commands] Despachar Notificación & Notificar Cierre:** **NotificationBC** procesa el evento de cierre y coordina con el **Notification Gateway** para notificar al **Trabajador** que su reporte fue resuelto y cerrado satisfactoriamente.
+1. **[1. Command] Completar Asignación (`CompleteAssignment`):** El **Responsable SST** ejecuta las medidas preventivas/correctivas y registra el cumplimiento de la tarea en la **Mobile Application**, enviando la actualización a **Incident Management**.
+2. **[2. Command] Resolver y Cerrar Incidente (`CloseIncident`):** Tras verificar que las acciones de mitigación fueron completadas, el supervisor ejecuta el comando de cierre sobre el agregado `Incident`.
+3. **[3. Event] `IncidentClosed`:** **Incident Management** valida las invariantes de transición de estado (`OPEN` → `IN_PROGRESS` → `CLOSED`), persiste el cierre definitivo con marca temporal y emite `IncidentClosedEvent`.
+4. **[4. Command] Notificar Cierre In-App:** **Notification Management** consume `IncidentClosedEvent` y registra una notificación *in-app* para informar al **Trabajador** reportante que su incidente fue atendido y cerrado.
+
+*(Inserta aquí tu imagen actualizada del flujo del Escenario 3 desde `assets/`)*
+![Domain Message Flow - Escenario 3](assets/Cap-2/DomainMessageFlow-Escenario3.png)
 
 ###### Justificación Arquitectónica
-* **Trazabilidad y Transparencia con el Usuario:** La emisión de eventos explícitos en cada hito (`IncidentStatusUpdatedEvent` e `IncidentClosedEvent`) permite mantener informado al trabajador afectado en tiempo real, resolviendo la problemática identificada de falta de seguimiento e incertidumbre.
-* **Integridad del Dominio (`IncidentStateMachine`):** Un reporte no puede ser cerrado sin haber pasado primero por las validaciones de estado intermedias exigidas por la máquina de estados del aggregate, garantizando la consistencia de los datos en todo el sistema.
+* **Trazabilidad y Transparencia con el Trabajador:** La emisión explícita de `IncidentClosedEvent` garantiza que el trabajador reciba confirmación del cierre de su reporte dentro de la app, eliminando la incertidumbre operativa.
+* **Integridad del Ciclo de Vida:** Ningún incidente puede pasar a estado `CLOSED` sin cumplir las reglas de negocio y validaciones de estado definidas en el dominio de **Incident Management**.
 
-#### 2.5.1.3. Bounded Context Canvases
+---
 
-Separamos por bounded context, en los cuales algunos tienen un cierto tipo de relación medianto comando y domain
+###### 2.5.1.3. Bounded Context Canvases
 
-<img width="1233" height="854" alt="Captura de pantalla 2025-09-19 235338" src="https://github.com/user-attachments/assets/0ac45724-d0d6-45cf-9ef9-bdc3c4e24dc1" />
+Durante el análisis estratégico inicial se elaboraron los *Bounded Context Canvases* para delimitar responsabilidades, lenguaje ubicuo, comandos y eventos de dominio de cada contexto candidato identificado en el *EventStorming* (*IAM*, *Incident*, *Assignment*, *Analytics* e *Inquiries*):
 
-<img width="1095" height="880" alt="Captura de pantalla 2025-09-19 235354" src="https://github.com/user-attachments/assets/0e669fd7-4592-4dc7-9df0-f34998417fb4" />
-<img width="1547" height="894" alt="Captura de pantalla 2025-09-19 235408" src="https://github.com/user-attachments/assets/3dc9efc2-bfd0-4b09-af46-15462c8b84db" />
+*(Conserva aquí tus imágenes actuales de los Bounded Context Canvases desde `assets/` o tus enlaces de GitHub)*
+![Bounded Context Canvas - IAM](assets/Cap-2/BCC-IAM.png)
+![Bounded Context Canvas - Incident](assets/Cap-2/BCC-Incident.png)
+![Bounded Context Canvas - Assignment](assets/Cap-2/BCC-Assignment.png)
+![Bounded Context Canvas - Analytics](assets/Cap-2/BCC-Analytics.png)
+![Bounded Context Canvas - Inquiries](assets/Cap-2/BCC-Inquiries.png)
 
-<img width="1333" height="813" alt="Captura de pantalla 2025-09-19 235416" src="https://github.com/user-attachments/assets/fe95ed97-42b8-42af-a1d0-04e3bc09e9d0" />
+> **Nota de Refinamiento Arquitectónico:** Tras completar los *Bounded Context Canvases* exploratorios y avanzar hacia el diseño táctico (detallado en la sección **2.6. Tactical-Level DDD**), el equipo consolidó el alcance implementado en **tres Bounded Contexts cohesivos**:
+> 1. **Identity and Access Management (IAM):** Integra autenticación (JWT), autorización por roles (`WORKER`, `EMPLOYER`, `ADMIN`), aislamiento multi-empresa (`companyId`) y gestión de perfiles de usuario (absorbiendo *Profile*).
+> 2. **Incident Management:** Unifica el registro de incidentes y la gestión/seguimiento de asignaciones correctivas dentro de un mismo límite transaccional (absorbiendo *Assignment*).
+> 3. **Notification Management:** Centraliza la generación, consulta y marcado de lectura de notificaciones *in-app* frente a eventos de dominio de los contextos anteriores.
+>
+> Los contextos exploratorios de *Analytics* (analítica avanzada) e *Inquiries* (asistente de consultas) quedaron definidos como evoluciones futuras fuera del incremento actual.
 
+---
 
-### 2.5.2. Context Mapping
+##### 2.5.2. Context Mapping
 
-<img width="1282" height="796" alt="Captura de pantalla 2025-09-19 235313" src="https://github.com/user-attachments/assets/dbbf1b20-404a-4a80-b6c6-51e7b46dc6de" />
+El mapa de contexto (*Context Map*) representa las relaciones de integración y dependencia entre los **tres Bounded Contexts** implementados en **SafeWork**:
 
-### 2.5.3. Software Architecture
-#### 2.5.3.1. Software Architecture Context Level Diagrams
+*(Inserta aquí tu imagen del Context Map actualizado con los 3 Bounded Contexts desde `assets/`)*
+![Context Map - SafeWork](assets/Cap-2/Context-Map.png)
 
-El diagrama de contexto muestra a los dos actores principales —**Encargado** y **Trabajador**— interactuando con la plataforma **SafeWork**, así como la relación con los contenedores principales.  
-Este nivel refleja la visión global del sistema y cómo los usuarios acceden a él.  
+Las relaciones estratégicas establecidas entre contextos siguen los siguientes patrones DDD:
+* **Identity and Access Management → Incident Management & Notification Management (*Open Host Service / Published Language* + *Customer-Supplier*):** IAM expone los contratos estándar de identidad y autorización (tokens JWT con `userId`, `companyId` y `roles`) consumidos por los contextos operativos para validar permisos y garantizar el aislamiento de datos por empresa.
+* **Incident Management → Notification Management (*Domain Events / Published Language*):** *Incident Management* actúa como proveedor (*Upstream*) publicando eventos de dominio (`IncidentCreatedEvent`, `IncidentAssignedEvent`, `IncidentClosedEvent`), mientras que *Notification Management* actúa como consumidor (*Downstream*) traduciendo dichos eventos en notificaciones *in-app* persistidas para los usuarios involucrados.
 
-![imgs](./assets/Cap-2/contextdiagram.png)
+---
 
-#### 2.5.3.2. Software Architecture Container Level Diagrams
+##### 2.5.3. Software Architecture
 
-El diagrama de contenedores descompone **SafeWork** en sus partes principales:  
-- **Landing Page** como punto de entrada.  
-- **Mobile App** para la interacción de usuarios.
-- **Backend API** que centraliza la lógica de negocio y gestiona la comunicación con otros sistemas.
-- **Database** para el almacenamiento de información.
-- Integración con un **Notification Gateway** externo para el envío de notificaciones por SMS y correo electrónico.
+###### 2.5.3.1. Software Architecture Context Level Diagrams
 
-![imgs](./assets/Cap-2/Container.jpg)
+El diagrama de contexto (C4 - Nivel 1) muestra a los dos actores principales —**Trabajador (`Worker`)** y **Empleador / Supervisor (`Employer`)**— interactuando con el sistema **SafeWork** para reportar incidentes en campo, asignar acciones correctivas y dar seguimiento a su resolución dentro de su organización.
 
-#### 2.5.3.3. Software Architecture Deployment Diagrams
+*(Conserva aquí tu imagen del C4 Context Diagram desde `assets/`)*
+![C4 Context Diagram](assets/Cap-2/C4-Context.png)
 
-![imgs](./assets/Cap-2/Deployment.png)
+###### 2.5.3.2. Software Architecture Container Level Diagrams
+
+El diagrama de contenedores (C4 - Nivel 2) descompone **SafeWork** en sus unidades ejecutables y de almacenamiento reales:
+* **Landing Page (HTML / CSS / JavaScript):** Sitio web informativo y de captación que presenta la propuesta de valor de SafeWork y redirige a la descarga/acceso de la aplicación.
+* **Mobile Application (Android Nativo - Kotlin / Jetpack Compose):** Aplicación móvil utilizada por trabajadores y supervisores para autenticarse, registrar incidentes con geolocalización, gestionar asignaciones y consultar notificaciones *in-app*. Se comunica directamente vía HTTPS/JSON con la API Backend.
+* **Backend API (Java / Spring Boot):** Servicio monolítico modular organizado bajo DDD y Arquitectura Hexagonal que implementa los tres *Bounded Contexts* (*IAM*, *Incident Management*, *Notification Management*), expone endpoints REST seguros con JWT y ejecuta la lógica de negocio.
+* **Relational Database (MySQL):** Base de datos relacional encargada de persistir usuarios, empresas, incidentes, asignaciones y notificaciones *in-app*.
+
+*(Reemplaza el antiguo `Container.jpg` con el diagrama actualizado que muestra Kotlin/Jetpack Compose y MySQL, sin Angular ni Notification Gateway externo)*
+![C4 Container Diagram](assets/Cap-2/C4-Container.jpg)
+
+###### 2.5.3.3. Software Architecture Deployment Diagrams
+
+El diagrama de despliegue detalla la infraestructura utilizada para ejecutar y distribuir los componentes de **SafeWork**:
+* **Dispositivo Móvil Android (Android OS):** Ejecuta el paquete APK de la aplicación nativa construida en Kotlin y Jetpack Compose, consumiendo los servicios REST mediante conexión segura HTTPS.
+* **Servidor de Aplicación Cloud (Render):** Aloja el contenedor del servicio **Backend API (Spring Boot)**, gestionando las peticiones concurrentes, la autenticación JWT y la orquestación de los módulos de dominio.
+* **Servidor de Base de Datos Relacional (MySQL):** Instancia gestionada de **MySQL** conectada de forma segura al servicio Spring Boot mediante JDBC/JPA para la persistencia transaccional de los datos.
+* **Alojamiento Web Estático (GitHub Pages / Vercel / Netlify):** Sirve la **Landing Page** pública del producto.
+
+*(Reemplaza el antiguo `Deployment.png` con el diagrama actualizado donde la base de datos figure como MySQL)*
+![Deployment Diagram](assets/Cap-2/C4-Deployment.png)
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
-La arquitectura del incremento actual de SafeWork se organiza en tres bounded contexts: Identity and Access Management, Incident Management y Notification Management.
+El diseño táctico materializa el *Ubiquitous Language* y las reglas de negocio del dominio dentro de una arquitectura hexagonal (*Ports & Adapters*) modular en el backend (**Spring Boot / Java**) y el módulo de dominio/datos de la aplicación móvil (**Android Nativo - Kotlin / Jetpack Compose**), garantizando que el núcleo de negocio permanezca libre de acoplamientos tecnológicos.
 
-Esta sección corresponde al cliente Android integrado en `test`, revisión `3887c49`, y al backend corregido integrado en la revisión `08b0767`.
+En correspondencia con los **cinco Bounded Contexts** modelados en los *Bounded Context Canvases* de la sección **2.5**, la arquitectura táctica se estructura de la siguiente manera:
 
-La propuesta anterior identificaba Assignment y Profile como contextos independientes. En la implementación actual, Assignment pertenece a Incident Management y el perfil del usuario pertenece a IAM. La analítica móvil permanece fuera del incremento integrado.
+| Bounded Context | Rol en el Dominio | Responsabilidad Principal | Persistencia |
+| :--- | :--- | :--- | :--- |
+| **Identity and Access Management (IAM)** | Generic Subdomain | Autenticación mediante tokens JWT, control de acceso basado en roles (`WORKER`, `EMPLOYER`, `ADMIN`), aislamiento multi-empresa y gestión de perfiles. | MySQL |
+| **Incident Management** | Core Domain | Registro de incidentes/accidentes en campo con geolocalización, categorización de riesgo y gestión del ciclo de vida operativo (`OPEN` → `IN_PROGRESS` → `CLOSED`). | MySQL |
+| **Assignment Management** | Core Domain | Asignación de responsables SST a incidentes reportados, planificación de acciones correctivas, seguimiento de plazos y registro de resolución. | MySQL |
+| **Analytics Management** | Supporting Subdomain | Consolidación de métricas operativas de seguridad, indicadores KPI por empresa/área y evolución de tiempos de atención de incidentes. | MySQL |
+| **Inquiries Management** | Supporting Subdomain | Gestión de consultas normativas/operativas de seguridad y salud en el trabajo (SST) y orientación rápida para trabajadores y supervisores. | MySQL |
 
-| Contexto actual | Responsabilidades |
-| --- | --- |
-| Identity and Access Management | Identidad, autenticación, perfil, incorporación a empresas, roles y sesiones |
-| Incident Management | Reporte, consulta, autoasignación e inicio/cierre de incidentes |
-| Notification Management | Generación y consulta de notificaciones del destinatario autenticado |
+---
 
-### Organización de capas en Android
+### 2.6.1. Bounded Context: Identity and Access Management (IAM)
 
-Los paquetes de cada contexto se ubican directamente bajo `com.nexorape.safework`.
+#### 2.6.1.1. Ubiquitous Language
+* **User:** Actor registrado en la plataforma perteneciente a una empresa específica, con credenciales de acceso, perfil básico y uno o más roles asignados.
+* **Company / Organization:** Entidad corporativa que delimita el aislamiento lógico de datos (`companyId`) para trabajadores y empleadores.
+* **Role:** Perfil de autorización que restringe las operaciones permitidas (`WORKER` para reporte y consulta en campo, `EMPLOYER` / `ADMIN` para supervisión y gestión).
+* **Authentication Session (JWT):** Credencial digital firmada que encapsula la identidad del usuario (`userId`, `companyId`, `roles`) para validar peticiones REST sin estado.
 
-| Módulo | Capas | Responsabilidad |
-| --- | --- | --- |
-| `business` | Domain y Application | Modelos, valores validados, interfaces y casos de uso en Kotlin/JVM |
-| `app` | Presentation e Infrastructure | Compose, ViewModels, transporte HTTP, almacenamiento y capacidades Android |
+#### 2.6.1.2. Domain Model Elements (Tactical Patterns)
+* **Aggregate Root:** `User`
+  * **Identidad:** `UserId` (`Long`)
+  * **Atributos y Value Objects:** `EmailAddress`, `HashedPassword`, `FullName`, `PhoneNumber`, `CompanyId`, `SecurityVersion`, `ActiveStatus`
+  * **Comportamientos de Dominio:** `assignRole(Role)`, `updateProfile(FullName, PhoneNumber)`, `incrementSecurityVersion()`, `deactivate()`
+* **Entities & Value Objects:**
+  * `Company` (`CompanyId`, `CompanyName`, `Ruc`, `ActiveStatus`)
+  * `Role` (`RoleId`, `RoleName` — enum: `ROLE_WORKER`, `ROLE_EMPLOYER`, `ROLE_ADMIN`)
+  * `Invitation` (`InvitationToken`, `CompanyId`, `AssignedRole`, `ExpiresAt`, `Used`)
+* **Domain Services:**
+  * `AuthenticationDomainService`: Verifica credenciales, valida vigencia de cuenta/empresa y coordina la emisión de tokens JWT.
+  * `UserRegistrationService`: Valida invitaciones corporativas o alta inicial de organización evitando duplicidad de correos electrónicos.
+* **Repositories (Outbound Ports):**
+  * `UserRepository`: `findByEmail(EmailAddress)`, `findById(UserId)`, `existsByEmail(EmailAddress)`, `save(User)`
+  * `CompanyRepository`: `findById(CompanyId)`, `save(Company)`
+* **Domain Events:**
+  * `UserRegisteredEvent`, `UserProfileUpdatedEvent`
 
-La dependencia Gradle es `app → business`. Domain y Application no dependen de Compose, Android Location, DTO HTTP ni almacenamiento de credenciales.
+#### 2.6.1.3. Bounded Context Component Diagram
+![IAM Component Diagram](assets/Cap-2/BCC-IAM.png)
 
-Los componentes de `core` atienden responsabilidades técnicas compartidas, como configuración, navegación, transporte y tema visual. No constituyen nuevos bounded contexts.
+#### 2.6.1.4. Bounded Context Domain Layer Class Diagram
+![IAM Domain Class Diagram](assets/Cap-2/IAM-DomainClass.png)
 
-La autorización del backend es obligatoria, incluso cuando Android valida datos o restringe acciones para orientar al usuario.
 
-Fuente: [arquitectura Android documentada](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/3887c49b8b67f6582f4d4bb7bf399089ff68cf60/docs/architecture.md).
-
-### 2.6.1. Bounded Context: Identity and Access Management
-
-IAM gestiona la identidad del usuario, su incorporación a una empresa y el acceso a funciones autorizadas. El perfil pertenece a este contexto.
-
-#### 2.6.1.1. Domain Layer
-
-En Android se implementan los siguientes conceptos:
-
-- `UserProfile`: identidad, empresa, nombre, correo, teléfono y roles del usuario.
-- `UserId` y `CompanyId`: identificadores positivos.
-- `EmailAddress`, `FullName` y `PhoneNumber`: valores que validan los datos correspondientes.
-- `Password`: encapsula las reglas aplicables a credenciales.
-- `InvitationProof`: representa la prueba de invitación utilizada durante el registro.
-- `Role`: valores WORKER, EMPLOYER y ADMIN.
-- `IdentityRepository`: contrato del dominio para las operaciones de identidad.
-
-En el backend existen los agregados `User` y `Company`, y las entidades `Role`, `CompanyInvitation`, `UserSession` y `AdministrationAudit`.
-
-El registro público crea usuarios WORKER mediante una invitación válida. No permite solicitar ADMIN/EMPLOYER ni incorporarse libremente a una empresa existente.
-
-#### 2.6.1.2. Interface Layer
-
-**Android Presentation**
-
-`IdentityScreen` y `IdentityViewModel` presentan:
-
-- Registro mediante invitación.
-- Inicio de sesión.
-- Perfil propio.
-- Edición de nombre y teléfono.
-- Restauración de sesión.
-- Cierre de sesión.
-
-**Backend REST**
-
-Los controladores de autenticación, usuarios, invitaciones, administración y sesiones exponen los contratos HTTP correspondientes.
-
-Las operaciones administrativas se realizan mediante el backend autorizado. La aplicación Android no incluye una pantalla ADMIN ni selección pública de privilegios.
-
-#### 2.6.1.3. Application Layer
-
-En Android, `IdentityUseCases` valida los valores de entrada y coordina las operaciones de `IdentityRepository`.
-
-Después de iniciar sesión y durante la restauración se consulta el perfil autorizado del servidor. Un token almacenado no se considera suficiente para presentar una identidad confiable sin validación.
-
-El registro devuelve al usuario a la pantalla de login; no crea automáticamente una sesión.
-
-En el backend, los servicios coordinan incorporación, autenticación, perfil, administración y revocación:
-
-- Cada login crea una sesión independiente.
-- Logout revoca únicamente la sesión presentada.
-- Los cambios efectivos de roles, empresa o habilitación revocan todas las sesiones del usuario afectado.
-- La vigencia predeterminada es de siete días, configurable.
-- No existe renovación automática.
-
-#### 2.6.1.4. Infrastructure Layer
-
-`HttpIdentityRepository` implementa el contrato del dominio y transforma los DTO HTTP en modelos validados.
-
-`ApiClient` centraliza el transporte autenticado y el tratamiento de errores de sesión. Una respuesta 401 invalida la sesión local correspondiente; una respuesta 403 conserva una sesión válida y representa una denegación de permisos.
-
-`EncryptedSessionStore` protege el token mediante AES-GCM y Android Keystore. El almacenamiento se vincula a la URL de la API.
-
-No se almacenan contraseñas ni invitaciones. Tampoco se utiliza un perfil persistido como sustituto de la validación del servidor.
-
-El backend utiliza JPA/MySQL, BCrypt y JWT firmado. Cada petición protegida comprueba firma, expiración y sesión persistida activa. La sesión se identifica mediante `jti`; la tabla no conserva el JWT completo.
-
-#### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
-
-El diagrama actualizado debe mostrar los siguientes componentes y dependencias:
-
-| Componente | Relación principal |
-| --- | --- |
-| `IdentityScreen` | Presenta el estado y envía acciones al ViewModel |
-| `IdentityViewModel` | Invoca `IdentityUseCases` |
-| `IdentityUseCases` | Depende de `IdentityRepository` |
-| `HttpIdentityRepository` | Implementa el contrato y utiliza el transporte |
-| `ApiClient` | Ejecuta peticiones HTTP |
-| `EncryptedSessionStore` | Protege y recupera credenciales de sesión |
-| API IAM | Valida identidad, incorporación, permisos y sesiones |
-| MySQL | Persiste usuarios, empresas, roles, invitaciones y sesiones |
-
-**Estado de evidencia:** pendiente de incorporar el diagrama actualizado y su archivo fuente. La figura anterior de Profile no acredita todos los componentes actuales de IAM.
-
-#### 2.6.1.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 2.6.1.6.1. Bounded Context Domain Layer Class Diagrams
-
-El diagrama de clases Android debe representar `UserProfile`, sus identificadores y valores, `Role` y el contrato `IdentityRepository`.
-
-El modelo de servidor debe distinguir `User`, `Company`, `Role`, `CompanyInvitation`, `UserSession` y `AdministrationAudit`.
-
-Las clases del servidor y los modelos Android no se presentan como una única implementación compartida: cada producto posee sus propios modelos y límites.
-
-**Estado de evidencia:** pendiente de incorporar el UML actualizado a partir del código.
-
-##### 2.6.1.6.2. Bounded Context Database Design Diagram
-
-El diseño debe representar:
-
-- Usuarios vinculados a empresas.
-- Roles y asociación usuario–rol.
-- Invitaciones vinculadas a empresa y correo, con expiración y consumo.
-- Sesiones vinculadas al usuario, con vigencia y revocación.
-- Auditoría de cambios administrativos.
-
-Los nombres físicos, claves e índices deben obtenerse del esquema JPA/MySQL real. No se deben reutilizar diagramas anteriores que omitan invitaciones o sesiones persistidas.
-
-**Estado de evidencia:** pendiente de incorporar el diagrama actualizado del esquema.
+#### 2.6.1.5. Bounded Context Database Design Diagram
+![IAM Database Design Diagram](assets/Cap-2/IAM-Database.png)
 
 ---
 
 ### 2.6.2. Bounded Context: Incident Management
 
-Incident Management reúne reporte, consulta y atención de incidentes. Assignment pertenece a este contexto porque establece la responsabilidad sobre el mismo incidente y participa en su ciclo de vida.
+#### 2.6.2.1. Ubiquitous Language
+* **Incident:** Evento o condición insegura reportada por un trabajador en campo, caracterizada por título, categoría, nivel de severidad/riesgo, descripción y ubicación geográfica.
+* **Incident Location:** Ubicación física donde ocurrió el incidente, expresada mediante coordenadas GPS (`latitude`, `longitude`) o referencia textual manual.
+* **Incident Status:** Estado operativo dentro de su ciclo de vida (`OPEN`, `ASSIGNED`, `IN_PROGRESS`, `CLOSED`).
 
-El cliente integrado implementa consulta, detalle, reporte y ubicación opcional. La gestión móvil de autoasignación, inicio y cierre requiere integrar el paquete de Francisco.
+#### 2.6.2.2. Domain Model Elements (Tactical Patterns)
+* **Aggregate Root:** `Incident`
+  * **Identidad:** `IncidentId` (`Long`)
+  * **Atributos y Value Objects:** `Title`, `Description`, `Category`, `RiskLevel`, `IncidentLocation` (`latitude`, `longitude`, `manualAddress`), `IncidentStatus`, `ReportedByUserId`, `CompanyId`, `CreatedAt`, `UpdatedAt`
+  * **Invariantes y Comportamientos:**
+    * Todo incidente inicia obligatoriamente en estado `OPEN` y vinculado al `companyId` del trabajador reportante.
+    * `IncidentLocation` exige coordenadas GPS válidas o una dirección manual no vacía.
+    * `markAsAssigned()`, `startInvestigation()`, `close(ResolutionSummary)` validan las transiciones permitidas del ciclo de vida.
+* **Domain Services:**
+  * `IncidentLifecycleService`: Coordina las transiciones de estado del incidente garantizando integridad de datos y aislamiento por empresa (`companyId`).
+* **Repositories (Outbound Ports):**
+  * `IncidentRepository`: `save(Incident)`, `findByIdAndCompanyId(IncidentId, CompanyId)`, `findAllByCompanyId(CompanyId)`, `findByReportedByUserId(UserId)`
+* **Domain Events:**
+  * `IncidentCreatedEvent`, `IncidentStatusUpdatedEvent`, `IncidentClosedEvent`
 
-#### 2.6.2.1. Domain Layer
+#### 2.6.2.3. Bounded Context Component Diagram
+![Incident Management Component Diagram](assets/Cap-2/BCC-Incident.png)
 
-En Android se implementan:
+#### 2.6.2.4. Bounded Context Domain Layer Class Diagram
+![Incident Management Domain Class Diagram](assets/Cap-2/Incident-DomainClass.png)
 
-- `Incident`: modelo del incidente.
-- `IncidentDraft`: datos validados para crear un reporte.
-- `IncidentId`: identificador positivo.
-- `IncidentTitle`: título no vacío, máximo 120 puntos de código Unicode.
-- `IncidentDescription`: descripción no vacía, máximo 4000 puntos de código Unicode.
-- `IncidentLocation`: ubicación textual no vacía, máximo 500 puntos de código Unicode.
-- `IncidentStatus`: OPEN, ASSIGNED, IN_PROGRESS y CLOSED.
-- `IncidentRepository`: contrato para consulta y reporte.
-- `LocationProvider`: puerto para captura opcional de ubicación.
-
-La ubicación se conserva como texto editable. La captura de coordenadas no introduce un DTO adicional de latitud/longitud.
-
-En el backend, `Incident` mantiene el ciclo de vida y `Assignment` vincula el incidente con el responsable.
-
-#### 2.6.2.2. Interface Layer
-
-**Android Presentation**
-
-`IncidentScreen` y `IncidentViewModel` presentan:
-
-- Lista de incidentes de la empresa.
-- Detalle del incidente.
-- Formulario de reporte.
-- Validaciones, carga, errores y reintento.
-- Ubicación manual.
-- Solicitud de permiso y captura puntual de ubicación.
-
-**Backend REST**
-
-Las operaciones principales incluyen:
-
-- GET `/api/v1/incidents`.
-- GET `/api/v1/incidents/{incidentId}`.
-- POST `/api/v1/incidents`.
-- POST `/api/v1/assignments`.
-- POST `/api/v1/incidents/{incidentId}/start`.
-- POST `/api/v1/incidents/{incidentId}/close`.
-
-Las rutas de gestión ya están implementadas y probadas en el backend. Esto no demuestra por sí mismo que sus pantallas Android estén integradas.
-
-#### 2.6.2.3. Application Layer
-
-`IncidentUseCases` coordina consultas y creación de reportes a través de `IncidentRepository`.
-
-`CaptureIncidentLocation` depende de `LocationProvider`, sin importar tipos Android en Application.
-
-Las comprobaciones locales validan entradas y detectan respuestas inconsistentes con la identidad o empresa actual. La autorización definitiva corresponde al servidor.
-
-El ciclo de atención acordado es:
-
-1. Se crea un incidente OPEN.
-2. Un EMPLOYER de la misma empresa lo asume y pasa a ASSIGNED.
-3. El responsable lo inicia y pasa a IN_PROGRESS.
-4. El responsable lo cierra y pasa a CLOSED.
-
-La autoasignación envía únicamente `incidentId`. El servidor obtiene el responsable de la sesión autenticada.
-
-Los rechazos por empresa, permisos, responsable o estado no deben modificar los datos.
-
-#### 2.6.2.4. Infrastructure Layer
-
-`HttpIncidentRepository` ejecuta el transporte y transforma `IncidentDto` en el modelo del dominio.
-
-`IncidentResource` conserva exactamente diez campos:
-
-- `id`
-- `userId`
-- `companyId`
-- `title`
-- `description`
-- `location`
-- `status`
-- `documentUrl`
-- `reporterName`
-- `assigneeName`
-
-`userId` identifica al reportante. La identidad del responsable se obtiene de Assignment; no se infiere comparando nombres.
-
-`assignmentId` y `assigneeUserId` no forman parte de `IncidentResource`.
-
-La implementación Android de ubicación utiliza LocationManager y permisos durante el uso. La captura es puntual y opcional; no realiza seguimiento en segundo plano.
-
-Cuando el permiso o la ubicación no están disponibles, el reporte puede continuar mediante entrada manual.
-
-En el backend se utiliza JPA/MySQL para persistir incidentes y asignaciones. El cierre conserva `completionDate`.
-
-#### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
-
-El diagrama debe mostrar:
-
-| Componente | Responsabilidad |
-| --- | --- |
-| `IncidentScreen` | Lista, detalle y formulario |
-| `IncidentViewModel` | Estado de UI y coordinación de acciones |
-| `IncidentUseCases` | Consulta y creación de reportes |
-| `IncidentRepository` | Puerto del dominio |
-| `HttpIncidentRepository` | Transporte y transformación de DTO |
-| `CaptureIncidentLocation` | Caso de uso de ubicación |
-| `LocationProvider` | Abstracción de captura |
-| Implementación Android de ubicación | Acceso al dispositivo y permisos |
-| API Incident Management | Autorización, persistencia y ciclo de vida |
-
-**Estado de evidencia:** pendiente de actualizar las figuras de Incident y Assignment para representar un único contexto y los componentes reales.
-
-El diseño no incluye un motor SLA, reasignación a otro técnico ni procesamiento distribuido como funcionalidades implementadas.
-
-#### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 2.6.2.6.1. Bounded Context Domain Layer Class Diagrams
-
-El UML Android debe mostrar `Incident`, `IncidentDraft`, los valores validados, `IncidentStatus` y los contratos del dominio.
-
-El UML del servidor debe reflejar `Incident`, `Assignment`, el reportante, la empresa y el responsable.
-
-Los estados deben coincidir con el contrato: OPEN, ASSIGNED, IN_PROGRESS y CLOSED. No se agregan estados SLA o reasignación que no existen en el incremento.
-
-**Estado de evidencia:** pendiente de incorporar los diagramas actuales y sus fuentes.
-
-##### 2.6.2.6.2. Bounded Context Database Design Diagram
-
-El esquema debe mostrar:
-
-- Incidente vinculado al reportante y a la empresa.
-- Assignment vinculado al incidente y al usuario responsable.
-- Restricción que impide varias asignaciones para un mismo incidente en el modelo actual.
-- Estado, fechas, prioridad y fecha de cierre de Assignment.
-- Campos textuales compatibles con las validaciones del contrato.
-
-El nombre del responsable mostrado en un DTO no sustituye las relaciones e identificadores persistidos.
-
-**Estado de evidencia:** pendiente de incorporar el diagrama obtenido del esquema real.
+#### 2.6.2.5. Bounded Context Database Design Diagram
+![Incident Management Database Design Diagram](assets/Cap-2/Incident-Database.png)
 
 ---
 
-### 2.6.3. Bounded Context: Notification Management
+### 2.6.3. Bounded Context: Assignment Management
 
-Notification Management gestiona mensajes asociados a los eventos del ciclo de vida de incidentes y su consulta por el destinatario autorizado.
+#### 2.6.3.1. Ubiquitous Language
+* **Assignment:** Orden de intervención o acción correctiva vinculada a un incidente específico (`incidentId`), delegada a un responsable SST (`assignedToUserId`).
+* **Action Plan:** Descripción de las medidas preventivas o correctivas que deben ejecutarse para mitigar el riesgo reportado.
+* **Assignment Status:** Estado del seguimiento de la tarea (`PENDING`, `IN_PROGRESS`, `COMPLETED`).
 
-El backend está implementado y probado. El cliente Android de este contexto requiere integrar y validar el paquete de Francisco.
+#### 2.6.3.2. Domain Model Elements (Tactical Patterns)
+* **Aggregate Root:** `Assignment`
+  * **Identidad:** `AssignmentId` (`Long`)
+  * **Atributos y Value Objects:** `IncidentId`, `AssignedToUserId`, `AssignedByUserId`, `CompanyId`, `ActionPlan`, `DueDate`, `AssignmentStatus`, `AssignedAt`, `CompletionDate`, `ResolutionNotes`
+  * **Invariantes y Comportamientos:**
+    * Un incidente en estado `CLOSED` no admite nuevas asignaciones activas.
+    * `startWork()` cambia el estado de `PENDING` a `IN_PROGRESS`.
+    * `complete(ResolutionNotes, CompletionDate)` exige notas de resolución no vacías y marca la tarea como `COMPLETED`.
+* **Domain Services:**
+  * `AssignmentCoordinationService`: Valida que tanto el supervisor asignador como el responsable asignado pertenezcan a la misma organización (`companyId`) y sincroniza el avance con *Incident Management*.
+* **Repositories (Outbound Ports):**
+  * `AssignmentRepository`: `save(Assignment)`, `findByIdAndCompanyId(AssignmentId, CompanyId)`, `findByIncidentId(IncidentId)`, `findByAssignedToUserIdAndCompanyId(UserId, CompanyId)`
+* **Domain Events:**
+  * `AssignmentCreatedEvent`, `AssignmentCompletedEvent`
 
-#### 2.6.3.1. Domain Layer
+#### 2.6.3.3. Bounded Context Component Diagram
+![Assignment Management Component Diagram](assets/Cap-2/BCC-Assignment.pngg)
 
-El backend implementa `Notification` con información del destinatario y la empresa.
+#### 2.6.3.4. Bounded Context Domain Layer Class Diagram
+![Assignment Management Domain Class Diagram](assets/Cap-2/Assignment-DomainClass.png)
 
-El recurso público incluye:
-
-- `id`: UUID.
-- `subject`.
-- `body`.
-- `createdAt`: fecha con zona.
-- `isRead`.
-
-El campo `isRead` mantiene el valor provisional indicado en el contrato. No demuestra que exista marcado o seguimiento de lectura.
-
-La presencia de código dentro del paquete de Francisco no constituye evidencia de integración en el repositorio móvil.
-
-#### 2.6.3.2. Interface Layer
-
-`NotificationController` expone:
-
-- GET `/api/v1/notifications/my-notifications`.
-
-El destinatario se obtiene de la sesión autenticada. No se permite consultar notificaciones mediante un selector arbitrario de usuario.
-
-La pantalla Android y sus estados de carga, error, vacío y contenido deben documentarse después de integrar el cliente.
-
-#### 2.6.3.3. Application Layer
-
-El backend procesa eventos de incidentes mediante `NotificationEventListener`.
-
-La consulta devuelve notificaciones del destinatario autenticado y su empresa actual, ordenadas desde las más recientes.
-
-Los casos de uso Android deben utilizar la sesión y los contratos compartidos, sin duplicar la identidad ni introducir un modelo alternativo de incidentes.
-
-#### 2.6.3.4. Infrastructure Layer
-
-Las notificaciones se persisten mediante `NotificationRepository`, JPA y MySQL.
-
-El transporte devuelve JSON conforme al contrato. La integración Android utilizará la infraestructura autenticada compartida.
-
-El incremento no implementa:
-
-- Firebase Cloud Messaging.
-- Notificaciones push.
-- Envío automático por correo o SMS.
-- Kafka o Spark.
-- Marcado de lectura.
-
-Estas tecnologías y funciones del diseño anterior no se presentan como componentes desplegados.
-
-#### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
-
-El diagrama debe representar la generación desde eventos de incidentes, persistencia, consulta autorizada y cliente móvil.
-
-Los componentes Android se incorporarán según sus nombres y dependencias reales después de integrar a Francisco.
-
-**Estado de evidencia:** pendiente de actualizar la figura anterior y añadir el diagrama del cliente integrado.
-
-Un gateway push, correo o SMS no debe aparecer como implementado en el diagrama del incremento actual.
-
-#### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 2.6.3.6.1. Bounded Context Domain Layer Class Diagrams
-
-
-##### 2.6.3.6.2. Bounded Context Database Design Diagram
-
+#### 2.6.3.5. Bounded Context Database Design Diagram
+![Assignment Management Database Design Diagram](assets/Cap-2/Assignment-Database.png)
 
 ---
 
-### 2.6.4. Bounded Context: AnalyticsBC
+### 2.6.4. Bounded Context: Analytics Management
 
-#### 2.6.4.1. Domain Layer
-* **Entities & Aggregates:** `AnalyticsReport` (Representación agregada de las métricas de seguridad y reportes generados).
-* **Value Objects:** `MetricType`, `TimeWindow`, `IncidentKPI`.
-* **Domain Services:** Algoritmos de agregación y detección de patrones de riesgo laboral.
+#### 2.6.4.1. Ubiquitous Language
+* **Safety Metric / KPI:** Indicador cuantitativo calculado a partir de los incidentes y asignaciones de una empresa (total de incidentes por estado, distribución por nivel de riesgo, tasa de resolución y tiempo promedio de cierre).
+* **Risk Summary:** Vista agregada periódica que permite a los empleadores identificar zonas o categorías con mayor recurrencia de incidentes.
 
-#### 2.6.4.2. Interface Layer
-* **Controllers / Exporters:** `ReportGenerator` (Componente Django/Python que renderiza y genera dashboards y reportes exportables).
-* **DTOs:** `AnalyticsFilterRequest`, `KPISummaryResponse`.
+#### 2.6.4.2. Domain Model Elements (Tactical Patterns)
+* **Aggregate Root:** `SafetyReportSnapshot`
+  * **Identidad:** `SnapshotId` (`Long`)
+  * **Atributos y Value Objects:** `CompanyId`, `PeriodRange`, `TotalIncidents`, `OpenIncidents`, `InProgressIncidents`, `ClosedIncidents`, `AverageResolutionHours`, `GeneratedAt`
+  * **Comportamientos de Dominio:** `recalculateMetrics(List<IncidentSummary>)`, `computeResolutionRate()`
+* **Value Objects:**
+  * `PeriodRange` (`StartDate`, `EndDate`)
+  * `CategoryBreakdown` (`CategoryName`, `IncidentCount`, `Percentage`)
+* **Domain Services:**
+  * `SafetyAnalyticsService`: Agrega y consulta indicadores operativos filtrados estrictamente por `companyId` a partir de los registros consolidados de incidentes y asignaciones en MySQL.
+* **Repositories (Outbound Ports):**
+  * `AnalyticsQueryRepository`: `countIncidentsByStatusAndCompany(CompanyId)`, `countIncidentsByRiskLevelAndCompany(CompanyId)`, `calculateAverageResolutionTime(CompanyId, PeriodRange)`
+* **Domain Events:**
+  * `SafetyMetricsRefreshedEvent`
 
-#### 2.6.4.3. Application Layer
-* **Application Services:** `AnalyticsService` (Procesa los eventos entrantes y prepara los datos estructurados para las métricas).
-* **Use Cases:** `ProcessAnalyticsEventUseCase`, `GenerateSafetyReportUseCase`.
+#### 2.6.4.3. Bounded Context Component Diagram
+![Analytics Management Component Diagram](assets/Cap-2/BCC-Analytics.png)
 
-#### 2.6.4.4. Infrastructure Layer
-* **Event Processing Pipeline:**
-  * `EventBus` (Componente Apache Kafka para consumir el flujo de eventos de los otros BCs).
-  * `AnalyticsPipeline` (Componente Apache Spark / Python para procesamiento de datos en flujo y por lotes).
-* **Persistence:** Conexión a la base de datos de analítica / MySQL.
+#### 2.6.4.4. Bounded Context Domain Layer Class Diagram
+![Analytics Management Domain Class Diagram](assets/Cap-2/Analytics-DomainClass.png)
 
-#### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
-![imgs](./assets/Cap-2/component4.png)
-
-#### 2.6.4.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 2.6.4.6.1. Bounded Context Domain Layer Class Diagrams
-
-
-##### 2.6.4.6.2. Bounded Context Database Design Diagram
-
+#### 2.6.4.5. Bounded Context Database Design Diagram
+![Analytics Management Database Design Diagram](assets/Cap-2/Analytics-Database.png)
 
 ---
 
-### 2.6.5. Bounded Context: ProfileBC
+### 2.6.5. Bounded Context: Inquiries Management
 
-#### 2.6.5.1. Domain Layer
-* **Entities & Aggregates:** `UserProfile` (Agregado Raíz que maneja los datos personales e identidades del sistema).
-* **Value Objects:** `UserId`, `Email`, `WorkArea`, `Role` (Enum: TRABAJADOR, PERSONAL_SST, ADMINISTRADOR).
-* **Domain Services:** `RoleManager` (Gestiona permisos y reglas asociadas a cada rol).
-* **Domain Events:** `UserProfileUpdatedEvent`, `UserRoleChangedEvent`.
-* **Repository Interfaces:** `ProfileRepository`.
+#### 2.6.5.1. Ubiquitous Language
+* **Safety Inquiry:** Consulta formulada por un trabajador o supervisor respecto a protocolos de seguridad, uso de EPP, procedimientos ante emergencias o normativa SST vigente.
+* **Inquiry Response:** Respuesta estructurada vinculada a la consulta, respaldada por guías internas de seguridad o base de conocimiento SST.
+* **Inquiry Status:** Estado de atención de la consulta (`OPEN`, `ANSWERED`, `ARCHIVED`).
 
-#### 2.6.5.2. Interface Layer
-* **Controllers:** `ProfileController` (Spring MVC REST Controller para endpoints de gestión de perfiles).
-* **DTOs:** `UserProfileRequest`, `UserProfileResponse`, `LoginRequest`, `AuthTokenResponse`.
+#### 2.6.5.2. Domain Model Elements (Tactical Patterns)
+* **Aggregate Root:** `SafetyInquiry`
+  * **Identidad:** `InquiryId` (`Long`)
+  * **Atributos y Value Objects:** `AuthorUserId`, `CompanyId`, `TopicCategory`, `QuestionText`, `ResponseText`, `InquiryStatus`, `CreatedAt`, `AnsweredAt`
+  * **Invariantes y Comportamientos:**
+    * `QuestionText` no puede estar vacío ni superar el límite máximo de caracteres definido por el dominio.
+    * `registerAnswer(String responseText, Instant answeredAt)` cambia el estado a `ANSWERED` y registra la fecha de respuesta.
+* **Value Objects:**
+  * `TopicCategory` (enum: `EPP`, `EMERGENCY_PROTOCOL`, `REGULATION`, `EQUIPMENT_SAFETY`, `GENERAL`)
+* **Domain Services:**
+  * `InquiryGuidanceService`: Gestiona el registro de consultas de los trabajadores, búsqueda de orientaciones frecuentes y trazabilidad de respuestas dentro de la organización (`companyId`).
+* **Repositories (Outbound Ports):**
+  * `SafetyInquiryRepository`: `save(SafetyInquiry)`, `findByIdAndCompanyId(InquiryId, CompanyId)`, `findByAuthorUserIdAndCompanyId(UserId, CompanyId)`
+* **Domain Events:**
+  * `InquirySubmittedEvent`, `InquiryAnsweredEvent`
 
-#### 2.6.5.3. Application Layer
-* **Application Services:** 
-  * `ProfileService` (Gestiona la información del usuario y su rol coordinando con `RoleManager`).
-  * `AuthService` (Maneja el proceso de autenticación y la emisión/validación de tokens JWT).
-* **Use Cases:** `UpdateProfileUseCase`, `AuthenticateUserUseCase`, `ManageRolesUseCase`.
+#### 2.6.5.3. Bounded Context Component Diagram
+![Inquiries Management Component Diagram](assets/Cap-2/BCC-Inquiries.png)
 
-#### 2.6.5.4. Infrastructure Layer
-* **Persistence:** `ProfileRepositoryImpl` (Implementación de `ProfileRepository` mediante JPA/Hibernate sobre MySQL).
+#### 2.6.5.4. Bounded Context Domain Layer Class Diagram
+![Inquiries Management Domain Class Diagram](assets/Cap-2/Inquiries-DomainClass.png)
 
-#### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
-![imgs](./assets/Cap-2/component5.png)
-
-#### 2.6.5.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 2.6.5.6.1. Bounded Context Domain Layer Class Diagrams
-
-
-##### 2.6.5.6.2. Bounded Context Database Design Diagram
-
-
+#### 2.6.5.5. Bounded Context Database Design Diagram
+![Inquiries Management Database Design Diagram](assets/Cap-2/Inquiries-Database.png)
 ---
 
 # Capítulo III: Solution UI/UX Design
