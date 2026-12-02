@@ -1,54 +1,69 @@
- <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Logo UPC" width="65"></p>
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Logo UPC" width="75">
+</p>
 
-<p align="center"><strong>Universidad Peruana de Ciencias Aplicadas</strong></p>
-<p align="center"><strong>Carrera de Ingeniería de Software</strong></p>
-
-<br>
-
-<p align="center"><strong>1ACC0238</strong></p>
-<p align="center"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
-<p align="center">NRC</p>
-<p align="center"><strong>4945</strong></p>
-
-<h2 align="center">Informe del Trabajo Final</h2>
-
-<p align="center">Docente</p>
-<p align="center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
+<h3 align="center">Universidad Peruana de Ciencias Aplicadas</h3>
+<p align="center">
+  <strong>Facultad de Ingeniería</strong><br>
+  <strong>Carrera de Ingeniería de Software</strong>
+</p>
 
 <br>
 
-<p align="center">Equipo</p>
-<p align="center"><strong>NexoraPe</strong></p>
-<p align="center">Proyecto</p>
-<p align="center"><strong>SafeWork</strong></p>
+<p align="center">
+  <strong>Curso:</strong> 1ACC0238 — Aplicaciones para Dispositivos Móviles<br>
+  <strong>NRC:</strong> 4945
+</p>
 
 <br>
 
-<p align="center"><strong>Integrantes</strong></p>
+<h1 align="center">Informe del Trabajo Final</h1>
 
-<table align="center" style="border: none;">
-  <tr>
-    <th style="border: none;">Código</th>
-    <th style="border: none;">Apellidos y nombres</th>
-  </tr>
-  <tr>
-    <td style="border: none;">u202414510</td>
-    <td style="border: none;">Mansilla Rivero, Carlos Marcelo</td>
-  </tr>
-  <tr>
-    <td style="border: none;">u202210764</td>
-    <td style="border: none;">Ruiz Huisa, Daniel Elias</td>
-  </tr>
-  <tr>
-    <td style="border: none;">u20211b686</td>
-    <td style="border: none;">Uribe Linares, Francisco</td>
-  </tr>
+<p align="center">
+  <strong>Equipo (Startup):</strong> NexoraPe<br>
+  <strong>Producto:</strong> SafeWork
+</p>
+
+<br>
+
+<p align="center">
+  <strong>Docente:</strong><br>
+  Mayta Guillermo, Jorge Luis
+</p>
+
+<br>
+
+<h4 align="center">Integrantes</h4>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Código</th>
+      <th align="left">Apellidos y Nombres</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">u202414510</td>
+      <td>Mansilla Rivero, Carlos Marcelo</td>
+    </tr>
+    <tr>
+      <td align="center">u202210764</td>
+      <td>Ruiz Huisa, Daniel Elias</td>
+    </tr>
+    <tr>
+      <td align="center">u20211b686</td>
+      <td>Uribe Linares, Francisco</td>
+    </tr>
+  </tbody>
 </table>
 
 <br>
 
-<p align="center"><strong>Período 202620</strong></p>
-<p align="center"><strong>Diciembre 2026</strong></p>
+<p align="center">
+  <strong>Período 2026-20</strong><br>
+  <strong>Diciembre, 2026</strong>
+</p>
 
 <div style="page-break-after: always;"></div>
 
