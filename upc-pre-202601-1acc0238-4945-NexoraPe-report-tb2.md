@@ -113,8 +113,8 @@
     - [AV2 (Sprint 3 — Android 100 % \& Flutter 25 %)](#av2-sprint-3--android-100---flutter-25-)
     - [TB2 (Sprint 4 — Flutter 100 %)](#tb2-sprint-4--flutter-100-)
 - [Contenido](#contenido)
+- [Student Outcome](#student-outcome)
 - [Objetivos SMART](#objetivos-smart)
-- [Objetivos SMART](#objetivos-smart-1)
 - [Capítulo I: Presentación](#capítulo-i-presentación)
   - [1.1. Startup Profile](#11-startup-profile)
     - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
@@ -249,106 +249,103 @@
 ---
 <div style="page-break-after: always;">
 
-El curso contribuye al cumplimiento del Student Outcome ABET:<br>
+# Student Outcome
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+
 **ABET - EAC - Student Outcome 7**
 
 **Criterio:** La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas.
 
-En el siguiente cuadro se describen las acciones realizadas y los aportes individuales de los integrantes del equipo, que permiten sustentar el logro del ABET – EAC - Student Outcome 7.
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 7.
 
 <table>
   <thead>
     <tr>
       <th width="25%">Criterio específico</th>
-      <th width="50%">Aportes Individuales</th>
-      <th width="25%">Acciones realizadas (Equipo)</th>
+      <th width="50%">Acciones realizadas</th>
+      <th width="25%">Conclusiones</th>
     </tr>
   </thead>
   <tbody>
-    <!-- FILA 1 -->
     <tr>
+      <td><b>Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.</b></td>
       <td>
-        <b>
-          Actualiza conceptos y conocimientos necesarios para su desarrollo profesional
-          y en especial para su proyecto en soluciones de software.
-        </b>
-      </td>
-      <td>
-        <p><b>Ruiz Huisa, Daniel Elias</b></p>
-        <ul>
-          <li><b>AV1:</b> Reforcé conceptos de ingeniería de requerimientos, arquitectura de software y diseño web responsivo, adaptando estos conocimientos para estructurar la base documental y el despliegue inicial de la Landing Page de SafeWork.</li>
-          <li><b>TB1:</b> Investigué y profundicé en patrones de diseño arquitectónico para backend (DDD y Arquitectura Hexagonal en Spring Boot) y aplicaciones móviles nativas en Android, aplicando mejores prácticas en el despliegue de servicios REST en Render y su integración con la primera versión de la app móvil (75 %).</li>
-          <li><b>AV2:</b> Actualicé conocimientos sobre desarrollo multiplataforma con Flutter/Dart y gestión de estado reactivo, aplicándolos en la culminación de la aplicación móvil nativa Android (100 %) y la estructuración inicial del cliente Flutter (25 %).</li>
-          <li><b>TB2:</b> Consolidé conocimientos avanzados sobre consumo de APIs seguras con JWT, geolocalización móvil, manejo de evidencias multimedia y validación de usabilidad, logrando completar al 100 % la aplicación móvil en Flutter integrada con el backend en producción.</li>
-        </ul>
         <p><b>Mansilla Rivero, Carlos Marcelo</b></p>
         <ul>
-          <li><b>AV1:</b> Revisé y reforcé conceptos relacionados con el análisis y diseño de soluciones de software, diseño UI/UX responsivo y documentación técnica. Apliqué estos conocimientos en la adaptación de SafeWork al nuevo enfoque móvil, la maquetación de la Landing Page y la consistencia del informe.</li>
-          <li><b>TB1:</b> Investigué y apliqué conceptos avanzados de diseño de experiencia e interacción de usuario (UX/UI) enfocados en interfaces móviles, así como patrones de arquitectura RESTful para el desarrollo e integración de servicios backend y la primera versión de la aplicación móvil en Android Studio.</li>
-          <li><b>AV2:</b> Profundicé en arquitectura modular en Kotlin/Jetpack Compose y fundamentos del ecosistema Flutter/Dart, aplicando estos conocimientos en el cierre funcional de la aplicación Android (100 %) y en la implementación de los módulos de autenticación y navegación en Flutter (25 %).</li>
-          <li><b>TB2:</b> Apliqué conceptos de desarrollo móvil multiplataforma en Flutter, pruebas de aceptación funcionales, evaluación heurística de usabilidad y gestión de versiones, completando al 100 % los flujos operativos de SafeWork y la documentación final del proyecto.</li>
+          <li><b>AV1:</b> Revisé conceptos de análisis y diseño de soluciones, experiencia de usuario y desarrollo web responsivo para adaptar SafeWork al enfoque móvil. Apliqué estos conocimientos en la revisión de la documentación y la propuesta de Landing Page, conforme al registro de aportes de AV1.</li>
+          <li><b>TB1:</b> Reforcé arquitectura REST, modelado DDD y desarrollo Android. Participé en la integración de las capas del producto y la documentación del diseño. El aprendizaje consistió en relacionar los requisitos con los contratos del backend y los casos de uso móviles, en lugar de limitar el diseño a pantallas aisladas.</li>
+          <li><b>AV2:</b> Aprendí a implementar la incorporación autónoma a empresas, con solicitudes de membresía y autorización por organización, mediante Spring Boot y Kotlin. Apliqué la revisión de contratos, pruebas de integración y configuración TLS para la conexión a MySQL en Aiven. Evidencia: backend <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/1a5bf6e"><code>1a5bf6e</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/b04ef93"><code>b04ef93</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/e4f447e"><code>e4f447e</code></a>; Android <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/1bfe52d"><code>1bfe52d</code></a>.</li>
+          <li><b>TB2:</b> Integré Flutter y Android con las funciones de evidencia, seguridad de cuenta, notificaciones y gestión colaborativa del incidente. Investigué cómo evolucionar un esquema MySQL existente sin perder registros: realicé un respaldo, ensayé la migración en una base aislada y posteriormente apliqué el cambio en producción, verificando el servicio. Apliqué pruebas de aceptación en ambos clientes y revisé el informe para mantener la correspondencia con el código. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/72023e142c02e2ec327a4d641e0599acc0b3e367"><code>72023e1</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/d9b0c61d04a778b46edfd6e192128d7aa45c49b0"><code>d9b0c61</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/commit/cee3c58e7b079e0426c78f1b9a6f5436d3981bee"><code>cee3c58</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/19c9ea2b700568cdd95b64f2ce43955b78858f94"><code>19c9ea2</code></a>.</li>
+        </ul>
+        <p><b>Ruiz Huisa, Daniel Elias</b></p>
+        <ul>
+          <li><b>AV1:</b> Reforcé ingeniería de requisitos, arquitectura y documentación del dominio al adaptar los artefactos de SafeWork a aplicaciones móviles. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/8297316e90e5b9980eb0e04da55801fdf46c1a31"><code>8297316</code></a>, que incorpora contenido del capítulo II y diagramas de arquitectura.</li>
+          <li><b>TB1:</b> Investigué la configuración del entorno Java y contenedores para el despliegue de Spring Boot en Render. Documenté además las consultas, el reporte y la ubicación opcional del cliente Android. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/976cfb43b62f3bda6c6a6428aff7fae033f0e738"><code>976cfb4</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/26993c567aeb7b3a957c220a2191ff1d543a0ace"><code>26993c5</code></a>.</li>
+          <li><b>AV2:</b> El registro previo del informe describe mi participación en la documentación del cierre del cliente Android y la planificación de Flutter. El aprendizaje se relaciona con la comparación entre desarrollo nativo y multiplataforma. Esta contribución individual requiere adjuntar la evidencia específica de AV2 (commit, revisión, diseño o registro de trabajo).</li>
+          <li><b>TB2:</b> Revisé y actualicé la documentación del proyecto, incluyendo requisitos, UI/UX, construcción, Student Outcome y objetivos SMART, a partir de las observaciones de la entrega anterior. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/6a9f69a"><code>6a9f69a</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/cf00053"><code>cf00053</code></a>, <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/4ac5405"><code>4ac5405</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/commit/61769142d65751f6af7028afc493921e9b06a731"><code>6176914</code></a>. No se atribuye a estos commits documentales la autoría del código Flutter.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
-          <li><b>AV1:</b> Revisé conceptos fundamentales de ingeniería de requerimientos, diseño centrado en el usuario y maquetación web responsiva para la adaptación del proyecto SafeWork y el desarrollo de la Landing Page.</li>
-          <li><b>TB1:</b> Profundicé en conceptos sobre arquitectura de componentes móviles, estándares de consumo de APIs REST y despliegue de servicios en la nube, contribuyendo en el diseño de pantallas móviles (Capítulo III), la integración con el backend desplegado y las pruebas iniciales del Sprint 2 (Capítulo IV).</li>
+          <li><b>AV1:</b> Revisé conceptos de investigación de usuarios y diseño centrado en el usuario para adaptar la propuesta del producto. El informe anterior registra mi participación en el análisis competitivo, entrevistas y needfinding; corresponde contrastar este registro con las evidencias de la entrega AV1.</li>
+          <li><b>TB1:</b> Apliqué conocimientos de integración HTTP, presentación con ViewModel y pruebas automatizadas en Android para la gestión de incidentes y notificaciones. Incorporé repositorios, pantallas, lógica de presentación y pruebas de reglas e integración. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/4f4fea9f58b62cc0a249ea92f2489f5c0adf303a"><code>4f4fea9</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/8af3f12c8285d18dc48cfd9081f939a60309ed77"><code>8af3f12</code></a>.</li>
+          <li><b>AV2:</b> No se ha localizado evidencia individual suficiente de esta entrega en las ramas revisadas. Debe completarse con las actividades y aprendizajes efectivamente realizados en AV2, incluyendo su evidencia.</li>
+          <li><b>TB2:</b> No se ha localizado evidencia individual suficiente del incremento TB2 en las ramas revisadas. Debe incorporarse el aporte real y el aprendizaje correspondiente, respaldado por una contribución verificable de código, diseño, revisión, pruebas o documentación.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><b>AV1:</b> El equipo revisó los conceptos y lineamientos necesarios para adaptar SafeWork a una solución orientada a dispositivos móviles, actualizando la problemática, el modelado DDD/UX y desarrollando la Landing Page responsiva del producto.</li>
-          <li><b>TB1:</b> El equipo investigó y aplicó nuevos conceptos de arquitectura backend en Spring Boot/MySQL y desarrollo nativo en Android Studio (Kotlin/Jetpack Compose), logrando desplegar la API en Render y completar el 75 % de la aplicación móvil nativa.</li>
-          <li><b>AV2:</b> El equipo adquirió y aplicó conocimientos sobre el framework multiplataforma Flutter/Dart, logrando finalizar al 100 % la aplicación móvil nativa Android e implementar la arquitectura base y autenticación en Flutter (25 %).</li>
-          <li><b>TB2:</b> El equipo consolidó sus competencias en desarrollo móvil multiplataforma, integración continua y validación de experiencia de usuario, completando al 100 % la aplicación móvil en Flutter conectada con los servicios productivos de SafeWork.</li>
+          <li><b>AV1:</b> El equipo adaptó la problemática, los requisitos y los modelos de diseño al enfoque de dispositivos móviles. La investigación y el modelado inicial permitieron relacionar las necesidades de trabajadores y personal SST con las funcionalidades propuestas.</li>
+          <li><b>TB1:</b> El equipo integró el backend REST y el primer cliente Android. La revisión de contratos, los ajustes de despliegue y las pruebas automatizadas permitieron identificar y resolver problemas de integración entre capas.</li>
+          <li><b>AV2:</b> El equipo evolucionó el alcance hacia el registro autónomo y las membresías por empresa; la autorización pasó a depender de la identidad y pertenencia verificadas. Se preparó la transición hacia un segundo cliente con el mismo backend.</li>
+          <li><b>TB2:</b> El equipo cuenta con dos clientes móviles y una API compartida. El ciclo colaborativo del incidente, evidencia y persistencia de lectura fueron integrados; se reportaron 23 comprobaciones funcionales satisfactorias por cliente (46 en conjunto). La preparación de la migración y el despliegue permitió aplicar conocimientos de gestión de datos y operación de software. Las pruebas funcionales se distinguen de la validación de usabilidad con usuarios.</li>
         </ul>
       </td>
     </tr>
-    <!-- FILA 2 -->
     <tr>
+      <td><b>Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.</b></td>
       <td>
-        <b>
-          Reconoce la necesidad del aprendizaje permanente para el desempeño profesional
-          y el desarrollo de proyectos en soluciones de software.
-        </b>
-      </td>
-      <td>
-        <p><b>Ruiz Huisa, Daniel Elias</b></p>
-        <ul>
-          <li><b>AV1:</b> Reconozco la importancia del aprendizaje continuo del desarrollador para adaptarse a nuevos enfoques de ingeniería de software y tecnologías web que respondan a las necesidades reales de seguridad laboral.</li>
-          <li><b>TB1:</b> Reconocí la importancia de la autoformación continua para dominar el despliegue de infraestructuras backend en la nube (Render y MySQL) y su comunicación segura mediante JWT con aplicaciones móviles.</li>
-          <li><b>AV2:</b> Identifiqué la necesidad de actualizarme constantemente ante la evolución de los frameworks de desarrollo móvil, asumiendo el aprendizaje autodidacta de Dart y Flutter para iniciar la migración multiplataforma sin detener la entrega del cliente Android.</li>
-          <li><b>TB2:</b> Reafirmé que el aprendizaje permanente es indispensable para resolver retos de integración en tiempo real, validación con usuarios y optimización de flujos móviles complejos en entornos productivos.</li>
-        </ul>
         <p><b>Mansilla Rivero, Carlos Marcelo</b></p>
         <ul>
-          <li><b>AV1:</b> Reconocí la importancia de mantener una actualización constante de conocimientos debido a la evolución de las metodologías ágiles, herramientas de prototipado UI/UX y estándares de desarrollo web responsivo aplicados en la primera entrega.</li>
-          <li><b>TB1:</b> Reconocí la importancia del aprendizaje autodidacta al adoptar herramientas de desarrollo móvil nativo en Android Studio y despliegue en la nube, asegurando que los servicios backend y la interfaz móvil respondieran a las necesidades de trabajadores y supervisores SST.</li>
-          <li><b>AV2:</b> Comprendí la relevancia de dominar múltiples ecosistemas tecnológicos al complementar el desarrollo nativo en Kotlin con el aprendizaje práctico de Flutter para garantizar la portabilidad de SafeWork.</li>
-          <li><b>TB2:</b> Consolidé el hábito de aprendizaje autónomo mediante la investigación de patrones de gestión de estado en Flutter, pruebas heurísticas de usabilidad y validación funcional con usuarios reales para asegurar la calidad del producto final.</li>
+          <li><b>AV1:</b> Identifiqué la necesidad de actualizar mis conocimientos de diseño responsivo, metodologías de desarrollo y documentación técnica para pasar de una propuesta web a un producto móvil.</li>
+          <li><b>TB1:</b> Reconocí que el conocimiento de interfaces no basta para integrar un producto: debo continuar aprendiendo diseño de APIs, arquitectura de aplicaciones móviles y pruebas automatizadas para detectar problemas antes de la integración.</li>
+          <li><b>AV2:</b> La incorporación a empresas y la configuración de la conexión TLS evidenciaron la necesidad de profundizar en autorización, seguridad de la comunicación y consistencia de los contratos entre clientes y servidor. Consulté el código y contrasté la solución con pruebas y configuración real.</li>
+          <li><b>TB2:</b> La migración de una base en uso y las diferencias entre Kotlin y Flutter reforzaron la necesidad de aprender de forma autónoma sobre despliegue seguro, compatibilidad, persistencia y pruebas de regresión. Reconocí como áreas de mejora la automatización de las verificaciones, la validación independiente con usuarios y la configuración efectiva de servicios externos. Mi plan de desarrollo profesional se especifica en los objetivos SMART.</li>
+        </ul>
+        <p><b>Ruiz Huisa, Daniel Elias</b></p>
+        <ul>
+          <li><b>AV1:</b> Reconocí la necesidad de mantener actualizados los conocimientos de ingeniería de requisitos y modelado DDD para adaptar una solución tecnológica a un nuevo contexto.</li>
+          <li><b>TB1:</b> Los ajustes de Docker y del entorno Java para Render mostraron que el aprendizaje de despliegue y compatibilidad de herramientas es necesario para entregar un servicio operativo. Los cambios de configuración se registran en los commits <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/3bc856c"><code>3bc856c</code></a> y <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/commit/5badac5"><code>5badac5</code></a>.</li>
+          <li><b>AV2:</b> El informe previo identifica el desarrollo multiplataforma como un área de aprendizaje. La experiencia individual concreta de AV2 y su evidencia deben ser ratificadas por el integrante.</li>
+          <li><b>TB2:</b> La revisión de las observaciones del docente mostró la importancia de mantener la trazabilidad entre artefactos, implementación y evidencias. Identifiqué como áreas de crecimiento la arquitectura frontend, la integración de nuevas tecnologías y la comunicación de resultados verificables. El plan SMART propone actividades medibles de formación profesional.</li>
         </ul>
         <p><b>Uribe Linares, Francisco</b></p>
         <ul>
-          <li><b>AV1:</b> Reconocí la necesidad de aprender de forma autónoma nuevas herramientas de modelado, diseño UX/UI y estándares web para abordar los desafíos iniciales del proyecto SafeWork.</li>
-          <li><b>TB1:</b> Identifiqué la necesidad de mantener un aprendizaje continuo frente a la evolución de frameworks de desarrollo móvil y estándares de consumo de APIs, permitiendo validar la integración entre la aplicación Android y el backend desplegado.</li>
+          <li><b>AV1:</b> Reconocí la importancia de seguir desarrollando competencias de investigación, modelado y experiencia de usuario para comprender los problemas antes de diseñar una solución.</li>
+          <li><b>TB1:</b> La elaboración de pruebas para la atención de incidentes y las notificaciones permitió identificar la necesidad de continuar aprendiendo sobre reglas de negocio, contratos HTTP y pruebas de integración, no solo sobre el desarrollo de vistas. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/8af3f12c8285d18dc48cfd9081f939a60309ed77"><code>8af3f12</code></a>.</li>
+          <li><b>AV2:</b> La reflexión individual de AV2 requiere ser completada por el integrante: indicar una dificultad o brecha de conocimientos identificada durante el trabajo, la estrategia utilizada para aprender y el resultado que pueda sustentar.</li>
+          <li><b>TB2:</b> La reflexión individual de TB2 requiere ser completada por el integrante, con una necesidad de aprendizaje permanente identificada a partir de su participación real y una acción de mejora asociada a sus objetivos SMART.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><b>AV1:</b> El equipo investigó y revisó los conocimientos necesarios para adaptar el proyecto a los requerimientos del curso, estableciendo una base sólida en diseño UX/UI, arquitectura DDD y desarrollo web responsivo.</li>
-          <li><b>TB1:</b> El equipo reconoció la necesidad de un aprendizaje constante ante el desarrollo móvil nativo y backend cloud, asumiendo el reto de integrar Spring Boot, MySQL, Render y Android Studio en un entorno funcional.</li>
-          <li><b>AV2:</b> El equipo demostró adaptabilidad tecnológica al incorporar el aprendizaje de Flutter y Dart de forma paralela al cierre de la aplicación nativa en Android Studio.</li>
-          <li><b>TB2:</b> El equipo reafirmó su compromiso con el aprendizaje continuo al dominar el desarrollo completo en Flutter y ejecutar procesos formales de validación funcional y heurística con usuarios finales.</li>
+          <li><b>AV1:</b> El equipo reconoció la necesidad de actualizar sus conocimientos en Lean UX, diseño móvil y DDD cuando cambia el alcance de una solución, y de conservar la relación entre necesidades y decisiones de diseño.</li>
+          <li><b>TB1:</b> El desarrollo nativo y la integración del backend mostraron la importancia de continuar aprendiendo sobre configuración de entornos, seguridad, despliegue, pruebas y colaboración mediante control de versiones.</li>
+          <li><b>AV2:</b> La evolución de las reglas de membresía y del segundo cliente evidenció la necesidad de estudiar tecnologías distintas, verificar contratos y actualizar artefactos sin perder trazabilidad histórica.</li>
+          <li><b>TB2:</b> La integración de dos clientes, la migración controlada y la revisión del informe frente a la rúbrica mostraron que aprender de forma permanente requiere identificar brechas, consultar fuentes técnicas, aplicar conocimientos, verificar resultados y comunicar limitaciones. Se reconoce la necesidad de completar evidencias de accesibilidad, distribución de aplicaciones y validación de usuarios, así como confirmar los aportes individuales todavía no acreditados.</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
 
+**Nota de trazabilidad:** Los registros de etapas previas se mantienen como antecedentes del equipo (véase el <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/report/blob/88c696041219533f1af20387bfdcefabfed84adc/upc-pre-202601-1acc0238-4945-NexoraPe-report-tb2.md">informe previo al refinamiento TB2</a>). Los enlaces de commits permiten comprobar contribuciones específicas, pero no sustituyen la reflexión individual ni los registros de trabajo realizados fuera de GitHub. Las aportaciones pendientes de ratificación deben ser completadas por sus respectivos integrantes antes de la entrega final. Los resultados de validación de usuarios y la evaluación heurística se sustentan en el capítulo IV.
 
+<div style="page-break-after: always;"></div>
 
-<div style="page-break-after: always;">
 # Objetivos SMART
-# Objetivos SMART
+
+Los objetivos siguientes constituyen un plan de desarrollo profesional posterior a la finalización de la carrera. Cada objetivo incluye una acción, un indicador verificable, recursos, relevancia y plazo. Los integrantes deben ratificar sus metas y el seguimiento propuesto; no se presentan como certificaciones obtenidas ni como compromisos previamente confirmados.
 
 <table>
   <thead>
@@ -360,100 +357,97 @@ En el siguiente cuadro se describen las acciones realizadas y los aportes indivi
     </tr>
   </thead>
   <tbody>
-    <!-- DANIEL -->
-    <tr>
-      <td><b>Ruiz Huisa, Daniel Elias</b></td>
-      <td>
-        <p><b>Certificación en Desarrollo Frontend Profesional (TypeScript / Frameworks Web)</b></p>
-        <ul>
-          <li><b>S (Específico):</b> Prepararme y aprobar la certificación profesional en desarrollo web full-stack enfocado en TypeScript, Node.js y frameworks modernos (Angular/Vue/Astro).</li>
-          <li><b>M (Medible):</b> Obtención del certificado digital oficial expedido por la entidad certificadora con un puntaje mínimo del 80%.</li>
-          <li><b>A (Alcanzable):</b> Dedicar 8 horas semanales al estudio autodidacta basándome en los aprendizajes técnicos iniciales del Startup Profile.</li>
-          <li><b>R (Relevante):</b> Consolidará mi perfil técnico para desempeñarme como Frontend / Full-Stack Developer en proyectos de gran escala.</li>
-          <li><b>T (Temporal):</b> Obtener la certificación dentro de los 6 meses posteriores a la graduación.</li>
-        </ul>
-      </td>
-      <td>
-        <p><b>Especialización en Integración de Agentes de IA en Aplicaciones Web/Móviles</b></p>
-        <ul>
-          <li><b>S (Específico):</b> Diseñar y desplegar un proyecto que integre agentes de Inteligencia Artificial para el procesamiento inteligente de datos en plataformas web/móviles.</li>
-          <li><b>M (Medible):</b> Repositorio público en GitHub con la solución documentada y una demo interactiva desplegada en la nube.</li>
-          <li><b>A (Alcanzable):</b> Aprovechar la base de lenguajes como Python, C++ y TypeScript para seguir especializaciones en plataformas como DeepLearning.AI.</li>
-          <li><b>R (Relevante):</b> Me posicionará en el campo emergente de AI Engineering, elevando mi competitividad en el mercado laboral.</li>
-          <li><b>T (Temporal):</b> Lograr el despliegue del proyecto dentro de los 12 meses posteriores a la graduación.</li>
-        </ul>
-      </td>
-      <td>
-        <ul>
-          <li><b>Revisión:</b> Semestral</li>
-          <li><b>Evidencia:</b> Certificado Oficial / Repositorio GitHub</li>
-        </ul>
-      </td>
-    </tr>
-    <!-- CARLOS -->
     <tr>
       <td><b>Mansilla Rivero, Carlos Marcelo</b></td>
       <td>
         <p><b>Obtener experiencia profesional en desarrollo de software</b></p>
         <ul>
-          <li><b>S (Específico):</b> Obtener una oportunidad laboral como practicante preprofesional o desarrollador junior en un área relacionada con desarrollo frontend, backend o desarrollo de aplicaciones.</li>
-          <li><b>M (Medible):</b> Conseguir al menos una experiencia laboral formal relacionada con Ingeniería de Software y mantener actualizado un portafolio con proyectos que demuestren mis conocimientos técnicos.</li>
-          <li><b>A (Alcanzable):</b> Mejorar mi CV y portafolio, continuar desarrollando proyectos académicos y personales, fortalecer mis conocimientos técnicos y participar periódicamente en procesos de selección para puestos de practicante o desarrollador junior.</li>
-          <li><b>R (Relevante):</b> Obtener experiencia profesional me permitirá aplicar los conocimientos adquiridos durante la carrera en proyectos reales y desarrollar las competencias necesarias para consolidar mi perfil como Ingeniero de Software.</li>
-          <li><b>T (Temporal):</b> Alcanzar este objetivo antes de finalizar el año 2027.</li>
+          <li><b>S (Específico):</b> Conseguir una oportunidad laboral como practicante, cuando corresponda, o desarrollador junior en frontend, backend o aplicaciones móviles.</li>
+          <li><b>M (Medible):</b> Obtener al menos una experiencia profesional formal; mantener un CV y un portafolio actualizados y registrar al menos cuatro postulaciones pertinentes por mes hasta alcanzar la meta.</li>
+          <li><b>A (Alcanzable):</b> Dedicar cuatro horas semanales a actualizar el portafolio, practicar entrevistas técnicas y participar en procesos de selección.</li>
+          <li><b>R (Relevante):</b> Aplicar los conocimientos de ingeniería de software en proyectos reales y adquirir experiencia de trabajo en equipo.</li>
+          <li><b>T (Temporal):</b> Alcanzar la meta dentro de los 12 meses posteriores a la finalización de la carrera.</li>
         </ul>
       </td>
       <td>
         <p><b>Consolidar un perfil profesional Full Stack</b></p>
         <ul>
-          <li><b>S (Específico):</b> Fortalecer mis conocimientos en desarrollo frontend y backend, complementándolos con tecnologías para el desarrollo de aplicaciones web y móviles.</li>
-          <li><b>M (Medible):</b> Desarrollar y publicar al menos tres proyectos funcionales en GitHub que utilicen diferentes tecnologías y demuestren conocimientos de frontend, backend, bases de datos y buenas prácticas de desarrollo.</li>
-          <li><b>A (Alcanzable):</b> Continuar aprendiendo mediante cursos, documentación, proyectos universitarios y proyectos personales, aplicando progresivamente nuevas tecnologías en soluciones funcionales.</li>
-          <li><b>R (Relevante):</b> Contar con conocimientos en distintas áreas del desarrollo de software ampliará mis oportunidades profesionales y me permitirá comprender el ciclo completo de construcción de una solución tecnológica.</li>
-          <li><b>T (Temporal):</b> Contar con los tres proyectos publicados y documentados antes de diciembre de 2027.</li>
+          <li><b>S (Específico):</b> Desarrollar proyectos integrados que demuestren competencias de frontend, backend, bases de datos y desarrollo móvil.</li>
+          <li><b>M (Medible):</b> Publicar tres proyectos funcionales en GitHub, cada uno con README, instrucciones de ejecución y evidencia de pruebas. Al menos uno debe incluir una API desplegada y al menos uno una interfaz móvil.</li>
+          <li><b>A (Alcanzable):</b> Dedicar seis horas semanales al estudio de documentación técnica, cursos y práctica incremental; distribuir los proyectos en hitos trimestrales.</li>
+          <li><b>R (Relevante):</b> Comprender el ciclo de construcción de una solución completa y ampliar las oportunidades laborales.</li>
+          <li><b>T (Temporal):</b> Completar los tres proyectos dentro de los 12 meses posteriores a la finalización de la carrera.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><b>Revisión:</b> Trimestral</li>
-          <li><b>Evidencia:</b> GitHub, Portafolio personal, CV actualizado, Contrato o constancia de prácticas</li>
+          <li>Revisión: trimestral.</li>
+          <li>Evidencia: CV, registro de postulaciones, constancia laboral, repositorios y demostraciones.</li>
         </ul>
       </td>
     </tr>
-    <!-- FRANCISCO -->
-    <tr> 
+    <tr>
+      <td><b>Ruiz Huisa, Daniel Elias</b></td>
+      <td>
+        <p><b>Obtener el Meta Front-End Developer Professional Certificate</b></p>
+        <ul>
+          <li><b>S (Específico):</b> Completar el <a href="https://www.coursera.org/professional-certificates/meta-front-end-developer">Meta Front-End Developer Professional Certificate</a>, ofrecido por Meta a través de Coursera. Complementar mis conocimientos de frameworks web con JavaScript, React, accesibilidad y pruebas de interfaces.</li>
+          <li><b>M (Medible):</b> Aprobar los nueve cursos del programa conforme a sus requisitos y obtener el certificado digital verificable. Documentar el proyecto integrador en el portafolio.</li>
+          <li><b>A (Alcanzable):</b> Dedicar ocho horas semanales al estudio y a los ejercicios del programa, considerando su carga de trabajo y el presupuesto necesario para obtener el certificado.</li>
+          <li><b>R (Relevante):</b> Fortalecer mi perfil frontend/full stack con una credencial identificable y competencias aplicables a interfaces web responsivas.</li>
+          <li><b>T (Temporal):</b> Completar el programa dentro de los seis meses posteriores a la finalización de la carrera.</li>
+        </ul>
+      </td>
+      <td>
+        <p><b>Especialización en integración de agentes de IA en aplicaciones web/móviles</b></p>
+        <ul>
+          <li><b>S (Específico):</b> Diseñar y desplegar un proyecto que integre un agente de IA en una aplicación web o móvil para resolver una tarea específica, delimitando su alcance y sus riesgos.</li>
+          <li><b>M (Medible):</b> Publicar un repositorio con documentación, demostración funcional y al menos diez casos de evaluación de la integración, incluyendo errores y manejo de entradas no válidas.</li>
+          <li><b>A (Alcanzable):</b> Dedicar seis horas semanales a estudiar documentación oficial y materiales de formación especializada, desarrollar prototipos y evaluar sus resultados.</li>
+          <li><b>R (Relevante):</b> Ampliar mis competencias de ingeniería de IA e integración de sistemas sin descuidar seguridad y calidad de software.</li>
+          <li><b>T (Temporal):</b> Publicar el proyecto dentro de los 12 meses posteriores a la finalización de la carrera.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Revisión: mensual para certificación y trimestral para proyecto.</li>
+          <li>Evidencia: progreso del programa, certificado verificable, repositorio, demo y resultados.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td><b>Uribe Linares, Francisco</b></td>
       <td>
         <p><b>Conseguir experiencia profesional como desarrollador de software</b></p>
         <ul>
-          <li><b>S (Específico):</b> Conseguir una oportunidad de prácticas preprofesionales en el área de desarrollo de software, enfocándome en el desarrollo backend o full stack, para aplicar mis conocimientos y fortalecer mis habilidades técnicas.</li>
-          <li><b>M (Medible):</b> Obtener al menos una experiencia de prácticas preprofesionales y contar con un portafolio en GitHub que incluya tres proyectos funcionales que demuestren mis conocimientos de programación y desarrollo de aplicaciones.</li>
-          <li><b>A (Alcanzable):</b> Continuar desarrollando proyectos personales y universitarios, reforzar mis conocimientos en lenguajes de programación y frameworks, mejorar mi nivel de inglés y postular constantemente a oportunidades de prácticas.</li>
-          <li><b>R (Relevante):</b> Adquirir experiencia profesional me permitirá aplicar los conocimientos obtenidos durante la carrera, desarrollar habilidades en proyectos reales y fortalecer mi perfil para desempeñarme como ingeniero de software.</li>
-          <li><b>T (Temporal):</b> Conseguir una oportunidad de prácticas preprofesionales y completar mi portafolio de proyectos antes de finalizar el año 2027.</li>
+          <li><b>S (Específico):</b> Conseguir una oportunidad profesional en desarrollo backend o full stack, como practicante cuando corresponda o desarrollador junior.</li>
+          <li><b>M (Medible):</b> Obtener al menos una experiencia formal de trabajo y documentar tres proyectos funcionales en un portafolio GitHub. Registrar al menos cuatro postulaciones pertinentes mensuales hasta alcanzar la meta.</li>
+          <li><b>A (Alcanzable):</b> Dedicar cinco horas semanales al portafolio, preparación de entrevistas, práctica de programación y mejora del inglés técnico.</li>
+          <li><b>R (Relevante):</b> Aplicar conocimientos de programación y diseño en proyectos reales, fortalecer habilidades técnicas y adquirir experiencia de colaboración.</li>
+          <li><b>T (Temporal):</b> Completar el portafolio y conseguir una oportunidad profesional dentro de los 12 meses posteriores a la finalización de la carrera.</li>
         </ul>
       </td>
       <td>
-        <p><b>Especialización en Desarrollo Backend y Arquitectura en la Nube</b></p>
+        <p><b>Especialización en desarrollo backend y arquitectura en la nube</b></p>
         <ul>
-          <li><b>S (Específico):</b> Fortalecer mis competencias en el diseño e implementación de microservicios y APIs RESTful con Java/Spring Boot, bases de datos relacionales y despliegue en entornos cloud.</li>
-          <li><b>M (Medible):</b> Completar al menos dos certificaciones o cursos especializados en arquitectura backend/cloud y desplegar dos servicios funcionales documentados con OpenAPI y pruebas automatizadas en GitHub.</li>
-          <li><b>A (Alcanzable):</b> Dedicar 6 horas semanales al estudio práctico de patrones de arquitectura (DDD, seguridad JWT y contenedores), aprovechando la experiencia adquirida durante el desarrollo del proyecto SafeWork.</li>
-          <li><b>R (Relevante):</b> Me permitirá diferenciarme en el mercado laboral como desarrollador backend capaz de construir sistemas escalables, seguros y listos para producción.</li>
-          <li><b>T (Temporal):</b> Obtener las certificaciones y publicar los proyectos desplegados dentro de los 8 meses posteriores a la culminación del ciclo académico.</li>
+          <li><b>S (Específico):</b> Fortalecer competencias de Java/Spring Boot, APIs REST, bases de datos relacionales, seguridad y despliegue cloud mediante formación especializada y práctica.</li>
+          <li><b>M (Medible):</b> Completar dos cursos especializados con constancia verificable y desplegar dos servicios funcionales con documentación OpenAPI, instrucciones de ejecución y pruebas automatizadas.</li>
+          <li><b>A (Alcanzable):</b> Dedicar seis horas semanales a la documentación oficial, formación y construcción de los servicios; aprovechar la experiencia previa en SafeWork.</li>
+          <li><b>R (Relevante):</b> Desarrollar competencias para diseñar y operar soluciones backend mantenibles, seguras y preparadas para producción.</li>
+          <li><b>T (Temporal):</b> Completar la formación y los dos despliegues dentro de los ocho meses posteriores a la finalización de la carrera.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><b>Revisión:</b> Semestral</li>
-          <li><b>Evidencia:</b> Certificados / Portafolio / Experiencia profesional</li>
+          <li>Revisión: bimestral para formación y trimestral para portafolio.</li>
+          <li>Evidencia: constancias, repositorios, OpenAPI, pruebas y enlaces a despliegues.</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
 
-<div style="page-break-after: always;">
+<div style="page-break-after: always;"></div>
 
 # Capítulo I: Presentación
 
