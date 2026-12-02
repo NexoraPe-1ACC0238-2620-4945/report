@@ -319,9 +319,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <ul>
           <li><b>AV1:</b> Reconocí la importancia de seguir desarrollando competencias de investigación, modelado y experiencia de usuario para comprender los problemas antes de diseñar una solución.</li>
           <li><b>TB1:</b> La elaboración de pruebas para la atención de incidentes y las notificaciones permitió identificar la necesidad de continuar aprendiendo sobre reglas de negocio, contratos HTTP y pruebas de integración, no solo sobre el desarrollo de vistas. Evidencia: <a href="https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/commit/8af3f12c8285d18dc48cfd9081f939a60309ed77"><code>8af3f12</code></a>.</li>
-               </td>
-      <td>
         </ul>
+      </td>
+      <td>
         <ul>
           <li><b>AV1:</b> El equipo reconoció la necesidad de actualizar sus conocimientos en Lean UX, diseño móvil y DDD cuando cambia el alcance de una solución, y de conservar la relación entre necesidades y decisiones de diseño.</li>
           <li><b>TB1:</b> El desarrollo nativo y la integración del backend mostraron la importancia de continuar aprendiendo sobre configuración de entornos, seguridad, despliegue, pruebas y colaboración mediante control de versiones.</li>
@@ -3082,7 +3082,6 @@ El prototipo debe permitir comprobar los objetivos de los cuatro recorridos refi
 | Flutter | Diseño visual y recorridos funcionales compartidos como referencia para la implementación multiplataforma. |
 
 Los artefactos de prototipado representan la propuesta de experiencia de usuario de SafeWork. Las evidencias de ejecución de los clientes móviles se presentan en el capítulo IV.
-El enlace Figma y las imágenes se conservan sin afirmar que se ha comprobado la versión interactiva publicada ni que existan videos específicos para cada cliente. Las pruebas funcionales en dispositivos corresponden al producto implementado, no al prototipo. Se deberá incorporar el enlace al video de navegación alojado en el servicio indicado por el docente, junto con los tiempos y las capturas correspondientes a cada producto.
 
 ---
 
