@@ -2743,8 +2743,6 @@ Las guías de estilo establecen criterios de identidad, consistencia, accesibili
 
 Ambos clientes adoptan un enfoque declarativo de interfaces mediante Jetpack Compose y Flutter, respectivamente (Android Developers, s. f.; Flutter, s. f.). La descripción de las guías de estilo se contrastó con la configuración de los temas de los clientes Android y Flutter y la hoja de estilos de la Landing Page (NexoraPe, 2026a, 2026c, 2026d).
 
-E. Comunicar al responsable del capítulo IV: incorporar (Nielsen, 1994) en la sección 4.3.2 cuando describa las diez heurísticas. Mantener los resultados de evaluación diferenciados de las recomendaciones de la fuente. No modificar el capítulo IV mientras el compañero trabaja en él.
-
 F. Las fuentes técnicas adicionales de frameworks y herramientas utilizadas deben incorporarse a la bibliografía cuando se cierre el capítulo IV, con su cita correspondiente en el texto. Revisar que todos los autores y fechas coincidan. Los enlaces institucionales SUNAFIL y MTPE se conservan del informe; el contenido completo de la página SUNAFIL no pudo reabrirse en la revisión actual. Verificar antes de exportar las cifras y la fecha originales, sin reemplazarlas por cifras de otra publicación.
 
 #### 3.1.1.1. General Style Guidelines
