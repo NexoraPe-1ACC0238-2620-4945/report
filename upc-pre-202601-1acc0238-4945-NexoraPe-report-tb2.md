@@ -1070,743 +1070,1136 @@ El *To-Be Scenario Mapping* describe el comportamiento esperado de los dos segme
 
 Cada historia mantiene su identificador y su prioridad original de referencia. Se corrigen las asociaciones semánticas US15–EP06, US22–EP09, US25/US26–EP11, US27–EP06, US28–EP12 y US36–EP04. Los escenarios describen comportamiento observable en presente. El estado es una anotación de trazabilidad del incremento TB2 y no sustituye las evidencias de pruebas. «Verificado» se refiere al recorrido reportado por el equipo; los criterios negativos y variantes no probados quedan diferenciados. Las historias originales y sus formulaciones pueden consultarse en el [informe anterior al refinamiento](https://github.com/NexoraPe-1ACC0238-2620-4945/report/blob/88c696041219533f1af20387bfdcefabfed84adc/upc-pre-202601-1acc0238-4945-NexoraPe-report-tb2.md).
 
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US01 | visitante | Medium | EP01 |
-
-**Title:** Navegación responsiva de la Landing Page
-
-**Description:** Como visitante, deseo navegar por la propuesta de valor desde mi dispositivo para conocer SafeWork.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que el visitante accede desde un teléfono, cuando consulta las secciones informativas, entonces el contenido se adapta al ancho disponible.
-* **Scenario 02:** Dado que consulta desde escritorio, cuando cambia el tamaño de la ventana, entonces las secciones siguen siendo accesibles.
-
-**Trazabilidad TB2:** Evidencia web por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US02 | visitante | Medium | EP01 |
-
-**Title:** Visualización de beneficios móviles
-
-**Description:** Como visitante, deseo conocer las capacidades de la solución para evaluar su utilidad.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que consulta las funcionalidades, cuando revisa los beneficios, entonces identifica reporte, seguimiento y gestión de incidentes.
-* **Scenario 02:** Dado que busca información sobre alertas, cuando consulta la propuesta, entonces distingue notificaciones in-app de capacidades futuras.
-
-**Trazabilidad TB2:** Evidencia web por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US03 | visitante | Medium | EP01 |
-
-**Title:** Testimonios en Landing Page
-
-**Description:** Como visitante, deseo consultar testimonios de usuarios para conocer experiencias de uso.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que existen testimonios autorizados, cuando consulta la sección correspondiente, entonces puede leer cada opinión.
-* **Scenario 02:** Dado que no se dispone de testimonios autorizados, cuando consulta la página, entonces no se presentan testimonios ficticios como reales.
-
-**Trazabilidad TB2:** No acreditado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US04 | usuario nuevo | High | EP02 |
-
-**Title:** Registro de usuario
-
-**Description:** Como usuario nuevo, deseo registrarme con mis datos personales sin invitación corporativa para crear mi cuenta y acceder con mis credenciales.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que una persona no tiene cuenta, cuando proporciona datos válidos y únicos, entonces el sistema registra la cuenta sin asignarle privilegios por selección pública.
-* **Scenario 02:** Dado un correo registrado o datos inválidos, cuando solicita el registro, entonces el sistema rechaza la solicitud sin crear una cuenta duplicada.
-
-**Trazabilidad TB2:** Verificado: registro válido; casos negativos con evidencia técnica por revisar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US05 | usuario registrado | High | EP02 |
-
-**Title:** Inicio de sesión con credenciales
-
-**Description:** Como usuario registrado, deseo autenticarme con mis credenciales para acceder a las funciones autorizadas.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un usuario registrado, cuando presenta credenciales correctas, entonces obtiene una sesión autenticada.
-* **Scenario 02:** Dadas credenciales incorrectas, cuando solicita acceso, entonces el sistema rechaza la autenticación. La biometría original queda fuera del alcance acreditado.
-
-**Trazabilidad TB2:** Verificado: acceso con credenciales.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US06 | usuario registrado | High | EP02 |
-
-**Title:** Incorporación y roles por empresa
-
-**Description:** Como usuario registrado, deseo crear una empresa o solicitar membresía para acceder a las funciones de mi organización según permisos.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un usuario sin empresa, cuando crea una organización válida, entonces obtiene la pertenencia y el rol de empleador correspondiente.
-* **Scenario 02:** Dado un trabajador que solicita incorporarse a una empresa, cuando un empleador autorizado aprueba la solicitud, entonces se habilita su membresía operativa; mientras está pendiente no obtiene acceso a los datos de la empresa.
-
-**Trazabilidad TB2:** Verificado: creación, solicitud, aprobación y miembros.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US07 | usuario registrado | High | EP03 |
-
-**Title:** Recuperación de contraseña
-
-**Description:** Como usuario registrado, deseo solicitar un código temporal de recuperación para restablecer mi acceso.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que el usuario solicita recuperar su contraseña y el correo está configurado, cuando recibe un código vigente y presenta una nueva contraseña válida, entonces puede restablecerla.
-* **Scenario 02:** Dado un código vencido o inválido, cuando intenta restablecer la contraseña, entonces el sistema rechaza la operación.
-
-**Trazabilidad TB2:** Código implementado; entrega SMTP sin validar en producción.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US08 | usuario | High | EP02 |
-
-**Title:** Validación de contraseña
-
-**Description:** Como usuario, deseo establecer una contraseña que satisfaga las reglas para proteger mi cuenta.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una contraseña que no satisface las reglas del servicio, cuando solicita registro o cambio de contraseña, entonces la operación se rechaza.
-* **Scenario 02:** Dada una contraseña válida y los demás datos correctos, cuando se procesa la solicitud, entonces el sistema permite la operación.
-
-**Trazabilidad TB2:** Parcial: reglas técnicas; no se verificó cada mensaje de interfaz.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US09 | trabajador | High | EP04 |
-
-**Title:** Reporte in situ con ubicación
-
-**Description:** Como trabajador, deseo reportar un incidente con título, descripción y ubicación manual o GPS para comunicar el hecho a mi organización.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un miembro activo, cuando registra los tres campos obligatorios válidos, entonces se crea un incidente de su empresa en OPEN.
-* **Scenario 02:** Dada una ubicación no disponible por GPS, cuando proporciona una referencia textual válida, entonces puede registrar el reporte; sin ubicación válida, el registro se rechaza.
-
-**Trazabilidad TB2:** Verificado: reporte; GPS y alternativas requieren evidencia específica.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US10 | trabajador | High | EP04 |
-
-**Title:** Reporte sin evidencia obligatoria
-
-**Description:** Como trabajador, deseo comunicar una condición insegura sin tener que adjuntar un archivo para registrar el caso sin demoras innecesarias.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un reporte válido sin evidencia, cuando el trabajador lo envía, entonces el incidente se registra.
-* **Scenario 02:** Dado un formulario incompleto, cuando solicita su registro, entonces el sistema rechaza el reporte inválido.
-
-**Trazabilidad TB2:** Verificado: registro; criterios negativos por acreditar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US11 | trabajador | Medium | EP04 |
-
-**Title:** Referencia de ubicación
-
-**Description:** Como trabajador, deseo registrar una referencia textual de ubicación para identificar el lugar del incidente.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una referencia válida, cuando registra el incidente, entonces el servicio conserva el texto de ubicación.
-* **Scenario 02:** Dada una ubicación vacía, cuando intenta registrar el incidente, entonces se rechaza la solicitud. No se exige un mapa interactivo ni enlace externo automático.
-
-**Trazabilidad TB2:** Parcial: ubicación textual; mapa externo no acreditado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US12 | empleador | High | EP05 |
-
-**Title:** Consulta de reportes de la empresa
-
-**Description:** Como empleador, deseo consultar los incidentes de mi organización para coordinar su atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un empleador autenticado con empresa, cuando solicita sus reportes, entonces recibe los incidentes autorizados de la organización.
-* **Scenario 02:** Dado un incidente de otra empresa, cuando intenta consultarlo, entonces no obtiene acceso a sus datos.
-
-**Trazabilidad TB2:** Verificado en recorrido principal; aislamiento con evidencia técnica.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US13 | empleador | High | EP05 |
-
-**Title:** Asignación y reasignación de responsable
-
-**Description:** Como empleador, deseo delegar la atención a un miembro activo, incluido yo mismo si corresponde para identificar al responsable de un caso.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente OPEN, cuando asigna un miembro activo autorizado, entonces el caso pasa a ASSIGNED y queda constancia de la asignación.
-* **Scenario 02:** Dado un incidente ASSIGNED o IN_PROGRESS, cuando selecciona otro miembro activo autorizado, entonces el caso retorna a ASSIGNED y conserva su historial; si está cerrado, se rechaza el cambio.
-
-**Trazabilidad TB2:** Verificado: asignación y reasignación.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US14 | responsable y empleador | High | EP05 |
-
-**Title:** Atención, resolución y revisión
-
-**Description:** Como responsable y empleador, deseo registrar los avances y revisar la resolución antes del cierre para documentar las acciones correctivas.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente ASSIGNED, cuando el responsable inicia atención y posteriormente presenta una resolución válida, entonces los estados pasan a IN_PROGRESS y PENDING_REVIEW.
-* **Scenario 02:** Dada una resolución pendiente, cuando el empleador aprueba, entonces pasa a CLOSED; cuando devuelve con motivo, entonces regresa a IN_PROGRESS.
-
-**Trazabilidad TB2:** Verificado: inicio, resolución, devolución y cierre.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US15 | trabajador | High | EP06 |
-
-**Title:** Consulta de estado del reporte
-
-**Description:** Como trabajador, deseo consultar el estado y responsable de mi caso para conocer su progreso.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un reporte propio accesible, cuando el usuario consulta el detalle, entonces identifica el estado actual y su responsable si existe.
-* **Scenario 02:** Dado un caso no autorizado, cuando intenta consultar su detalle, entonces no obtiene acceso.
-
-**Trazabilidad TB2:** Verificado dentro del recorrido; no se afirma actualización por streaming.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US16 | trabajador | Medium | EP06 |
-
-**Title:** Historial personal de reportes
-
-**Description:** Como trabajador, deseo consultar los reportes vinculados a mi participación para revisar casos anteriores.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que existen incidentes autorizados, cuando consulta su lista, entonces puede revisar los casos disponibles.
-* **Scenario 02:** Dado que no existen casos autorizados, cuando consulta la lista, entonces no se muestran datos de otros usuarios no autorizados.
-
-**Trazabilidad TB2:** Parcial: listado y detalle; filtros y orden cronológico específicos por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US17 | usuario | Low | EP07 |
-
-**Title:** Preguntas frecuentes en la aplicación
-
-**Description:** Como usuario, deseo consultar respuestas a dudas frecuentes para resolver consultas comunes.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un conjunto de preguntas frecuentes, cuando selecciona un tema, entonces obtiene su respuesta.
-* **Scenario 02:** Dado un tema inexistente, cuando consulta, entonces puede identificar una alternativa de ayuda.
-
-**Trazabilidad TB2:** Propuesta no acreditada dentro de las apps.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US18 | usuario | Low | EP07 |
-
-**Title:** Asistente de consultas SST
-
-**Description:** Como usuario, deseo formular consultas a un asistente para recibir orientación complementaria.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una consulta válida, cuando se envía al asistente, entonces recibe una respuesta orientativa con sus limitaciones.
-* **Scenario 02:** Dada una consulta fuera de alcance, cuando se procesa, entonces se informa que debe consultar al responsable correspondiente.
-
-**Trazabilidad TB2:** Propuesta futura; chatbot/IA no acreditado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US19 | usuario | Medium | EP08 |
-
-**Title:** Edición de perfil
-
-**Description:** Como usuario, deseo actualizar los datos permitidos de mi perfil para mantener información de contacto vigente.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un usuario autenticado, cuando modifica datos válidos de su perfil, entonces se guardan los cambios.
-* **Scenario 02:** Dado que los datos se guardaron, cuando consulta nuevamente el perfil, entonces obtiene la información actualizada.
-
-**Trazabilidad TB2:** Verificado: edición de perfil.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US20 | usuario | Medium | EP08 |
-
-**Title:** Foto de perfil
-
-**Description:** Como usuario, deseo asociar una imagen a mi perfil para personalizar mi cuenta.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un archivo de imagen admitido, cuando lo carga, entonces se asocia a su perfil.
-* **Scenario 02:** Dado un archivo no admitido, cuando intenta cargarlo, entonces se rechaza.
-
-**Trazabilidad TB2:** Propuesta no acreditada.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US21 | trabajador | High | EP09 |
-
-**Title:** Notificaciones de cambios de estado
-
-**Description:** Como trabajador, deseo recibir avisos de actualizaciones relevantes para conocer el avance de mis casos.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un cambio de estado que genera una notificación para el trabajador, cuando consulta sus avisos, entonces encuentra la notificación correspondiente.
-* **Scenario 02:** Dada una notificación dirigida a otro usuario, cuando consulta sus avisos, entonces no obtiene la notificación ajena. La entrega push en segundo plano requiere configuración externa.
-
-**Trazabilidad TB2:** Verificado in-app; push sin validar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US22 | usuario | Medium | EP09 |
-
-**Title:** Consulta y lectura de notificaciones in-app
-
-**Description:** Como usuario, deseo consultar y marcar como leídos los avisos de mi cuenta para distinguir novedades pendientes.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una notificación propia no leída, cuando la marca como leída, entonces se registra su lectura.
-* **Scenario 02:** Dada una notificación marcada, cuando vuelve a consultar tras iniciar sesión, entonces conserva su estado de lectura.
-
-**Trazabilidad TB2:** Verificado: lectura y persistencia.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US23 | participante autorizado | Medium | EP10 |
-
-**Title:** Adjuntar y descargar evidencia documental
-
-**Description:** Como participante autorizado, deseo asociar un archivo PDF o imagen al incidente para aportar información de respaldo.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente accesible y un archivo JPEG, PNG o PDF de hasta 5 MB, cuando lo adjunta conforme a permisos, entonces se vincula al caso y puede descargarse.
-* **Scenario 02:** Dado un archivo de tamaño o tipo no permitido, cuando solicita la carga, entonces se rechaza sin adjuntar el archivo inválido.
-
-**Trazabilidad TB2:** Verificado: carga y descarga fotográfica; PDF y límites requieren evidencia técnica.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US24 | trabajador | High | EP10 |
-
-**Title:** Adjunto de evidencia fotográfica
-
-**Description:** Como trabajador, deseo adjuntar una fotografía al reporte para respaldar los hechos descritos.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente registrado y accesible, cuando se adjunta una imagen válida dentro del límite, entonces queda disponible como evidencia.
-* **Scenario 02:** Dado que el caso admite un único archivo, cuando se intenta adjuntar una segunda evidencia, entonces la operación se rige por la regla de evidencia única; no se acredita galería múltiple.
-
-**Trazabilidad TB2:** Verificado: adjunto y descarga de una imagen.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US25 | reportante, responsable o empleador | Medium | EP11 |
-
-**Title:** Comentarios en el incidente
-
-**Description:** Como reportante, responsable o empleador, deseo registrar comentarios asociados al caso para coordinar la atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un participante autorizado, cuando registra un comentario válido, entonces queda registrado con actor y fecha.
-* **Scenario 02:** Dado un usuario sin autorización sobre el caso, cuando intenta comentar, entonces se rechaza la acción.
-
-**Trazabilidad TB2:** Verificado: comentarios.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US26 | participante autorizado | Medium | EP11 |
-
-**Title:** Historial de actividad del caso
-
-**Description:** Como participante autorizado, deseo consultar las acciones registradas para reconstruir la evolución del incidente.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un caso con acciones registradas, cuando consulta el historial, entonces puede identificar los eventos, actores y fechas disponibles.
-* **Scenario 02:** Dado que el responsable cambia, cuando consulta el historial, entonces puede revisar las actividades previas y el cambio registrado.
-
-**Trazabilidad TB2:** Verificado: historial; formato gráfico original no exigido.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US27 | trabajador o empleador | High | EP06 |
-
-**Title:** Detalle del incidente
-
-**Description:** Como trabajador o empleador, deseo consultar los datos de un caso accesible para comprender el reporte y su atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente autorizado, cuando consulta su detalle, entonces obtiene título, descripción, ubicación, estado y datos de asignación disponibles.
-* **Scenario 02:** Dado un incidente no autorizado, cuando solicita el detalle, entonces el servicio no revela sus datos.
-
-**Trazabilidad TB2:** Verificado dentro del recorrido; otros criterios por revisar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US28 | empleador | Medium | EP12 |
-
-**Title:** Métricas de incidentes por estado
-
-**Description:** Como empleador, deseo consultar conteos y porcentajes de los casos de mi empresa para tener una visión resumida del seguimiento.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un conjunto de incidentes de la empresa, cuando consulta las métricas, entonces recibe conteos y porcentajes por estado.
-* **Scenario 02:** Dadas incidencias de otra organización, cuando solicita las métricas, entonces no se incluyen esos registros.
-
-**Trazabilidad TB2:** Parcial: endpoint de analítica básica; filtros avanzados no acreditados.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US29 | usuario | Medium | EP13 |
-
-**Title:** Protección de datos y almacenamiento local
-
-**Description:** Como usuario, deseo proteger los datos de mi sesión para reducir el riesgo de acceso no autorizado.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una sesión autenticada, cuando se persiste localmente, entonces sus credenciales de sesión utilizan el mecanismo de almacenamiento seguro del cliente.
-* **Scenario 02:** Dado que la sesión deja de ser válida, cuando se solicita un recurso protegido, entonces el backend rechaza la petición. No se acredita cifrado offline de reportes.
-
-**Trazabilidad TB2:** Parcial: sesión segura; offline de reportes no acreditado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US30 | usuario autenticado | Medium | EP02 |
-
-**Title:** Cambio de contraseña
-
-**Description:** Como usuario autenticado, deseo cambiar mi contraseña para mantener el control de mi cuenta.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un usuario autenticado con contraseña actual correcta y una nueva válida, cuando solicita el cambio, entonces se actualiza la contraseña.
-* **Scenario 02:** Dado el cambio completado, cuando autentica nuevamente con la nueva contraseña, entonces puede acceder; las credenciales anteriores ya no permiten iniciar sesión.
-
-**Trazabilidad TB2:** Verificado: cambio y nuevo inicio de sesión.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US31 | visitante | Medium | EP01 |
-
-**Title:** Adaptabilidad de Landing Page
-
-**Description:** Como visitante, deseo consultar el sitio desde distintos tamaños de pantalla para acceder a su información.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un dispositivo móvil, cuando consulta la página, entonces el contenido se organiza para el ancho disponible.
-* **Scenario 02:** Dado un navegador de escritorio, cuando consulta las mismas secciones, entonces puede acceder a su contenido.
-
-**Trazabilidad TB2:** Evidencia web por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US32 | usuario | Medium | EP08 |
-
-**Title:** Actualización de departamento
-
-**Description:** Como usuario, deseo actualizar mi área de trabajo para mantener mi información laboral.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que existe un catálogo de áreas, cuando registra una opción válida, entonces se conserva su departamento.
-* **Scenario 02:** Dada una opción no válida, cuando intenta guardarla, entonces se rechaza.
-
-**Trazabilidad TB2:** Propuesta no acreditada.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US33 | usuario | Medium | EP02 |
-
-**Title:** Bloqueo de sesión por inactividad
-
-**Description:** Como usuario, deseo restringir el uso de mi sesión inactiva para evitar accesos no autorizados.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una sesión inactiva durante el plazo definido, cuando vuelve a usarla, entonces se exige autenticar nuevamente.
-* **Scenario 02:** Dadas credenciales válidas, cuando vuelve a autenticarse, entonces obtiene una sesión válida.
-
-**Trazabilidad TB2:** Propuesta: no se acredita bloqueo por 15 minutos; sesiones revocables sí existen.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US34 | trabajador | Medium | EP04 |
-
-**Title:** Confirmación del reporte
-
-**Description:** Como trabajador, deseo conocer si mi reporte fue registrado para evitar incertidumbre y duplicación.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un reporte válido, cuando se registra, entonces el servicio devuelve el incidente creado con su identificador.
-* **Scenario 02:** Dado un registro rechazado, cuando se procesa el error, entonces no se comunica un registro exitoso inexistente.
-
-**Trazabilidad TB2:** Parcial: registro confirmado; comprobante o modal exacto no acreditado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US35 | empleador | Medium | EP05 |
-
-**Title:** Búsqueda y filtros de incidentes
-
-**Description:** Como empleador, deseo localizar reportes según criterios pertinentes para organizar la atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un listado de casos autorizados, cuando aplica un criterio de búsqueda, entonces obtiene los casos coincidentes.
-* **Scenario 02:** Dado un criterio sin coincidencias, cuando consulta, entonces se obtiene un resultado vacío.
-
-**Trazabilidad TB2:** Criterios de búsqueda específicos por acreditar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US36 | trabajador | High | EP04 |
-
-**Title:** Validación de campos del incidente
-
-**Description:** Como trabajador, deseo registrar información suficiente en cada caso para evitar reportes incompletos.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un incidente sin título, descripción o ubicación, cuando solicita registro, entonces el backend rechaza los datos incompletos.
-* **Scenario 02:** Dado un reporte con campos válidos dentro de los límites, cuando solicita registro, entonces el incidente se crea.
-
-**Trazabilidad TB2:** Implementación técnica; registro válido verificado.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US37 | usuario | Low | EP07 |
-
-**Title:** Búsqueda de preguntas frecuentes
-
-**Description:** Como usuario, deseo localizar temas de ayuda por palabras clave para encontrar orientación.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un catálogo de FAQ, cuando consulta una palabra clave, entonces recibe las coincidencias.
-* **Scenario 02:** Dada una búsqueda sin coincidencias, cuando se procesa, entonces se informa que no existen resultados.
-
-**Trazabilidad TB2:** Propuesta no acreditada.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US38 | responsable | High | EP09 |
-
-**Title:** Notificación de asignación
-
-**Description:** Como responsable, deseo enterarme de los incidentes que me asignan para iniciar su atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una asignación válida, cuando el responsable consulta sus avisos, entonces puede identificar la notificación correspondiente.
-* **Scenario 02:** Dada una reasignación, cuando se generan los avisos, entonces los destinatarios se determinan según las reglas del flujo. El push en segundo plano depende de Firebase.
-
-**Trazabilidad TB2:** Verificado en flujo in-app; push sin validar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US39 | empleador | High | EP05 |
-
-**Title:** Filtro por estado
-
-**Description:** Como empleador, deseo identificar casos en una etapa de atención para priorizar su gestión.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un conjunto de incidentes autorizados, cuando selecciona un estado, entonces los resultados corresponden al estado consultado.
-* **Scenario 02:** Dado un cambio de filtro, cuando consulta nuevamente, entonces obtiene los casos de la nueva etapa, incluidos PENDING_REVIEW y CLOSED si corresponde.
-
-**Trazabilidad TB2:** Filtros específicos por acreditar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US40 | empleador | High | EP13 |
-
-**Title:** Trazabilidad de acciones del incidente
-
-**Description:** Como empleador, deseo consultar actividades de un incidente de mi organización para revisar su atención.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dada una acción del flujo colaborativo, cuando se procesa correctamente, entonces se registra el evento correspondiente con actor, detalles y fecha.
-* **Scenario 02:** Dado un incidente accesible, cuando consulta sus actividades, entonces puede reconstruir los cambios registrados; no se afirma un log cifrado global con ID del dispositivo.
-
-**Trazabilidad TB2:** Verificado: historial de incidente; auditoría global original no acreditada.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US41 | visitante | Medium | EP01 |
-
-**Title:** Acciones de contacto o acceso desde Landing Page
-
-**Description:** Como visitante, deseo encontrar el mecanismo de contacto o acceso al producto para obtener información de SafeWork.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que consulta la página, cuando utiliza una acción de contacto o acceso disponible, entonces llega al destino publicado correspondiente.
-* **Scenario 02:** Dado que no existe una publicación en una tienda, cuando consulta la página, entonces no se promete una descarga de tienda inexistente.
-
-**Trazabilidad TB2:** Evidencia web por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US42 | visitante | Medium | EP01 |
-
-**Title:** FAQ de Landing Page
-
-**Description:** Como visitante, deseo consultar preguntas frecuentes para conocer la propuesta sin asistencia.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado que existe una pregunta frecuente publicada, cuando la selecciona, entonces puede consultar su respuesta.
-* **Scenario 02:** Dado que necesita más información, cuando consulta los datos de contacto, entonces obtiene el canal publicado.
-
-**Trazabilidad TB2:** Evidencia web por comprobar.
-
-| Story ID | User | Priority | Epic |
-| :--- | :--- | :--- | :--- |
-| US43 | visitante | Medium | EP01 |
-
-**Title:** Planes de servicio de Landing Page
-
-**Description:** Como visitante, deseo conocer las opciones comerciales propuestas para evaluar una futura adopción.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dadas opciones comerciales publicadas, cuando las consulta, entonces identifica sus características y condiciones.
-* **Scenario 02:** Dado que los planes pertenecen al modelo propuesto, cuando los revisa, entonces no se confunden con suscripciones activas ni pagos implementados.
-
-**Trazabilidad TB2:** Propuesta comercial; ejecución web por comprobar.
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US01</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Navegación responsiva de la Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo navegar por la propuesta de valor desde mi dispositivo para conocer SafeWork.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que el visitante accede desde un teléfono, cuando consulta las secciones informativas, entonces el contenido se adapta al ancho disponible.<br><br><strong>Scenario 02:</strong> Dado que consulta desde escritorio, cuando cambia el tamaño de la ventana, entonces las secciones siguen siendo accesibles.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Evidencia web por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US02</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Visualización de beneficios móviles</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo conocer las capacidades de la solución para evaluar su utilidad.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que consulta las funcionalidades, cuando revisa los beneficios, entonces identifica reporte, seguimiento y gestión de incidentes.<br><br><strong>Scenario 02:</strong> Dado que busca información sobre alertas, cuando consulta la propuesta, entonces distingue notificaciones in-app de capacidades futuras.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Evidencia web por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US03</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Testimonios en Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo consultar testimonios de usuarios para conocer experiencias de uso.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que existen testimonios autorizados, cuando consulta la sección correspondiente, entonces puede leer cada opinión.<br><br><strong>Scenario 02:</strong> Dado que no se dispone de testimonios autorizados, cuando consulta la página, entonces no se presentan testimonios ficticios como reales.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">No acreditado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US04</td>
+    <td>usuario nuevo</td>
+    <td>High</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Registro de usuario</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario nuevo, deseo registrarme con mis datos personales sin invitación corporativa para crear mi cuenta y acceder con mis credenciales.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que una persona no tiene cuenta, cuando proporciona datos válidos y únicos, entonces el sistema registra la cuenta sin asignarle privilegios por selección pública.<br><br><strong>Scenario 02:</strong> Dado un correo registrado o datos inválidos, cuando solicita el registro, entonces el sistema rechaza la solicitud sin crear una cuenta duplicada.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: registro válido; casos negativos con evidencia técnica por revisar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US05</td>
+    <td>usuario registrado</td>
+    <td>High</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Inicio de sesión con credenciales</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario registrado, deseo autenticarme con mis credenciales para acceder a las funciones autorizadas.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un usuario registrado, cuando presenta credenciales correctas, entonces obtiene una sesión autenticada.<br><br><strong>Scenario 02:</strong> Dadas credenciales incorrectas, cuando solicita acceso, entonces el sistema rechaza la autenticación. La biometría original queda fuera del alcance acreditado.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: acceso con credenciales.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US06</td>
+    <td>usuario registrado</td>
+    <td>High</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Incorporación y roles por empresa</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario registrado, deseo crear una empresa o solicitar membresía para acceder a las funciones de mi organización según permisos.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un usuario sin empresa, cuando crea una organización válida, entonces obtiene la pertenencia y el rol de empleador correspondiente.<br><br><strong>Scenario 02:</strong> Dado un trabajador que solicita incorporarse a una empresa, cuando un empleador autorizado aprueba la solicitud, entonces se habilita su membresía operativa; mientras está pendiente no obtiene acceso a los datos de la empresa.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: creación, solicitud, aprobación y miembros.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US07</td>
+    <td>usuario registrado</td>
+    <td>High</td>
+    <td>EP03</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Recuperación de contraseña</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario registrado, deseo solicitar un código temporal de recuperación para restablecer mi acceso.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que el usuario solicita recuperar su contraseña y el correo está configurado, cuando recibe un código vigente y presenta una nueva contraseña válida, entonces puede restablecerla.<br><br><strong>Scenario 02:</strong> Dado un código vencido o inválido, cuando intenta restablecer la contraseña, entonces el sistema rechaza la operación.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Código implementado; entrega SMTP sin validar en producción.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US08</td>
+    <td>usuario</td>
+    <td>High</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Validación de contraseña</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo establecer una contraseña que satisfaga las reglas para proteger mi cuenta.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una contraseña que no satisface las reglas del servicio, cuando solicita registro o cambio de contraseña, entonces la operación se rechaza.<br><br><strong>Scenario 02:</strong> Dada una contraseña válida y los demás datos correctos, cuando se procesa la solicitud, entonces el sistema permite la operación.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: reglas técnicas; no se verificó cada mensaje de interfaz.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US09</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP04</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Reporte in situ con ubicación</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo reportar un incidente con título, descripción y ubicación manual o GPS para comunicar el hecho a mi organización.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un miembro activo, cuando registra los tres campos obligatorios válidos, entonces se crea un incidente de su empresa en OPEN.<br><br><strong>Scenario 02:</strong> Dada una ubicación no disponible por GPS, cuando proporciona una referencia textual válida, entonces puede registrar el reporte; sin ubicación válida, el registro se rechaza.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: reporte; GPS y alternativas requieren evidencia específica.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US10</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP04</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Reporte sin evidencia obligatoria</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo comunicar una condición insegura sin tener que adjuntar un archivo para registrar el caso sin demoras innecesarias.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un reporte válido sin evidencia, cuando el trabajador lo envía, entonces el incidente se registra.<br><br><strong>Scenario 02:</strong> Dado un formulario incompleto, cuando solicita su registro, entonces el sistema rechaza el reporte inválido.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: registro; criterios negativos por acreditar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US11</td>
+    <td>trabajador</td>
+    <td>Medium</td>
+    <td>EP04</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Referencia de ubicación</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo registrar una referencia textual de ubicación para identificar el lugar del incidente.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una referencia válida, cuando registra el incidente, entonces el servicio conserva el texto de ubicación.<br><br><strong>Scenario 02:</strong> Dada una ubicación vacía, cuando intenta registrar el incidente, entonces se rechaza la solicitud. No se exige un mapa interactivo ni enlace externo automático.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: ubicación textual; mapa externo no acreditado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US12</td>
+    <td>empleador</td>
+    <td>High</td>
+    <td>EP05</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Consulta de reportes de la empresa</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo consultar los incidentes de mi organización para coordinar su atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un empleador autenticado con empresa, cuando solicita sus reportes, entonces recibe los incidentes autorizados de la organización.<br><br><strong>Scenario 02:</strong> Dado un incidente de otra empresa, cuando intenta consultarlo, entonces no obtiene acceso a sus datos.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado en recorrido principal; aislamiento con evidencia técnica.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US13</td>
+    <td>empleador</td>
+    <td>High</td>
+    <td>EP05</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Asignación y reasignación de responsable</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo delegar la atención a un miembro activo, incluido yo mismo si corresponde para identificar al responsable de un caso.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente OPEN, cuando asigna un miembro activo autorizado, entonces el caso pasa a ASSIGNED y queda constancia de la asignación.<br><br><strong>Scenario 02:</strong> Dado un incidente ASSIGNED o IN_PROGRESS, cuando selecciona otro miembro activo autorizado, entonces el caso retorna a ASSIGNED y conserva su historial; si está cerrado, se rechaza el cambio.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: asignación y reasignación.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US14</td>
+    <td>responsable y empleador</td>
+    <td>High</td>
+    <td>EP05</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Atención, resolución y revisión</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como responsable y empleador, deseo registrar los avances y revisar la resolución antes del cierre para documentar las acciones correctivas.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente ASSIGNED, cuando el responsable inicia atención y posteriormente presenta una resolución válida, entonces los estados pasan a IN_PROGRESS y PENDING_REVIEW.<br><br><strong>Scenario 02:</strong> Dada una resolución pendiente, cuando el empleador aprueba, entonces pasa a CLOSED; cuando devuelve con motivo, entonces regresa a IN_PROGRESS.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: inicio, resolución, devolución y cierre.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US15</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP06</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Consulta de estado del reporte</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo consultar el estado y responsable de mi caso para conocer su progreso.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un reporte propio accesible, cuando el usuario consulta el detalle, entonces identifica el estado actual y su responsable si existe.<br><br><strong>Scenario 02:</strong> Dado un caso no autorizado, cuando intenta consultar su detalle, entonces no obtiene acceso.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado dentro del recorrido; no se afirma actualización por streaming.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US16</td>
+    <td>trabajador</td>
+    <td>Medium</td>
+    <td>EP06</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Historial personal de reportes</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo consultar los reportes vinculados a mi participación para revisar casos anteriores.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que existen incidentes autorizados, cuando consulta su lista, entonces puede revisar los casos disponibles.<br><br><strong>Scenario 02:</strong> Dado que no existen casos autorizados, cuando consulta la lista, entonces no se muestran datos de otros usuarios no autorizados.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: listado y detalle; filtros y orden cronológico específicos por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US17</td>
+    <td>usuario</td>
+    <td>Low</td>
+    <td>EP07</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Preguntas frecuentes en la aplicación</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo consultar respuestas a dudas frecuentes para resolver consultas comunes.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un conjunto de preguntas frecuentes, cuando selecciona un tema, entonces obtiene su respuesta.<br><br><strong>Scenario 02:</strong> Dado un tema inexistente, cuando consulta, entonces puede identificar una alternativa de ayuda.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta no acreditada dentro de las apps.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US18</td>
+    <td>usuario</td>
+    <td>Low</td>
+    <td>EP07</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Asistente de consultas SST</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo formular consultas a un asistente para recibir orientación complementaria.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una consulta válida, cuando se envía al asistente, entonces recibe una respuesta orientativa con sus limitaciones.<br><br><strong>Scenario 02:</strong> Dada una consulta fuera de alcance, cuando se procesa, entonces se informa que debe consultar al responsable correspondiente.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta futura; chatbot/IA no acreditado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US19</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP08</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Edición de perfil</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo actualizar los datos permitidos de mi perfil para mantener información de contacto vigente.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un usuario autenticado, cuando modifica datos válidos de su perfil, entonces se guardan los cambios.<br><br><strong>Scenario 02:</strong> Dado que los datos se guardaron, cuando consulta nuevamente el perfil, entonces obtiene la información actualizada.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: edición de perfil.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US20</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP08</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Foto de perfil</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo asociar una imagen a mi perfil para personalizar mi cuenta.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un archivo de imagen admitido, cuando lo carga, entonces se asocia a su perfil.<br><br><strong>Scenario 02:</strong> Dado un archivo no admitido, cuando intenta cargarlo, entonces se rechaza.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta no acreditada.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US21</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP09</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Notificaciones de cambios de estado</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo recibir avisos de actualizaciones relevantes para conocer el avance de mis casos.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un cambio de estado que genera una notificación para el trabajador, cuando consulta sus avisos, entonces encuentra la notificación correspondiente.<br><br><strong>Scenario 02:</strong> Dada una notificación dirigida a otro usuario, cuando consulta sus avisos, entonces no obtiene la notificación ajena. La entrega push en segundo plano requiere configuración externa.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado in-app; push sin validar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US22</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP09</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Consulta y lectura de notificaciones in-app</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo consultar y marcar como leídos los avisos de mi cuenta para distinguir novedades pendientes.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una notificación propia no leída, cuando la marca como leída, entonces se registra su lectura.<br><br><strong>Scenario 02:</strong> Dada una notificación marcada, cuando vuelve a consultar tras iniciar sesión, entonces conserva su estado de lectura.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: lectura y persistencia.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US23</td>
+    <td>participante autorizado</td>
+    <td>Medium</td>
+    <td>EP10</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Adjuntar y descargar evidencia documental</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como participante autorizado, deseo asociar un archivo PDF o imagen al incidente para aportar información de respaldo.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente accesible y un archivo JPEG, PNG o PDF de hasta 5 MB, cuando lo adjunta conforme a permisos, entonces se vincula al caso y puede descargarse.<br><br><strong>Scenario 02:</strong> Dado un archivo de tamaño o tipo no permitido, cuando solicita la carga, entonces se rechaza sin adjuntar el archivo inválido.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: carga y descarga fotográfica; PDF y límites requieren evidencia técnica.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US24</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP10</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Adjunto de evidencia fotográfica</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo adjuntar una fotografía al reporte para respaldar los hechos descritos.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente registrado y accesible, cuando se adjunta una imagen válida dentro del límite, entonces queda disponible como evidencia.<br><br><strong>Scenario 02:</strong> Dado que el caso admite un único archivo, cuando se intenta adjuntar una segunda evidencia, entonces la operación se rige por la regla de evidencia única; no se acredita galería múltiple.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: adjunto y descarga de una imagen.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US25</td>
+    <td>reportante, responsable o empleador</td>
+    <td>Medium</td>
+    <td>EP11</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Comentarios en el incidente</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como reportante, responsable o empleador, deseo registrar comentarios asociados al caso para coordinar la atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un participante autorizado, cuando registra un comentario válido, entonces queda registrado con actor y fecha.<br><br><strong>Scenario 02:</strong> Dado un usuario sin autorización sobre el caso, cuando intenta comentar, entonces se rechaza la acción.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: comentarios.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US26</td>
+    <td>participante autorizado</td>
+    <td>Medium</td>
+    <td>EP11</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Historial de actividad del caso</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como participante autorizado, deseo consultar las acciones registradas para reconstruir la evolución del incidente.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un caso con acciones registradas, cuando consulta el historial, entonces puede identificar los eventos, actores y fechas disponibles.<br><br><strong>Scenario 02:</strong> Dado que el responsable cambia, cuando consulta el historial, entonces puede revisar las actividades previas y el cambio registrado.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: historial; formato gráfico original no exigido.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US27</td>
+    <td>trabajador o empleador</td>
+    <td>High</td>
+    <td>EP06</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Detalle del incidente</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador o empleador, deseo consultar los datos de un caso accesible para comprender el reporte y su atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente autorizado, cuando consulta su detalle, entonces obtiene título, descripción, ubicación, estado y datos de asignación disponibles.<br><br><strong>Scenario 02:</strong> Dado un incidente no autorizado, cuando solicita el detalle, entonces el servicio no revela sus datos.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado dentro del recorrido; otros criterios por revisar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US28</td>
+    <td>empleador</td>
+    <td>Medium</td>
+    <td>EP12</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Métricas de incidentes por estado</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo consultar conteos y porcentajes de los casos de mi empresa para tener una visión resumida del seguimiento.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un conjunto de incidentes de la empresa, cuando consulta las métricas, entonces recibe conteos y porcentajes por estado.<br><br><strong>Scenario 02:</strong> Dadas incidencias de otra organización, cuando solicita las métricas, entonces no se incluyen esos registros.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: endpoint de analítica básica; filtros avanzados no acreditados.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US29</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP13</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Protección de datos y almacenamiento local</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo proteger los datos de mi sesión para reducir el riesgo de acceso no autorizado.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una sesión autenticada, cuando se persiste localmente, entonces sus credenciales de sesión utilizan el mecanismo de almacenamiento seguro del cliente.<br><br><strong>Scenario 02:</strong> Dado que la sesión deja de ser válida, cuando se solicita un recurso protegido, entonces el backend rechaza la petición. No se acredita cifrado offline de reportes.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: sesión segura; offline de reportes no acreditado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US30</td>
+    <td>usuario autenticado</td>
+    <td>Medium</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Cambio de contraseña</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario autenticado, deseo cambiar mi contraseña para mantener el control de mi cuenta.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un usuario autenticado con contraseña actual correcta y una nueva válida, cuando solicita el cambio, entonces se actualiza la contraseña.<br><br><strong>Scenario 02:</strong> Dado el cambio completado, cuando autentica nuevamente con la nueva contraseña, entonces puede acceder; las credenciales anteriores ya no permiten iniciar sesión.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: cambio y nuevo inicio de sesión.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US31</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Adaptabilidad de Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo consultar el sitio desde distintos tamaños de pantalla para acceder a su información.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un dispositivo móvil, cuando consulta la página, entonces el contenido se organiza para el ancho disponible.<br><br><strong>Scenario 02:</strong> Dado un navegador de escritorio, cuando consulta las mismas secciones, entonces puede acceder a su contenido.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Evidencia web por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US32</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP08</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Actualización de departamento</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo actualizar mi área de trabajo para mantener mi información laboral.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que existe un catálogo de áreas, cuando registra una opción válida, entonces se conserva su departamento.<br><br><strong>Scenario 02:</strong> Dada una opción no válida, cuando intenta guardarla, entonces se rechaza.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta no acreditada.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US33</td>
+    <td>usuario</td>
+    <td>Medium</td>
+    <td>EP02</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Bloqueo de sesión por inactividad</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo restringir el uso de mi sesión inactiva para evitar accesos no autorizados.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una sesión inactiva durante el plazo definido, cuando vuelve a usarla, entonces se exige autenticar nuevamente.<br><br><strong>Scenario 02:</strong> Dadas credenciales válidas, cuando vuelve a autenticarse, entonces obtiene una sesión válida.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta: no se acredita bloqueo por 15 minutos; sesiones revocables sí existen.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US34</td>
+    <td>trabajador</td>
+    <td>Medium</td>
+    <td>EP04</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Confirmación del reporte</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo conocer si mi reporte fue registrado para evitar incertidumbre y duplicación.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un reporte válido, cuando se registra, entonces el servicio devuelve el incidente creado con su identificador.<br><br><strong>Scenario 02:</strong> Dado un registro rechazado, cuando se procesa el error, entonces no se comunica un registro exitoso inexistente.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Parcial: registro confirmado; comprobante o modal exacto no acreditado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US35</td>
+    <td>empleador</td>
+    <td>Medium</td>
+    <td>EP05</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Búsqueda y filtros de incidentes</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo localizar reportes según criterios pertinentes para organizar la atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un listado de casos autorizados, cuando aplica un criterio de búsqueda, entonces obtiene los casos coincidentes.<br><br><strong>Scenario 02:</strong> Dado un criterio sin coincidencias, cuando consulta, entonces se obtiene un resultado vacío.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Criterios de búsqueda específicos por acreditar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US36</td>
+    <td>trabajador</td>
+    <td>High</td>
+    <td>EP04</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Validación de campos del incidente</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como trabajador, deseo registrar información suficiente en cada caso para evitar reportes incompletos.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un incidente sin título, descripción o ubicación, cuando solicita registro, entonces el backend rechaza los datos incompletos.<br><br><strong>Scenario 02:</strong> Dado un reporte con campos válidos dentro de los límites, cuando solicita registro, entonces el incidente se crea.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Implementación técnica; registro válido verificado.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US37</td>
+    <td>usuario</td>
+    <td>Low</td>
+    <td>EP07</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Búsqueda de preguntas frecuentes</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como usuario, deseo localizar temas de ayuda por palabras clave para encontrar orientación.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un catálogo de FAQ, cuando consulta una palabra clave, entonces recibe las coincidencias.<br><br><strong>Scenario 02:</strong> Dada una búsqueda sin coincidencias, cuando se procesa, entonces se informa que no existen resultados.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta no acreditada.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US38</td>
+    <td>responsable</td>
+    <td>High</td>
+    <td>EP09</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Notificación de asignación</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como responsable, deseo enterarme de los incidentes que me asignan para iniciar su atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una asignación válida, cuando el responsable consulta sus avisos, entonces puede identificar la notificación correspondiente.<br><br><strong>Scenario 02:</strong> Dada una reasignación, cuando se generan los avisos, entonces los destinatarios se determinan según las reglas del flujo. El push en segundo plano depende de Firebase.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado en flujo in-app; push sin validar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US39</td>
+    <td>empleador</td>
+    <td>High</td>
+    <td>EP05</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Filtro por estado</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo identificar casos en una etapa de atención para priorizar su gestión.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado un conjunto de incidentes autorizados, cuando selecciona un estado, entonces los resultados corresponden al estado consultado.<br><br><strong>Scenario 02:</strong> Dado un cambio de filtro, cuando consulta nuevamente, entonces obtiene los casos de la nueva etapa, incluidos PENDING_REVIEW y CLOSED si corresponde.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Filtros específicos por acreditar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US40</td>
+    <td>empleador</td>
+    <td>High</td>
+    <td>EP13</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Trazabilidad de acciones del incidente</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como empleador, deseo consultar actividades de un incidente de mi organización para revisar su atención.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dada una acción del flujo colaborativo, cuando se procesa correctamente, entonces se registra el evento correspondiente con actor, detalles y fecha.<br><br><strong>Scenario 02:</strong> Dado un incidente accesible, cuando consulta sus actividades, entonces puede reconstruir los cambios registrados; no se afirma un log cifrado global con ID del dispositivo.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Verificado: historial de incidente; auditoría global original no acreditada.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US41</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Acciones de contacto o acceso desde Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo encontrar el mecanismo de contacto o acceso al producto para obtener información de SafeWork.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que consulta la página, cuando utiliza una acción de contacto o acceso disponible, entonces llega al destino publicado correspondiente.<br><br><strong>Scenario 02:</strong> Dado que no existe una publicación en una tienda, cuando consulta la página, entonces no se promete una descarga de tienda inexistente.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Evidencia web por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US42</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">FAQ de Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo consultar preguntas frecuentes para conocer la propuesta sin asistencia.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dado que existe una pregunta frecuente publicada, cuando la selecciona, entonces puede consultar su respuesta.<br><br><strong>Scenario 02:</strong> Dado que necesita más información, cuando consulta los datos de contacto, entonces obtiene el canal publicado.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Evidencia web por comprobar.</td></tr>
+</table>
+
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+    <th>Epic</th>
+  </tr>
+  <tr>
+    <td>US43</td>
+    <td>visitante</td>
+    <td>Medium</td>
+    <td>EP01</td>
+  </tr>
+  <tr><th colspan="4" align="center">Title</th></tr>
+  <tr><td colspan="4">Planes de servicio de Landing Page</td></tr>
+  <tr><th colspan="4" align="center">Description</th></tr>
+  <tr><td colspan="4">Como visitante, deseo conocer las opciones comerciales propuestas para evaluar una futura adopción.</td></tr>
+  <tr><th colspan="4" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Scenario 01:</strong> Dadas opciones comerciales publicadas, cuando las consulta, entonces identifica sus características y condiciones.<br><br><strong>Scenario 02:</strong> Dado que los planes pertenecen al modelo propuesto, cuando los revisa, entonces no se confunden con suscripciones activas ni pagos implementados.</td></tr>
+  <tr><th colspan="4" align="center">Trazabilidad TB2</th></tr>
+  <tr><td colspan="4">Propuesta comercial; ejecución web por comprobar.</td></tr>
+</table>
 
 **Technical Stories**
 
 Las historias técnicas describen capacidades que sustentan los productos y que no constituyen una interacción directa del usuario final.
 
-| Story ID | User | Priority |
-| :--- | :--- | :--- |
-| TS01 | Developer | High |
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>TS01</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Arquitectura modular Android</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo desacoplar los módulos business y app para mantener lógica comprobable.</td></tr>
+  <tr><th colspan="3" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="3"><strong>Scenario 01:</strong> Dado el código de business, cuando se compila y ejecutan sus pruebas, entonces el módulo no requiere dependencias android.*.<br><br><strong>Scenario 02:</strong> Dado un cliente Flutter, cuando consume el contrato REST, entonces no necesita ejecutar código del cliente nativo.</td></tr>
+</table>
 
-**Title:** Arquitectura modular Android
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>TS02</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Autenticación JWT y sesiones revocables</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo proteger la sesión y el acceso por empresa para controlar identidad y permisos.</td></tr>
+  <tr><th colspan="3" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="3"><strong>Scenario 01:</strong> Dado un JWT válido y una sesión vigente, cuando se solicita una operación autorizada, entonces se procesa.<br><br><strong>Scenario 02:</strong> Dada una sesión revocada o credencial inválida, cuando se solicita una operación protegida, entonces el servicio rechaza el acceso.</td></tr>
+</table>
 
-**Description:** Como Developer, deseo desacoplar los módulos business y app para mantener lógica comprobable.
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>TS03</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">API REST de incidentes y asignaciones</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo exponer operaciones REST documentadas con OpenAPI para integrar clientes móviles con reglas comunes.</td></tr>
+  <tr><th colspan="3" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="3"><strong>Scenario 01:</strong> Dado un POST válido a /api/v1/incidents, cuando un miembro autorizado lo ejecuta, entonces se crea un incidente y se devuelve el recurso correspondiente.<br><br><strong>Scenario 02:</strong> Dada una transición inválida o acción no autorizada, cuando se solicita, entonces la API rechaza la operación sin realizar el cambio.</td></tr>
+</table>
 
-**Acceptance Criteria**
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>TS04</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Despliegue en la nube</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo publicar el backend y la Landing Page mediante HTTPS para permitir el acceso de los clientes y visitantes.</td></tr>
+  <tr><th colspan="3" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="3"><strong>Scenario 01:</strong> Dado un backend desplegado, cuando se consulta /health y /v3/api-docs, entonces responde UP y entrega el documento OpenAPI.<br><br><strong>Scenario 02:</strong> Dada una nueva versión, cuando se despliega el commit seleccionado, entonces se verifica la salud y la compatibilidad del esquema sin exponer secretos.</td></tr>
+</table>
 
-* **Scenario 01:** Dado el código de business, cuando se compila y ejecutan sus pruebas, entonces el módulo no requiere dependencias android.*.
-* **Scenario 02:** Dado un cliente Flutter, cuando consume el contrato REST, entonces no necesita ejecutar código del cliente nativo.
-
-| Story ID | User | Priority |
-| :--- | :--- | :--- |
-| TS02 | Developer | High |
-
-**Title:** Autenticación JWT y sesiones revocables
-
-**Description:** Como Developer, deseo proteger la sesión y el acceso por empresa para controlar identidad y permisos.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un JWT válido y una sesión vigente, cuando se solicita una operación autorizada, entonces se procesa.
-* **Scenario 02:** Dada una sesión revocada o credencial inválida, cuando se solicita una operación protegida, entonces el servicio rechaza el acceso.
-
-| Story ID | User | Priority |
-| :--- | :--- | :--- |
-| TS03 | Developer | High |
-
-**Title:** API REST de incidentes y asignaciones
-
-**Description:** Como Developer, deseo exponer operaciones REST documentadas con OpenAPI para integrar clientes móviles con reglas comunes.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un POST válido a /api/v1/incidents, cuando un miembro autorizado lo ejecuta, entonces se crea un incidente y se devuelve el recurso correspondiente.
-* **Scenario 02:** Dada una transición inválida o acción no autorizada, cuando se solicita, entonces la API rechaza la operación sin realizar el cambio.
-
-| Story ID | User | Priority |
-| :--- | :--- | :--- |
-| TS04 | Developer | High |
-
-**Title:** Despliegue en la nube
-
-**Description:** Como Developer, deseo publicar el backend y la Landing Page mediante HTTPS para permitir el acceso de los clientes y visitantes.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un backend desplegado, cuando se consulta /health y /v3/api-docs, entonces responde UP y entrega el documento OpenAPI.
-* **Scenario 02:** Dada una nueva versión, cuando se despliega el commit seleccionado, entonces se verifica la salud y la compatibilidad del esquema sin exponer secretos.
-
-| Story ID | User | Priority |
-| :--- | :--- | :--- |
-| TS05 | Developer | Medium |
-
-**Title:** Internacionalización y accesibilidad
-
-**Description:** Como Developer, deseo considerar en_US y es_419 y accesibilidad para facilitar uso inclusivo.
-
-**Acceptance Criteria**
-
-* **Scenario 01:** Dado un producto que soporta ambos idiomas, cuando cambia la configuración, entonces los textos compatibles se muestran en el idioma seleccionado.
-* **Scenario 02:** Dada una vista principal, cuando se usa un servicio de accesibilidad, entonces sus controles tienen etiquetas comprensibles; estos criterios deben comprobarse por producto.
+<table>
+  <tr>
+    <th>Story ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>TS05</td>
+    <td>Developer</td>
+    <td>Medium</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Internacionalización y accesibilidad</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo considerar en_US y es_419 y accesibilidad para facilitar uso inclusivo.</td></tr>
+  <tr><th colspan="3" align="center">Acceptance Criteria</th></tr>
+  <tr><td colspan="3"><strong>Scenario 01:</strong> Dado un producto que soporta ambos idiomas, cuando cambia la configuración, entonces los textos compatibles se muestran en el idioma seleccionado.<br><br><strong>Scenario 02:</strong> Dada una vista principal, cuando se usa un servicio de accesibilidad, entonces sus controles tienen etiquetas comprensibles; estos criterios deben comprobarse por producto.</td></tr>
+</table>
 
 **Spike Stories**
 
 Los siguientes spikes conservan los objetivos de investigación técnica iniciales. No se inventan prototipos, reuniones ni tiempos de investigación no registrados.
 
-| Spike ID | User | Priority |
-| :--- | :--- | :--- |
-| SP01 | Developer | High |
+<table>
+  <tr>
+    <th>Spike ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>SP01</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Investigación de captura de ubicación</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo evaluar LocationManager y permisos de ubicación para reducir incertidumbre técnica.</td></tr>
+  <tr><th colspan="3" align="center">Criterio de resolución</th></tr>
+  <tr><td colspan="3">Documentar opciones, comportamiento con permisos concedidos o denegados y alternativa textual; vincular el código del cliente y las pruebas disponibles.</td></tr>
+</table>
 
-**Title:** Investigación de captura de ubicación
+<table>
+  <tr>
+    <th>Spike ID</th>
+    <th>User</th>
+    <th>Priority</th>
+  </tr>
+  <tr>
+    <td>SP02</td>
+    <td>Developer</td>
+    <td>High</td>
+  </tr>
+  <tr><th colspan="3" align="center">Title</th></tr>
+  <tr><td colspan="3">Investigación de almacenamiento seguro</td></tr>
+  <tr><th colspan="3" align="center">Description</th></tr>
+  <tr><td colspan="3">Como Developer, deseo evaluar Android Keystore y mecanismos de cifrado de sesión para reducir incertidumbre técnica.</td></tr>
+  <tr><th colspan="3" align="center">Criterio de resolución</th></tr>
+  <tr><td colspan="3">Documentar alternativas, decisión, código de almacenamiento de sesión y evidencia tras reiniciar el proceso; distinguir Flutter del cliente nativo.</td></tr>
+</table>
 
-**Description:** Como Developer, deseo evaluar LocationManager y permisos de ubicación para reducir incertidumbre técnica.
-
-**Criterio de resolución:** Documentar opciones, comportamiento con permisos concedidos o denegados y alternativa textual; vincular el código del cliente y las pruebas disponibles.
-
-| Spike ID | User | Priority |
-| :--- | :--- | :--- |
-| SP02 | Developer | High |
-
-**Title:** Investigación de almacenamiento seguro
-
-**Description:** Como Developer, deseo evaluar Android Keystore y mecanismos de cifrado de sesión para reducir incertidumbre técnica.
-
-**Criterio de resolución:** Documentar alternativas, decisión, código de almacenamiento de sesión y evidencia tras reiniciar el proceso; distinguir Flutter del cliente nativo.
 
 ### 2.4.2. Impact Mapping
 
