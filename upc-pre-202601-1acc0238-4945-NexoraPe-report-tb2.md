@@ -3593,6 +3593,150 @@ Se aplicó una evaluación heurística basada en los **10 principios de usabilid
 
 # Glosario
 
+Los términos siguientes se emplean en la documentación de SafeWork. Las definiciones del dominio describen el alcance funcional del producto académico y no sustituyen las definiciones legales aplicables a la Seguridad y Salud en el Trabajo (SST).
+
+| Término | Definición y aplicación en SafeWork |
+| :--- | :--- |
+| ABET Student Outcome 7 | Resultado de aprendizaje relativo a la adquisición y aplicación de nuevos conocimientos mediante estrategias apropiadas de aprendizaje. |
+| Accesibilidad | Características que permiten utilizar una interfaz a personas con distintas capacidades. En SafeWork se consideran etiquetas, contraste, controles táctiles y mensajes comprensibles; su conformidad integral requiere evaluación específica. |
+| Accidente de trabajo | Suceso relacionado con el trabajo que produce una lesión, alteración funcional, invalidez o muerte, conforme al marco normativo aplicable. El registro en SafeWork no sustituye una notificación oficial. |
+| Aggregate (agregado) | Conjunto de objetos del dominio cuya consistencia se protege a través de una raíz de agregado. |
+| API REST | Interfaz de servicios que permite a los clientes móviles intercambiar recursos y ejecutar operaciones mediante HTTP. |
+| APK | Paquete de instalación de una aplicación Android. La generación de un APK no implica su publicación en una tienda. |
+| Arquitectura hexagonal | Patrón que separa las reglas de negocio de las tecnologías externas mediante puertos y adaptadores. |
+| ASO | App Store Optimization. Técnicas para mejorar la presentación y descubrimiento de una aplicación en tiendas; no acredita su publicación. |
+| Asignación | Vinculación de un incidente con un miembro activo responsable de su atención. |
+| Autenticación | Verificación de la identidad de un usuario mediante sus credenciales o sesión. |
+| Autorización | Control de las operaciones permitidas según identidad, empresa, rol y participación en un incidente. |
+| Backend | Servicio que aplica las reglas de negocio, gestiona la autorización y persiste la información compartida por Android y Flutter. |
+| Bounded Context | Límite explícito dentro del cual un modelo de dominio posee significado consistente. SafeWork distingue IAM, Incident Management y Notification Management. |
+| C4 Model | Modelo de visualización de arquitectura que describe sistemas, contenedores, componentes y código mediante distintos niveles de abstracción. |
+| Command | Solicitud de una acción que puede modificar el estado del dominio, como asignar un incidente. |
+| Commit | Registro de cambios en un repositorio Git, identificado por un hash. |
+| Context Mapping | Representación de las relaciones entre los bounded contexts de un sistema. |
+| Criterio de aceptación | Condición observable que permite comprobar si una historia de usuario satisface un requisito. |
+| DDD | Domain-Driven Design. Enfoque de diseño que organiza el software en torno al conocimiento y los modelos del dominio. |
+| Domain Event | Hecho relevante del dominio que ya ocurrió, como el reporte o cierre de un incidente. |
+| DTO | Data Transfer Object. Estructura utilizada para intercambiar información entre capas o mediante la API. |
+| Employer (EMPLOYER) | Rol con facultades de administración de su empresa, asignación de responsables y revisión de resoluciones conforme a las reglas del sistema. |
+| Endpoint | Ruta de una API asociada a una operación y método HTTP. |
+| Entidad | Objeto de dominio cuya identidad permanece a través de cambios en sus atributos. |
+| EventStorming | Técnica colaborativa de exploración del dominio que identifica hechos, actores, acciones, problemas y límites del modelo. |
+| Evidencia | Archivo opcional asociado a un incidente. La versión TB2 admite un archivo JPEG, PNG o PDF de hasta 5 MB por incidente. |
+| Firebase Cloud Messaging (FCM) | Servicio de mensajería push. Su integración técnica en SafeWork requiere configuración externa para acreditar entrega efectiva. |
+| Flyway | Herramienta para versionar migraciones de base de datos. En el despliegue TB2 se realizó una migración controlada; no se afirma que el historial Flyway productivo esté reconciliado. |
+| Flutter | Framework de desarrollo de aplicaciones multiplataforma basado en Dart. SafeWork cuenta con un cliente Flutter probado en Android. |
+| Gherkin | Formato de especificación de escenarios mediante condiciones, acciones y resultados esperados (Given, When, Then). |
+| Git | Sistema de control de versiones distribuido utilizado para conservar y revisar el historial del código y del informe. |
+| GPS | Sistema de posicionamiento utilizado como fuente opcional de coordenadas; el usuario también puede proporcionar una ubicación textual. |
+| Historial de actividad | Registro de acontecimientos asociados a un incidente, que permite consultar actores, acciones y momentos de atención. |
+| IAM | Identity and Access Management. Contexto que gestiona cuentas, autenticación, empresas, membresías y acceso. |
+| Impact Mapping | Técnica que relaciona objetivos, actores, impactos y entregables para orientar los requisitos hacia resultados de negocio. |
+| Incidente laboral | Acontecimiento relacionado con el trabajo que puede afectar la seguridad. SafeWork utiliza el incidente como unidad de registro y seguimiento, sin reemplazar la clasificación legal de cada caso. |
+| Incidente: OPEN | Estado inicial de un reporte registrado. |
+| Incidente: ASSIGNED | Estado de un incidente con un responsable designado. |
+| Incidente: IN_PROGRESS | Estado de un incidente cuya atención ha comenzado. |
+| Incidente: PENDING_REVIEW | Estado de un incidente cuya resolución ha sido presentada para revisión del empleador. |
+| Incidente: CLOSED | Estado final alcanzado al aprobar una resolución. Una devolución para corrección ocurre antes del cierre. |
+| Jetpack Compose | Toolkit declarativo de interfaces de Android empleado por el cliente nativo. |
+| JWT | JSON Web Token. Formato de token utilizado en la autenticación de solicitudes; su uso no sustituye la autorización en el servidor. |
+| Kotlin | Lenguaje utilizado en el desarrollo del cliente Android nativo. |
+| Landing Page | Sitio web público que presenta la propuesta de valor, características y planes conceptuales de SafeWork; no ejecuta las operaciones privadas del producto. |
+| Lean UX | Enfoque de diseño de productos basado en supuestos, hipótesis, colaboración y aprendizaje mediante experimentos. |
+| Matriz LACX | Artefacto de colaboración utilizado en el curso para organizar y revisar la participación del equipo durante el desarrollo. |
+| Membresía | Relación de pertenencia de una cuenta a una empresa, cuya activación condiciona el acceso a operaciones de negocio. |
+| Mock-up | Representación visual de alta fidelidad de una interfaz, que muestra su apariencia prevista sin acreditar funcionamiento real. |
+| MySQL | Sistema gestor de bases de datos relacionales utilizado por el backend de SafeWork. |
+| Notificación in-app | Aviso consultable dentro de la aplicación, asociado a un destinatario autorizado y con estado de lectura persistente. |
+| Notificación push | Mensaje entregado mediante un servicio externo al dispositivo, incluso fuera de la vista de avisos, sujeto a permisos y configuración. |
+| OpenAPI | Especificación para describir las operaciones, parámetros y respuestas de una API HTTP. |
+| Product Backlog | Lista ordenada y evolutiva de elementos de trabajo, que incluye historias de usuario, historias técnicas y spikes. |
+| Prototipo interactivo | Artefacto de diseño que simula la navegación para explorar y validar la experiencia antes o durante la construcción. |
+| Pull Request | Solicitud de revisión e integración de cambios entre ramas de un repositorio. |
+| Resolución | Descripción de las acciones realizadas por el responsable de un incidente, que se presenta para revisión del empleador. |
+| Scrum | Marco de trabajo para desarrollar productos de manera iterativa e incremental. |
+| SEO | Search Engine Optimization. Técnicas orientadas a mejorar la indexación y presentación del contenido público de la Landing Page. |
+| Spike Story | Elemento de investigación destinado a reducir incertidumbre técnica antes de tomar una decisión de implementación. |
+| Sprint | Período de trabajo en el cual el equipo planifica y desarrolla un incremento del producto. |
+| SST | Seguridad y Salud en el Trabajo. Disciplina orientada a prevenir daños y proteger la salud de los trabajadores. |
+| Story Points | Estimación relativa del esfuerzo y complejidad de un elemento del backlog; no equivale directamente a horas ni acredita su finalización. |
+| TLS | Protocolo criptográfico que protege la comunicación en tránsito, utilizado en HTTPS y en la conexión configurada hacia la base de datos. |
+| Trazabilidad | Capacidad de relacionar requisitos, decisiones, cambios, pruebas y evidencias; en el dominio también permite reconstruir la atención de un incidente. |
+| Ubiquitous Language | Lenguaje compartido entre desarrolladores y participantes del dominio para evitar ambigüedad en requisitos, modelos y código. |
+| UI / UX | User Interface y User Experience. Interfaz de interacción y experiencia integral del usuario al utilizar un producto. |
+| User Flow | Diagrama de pasos, decisiones y resultados de un usuario al completar una tarea. |
+| User Persona | Representación sintética de un segmento objetivo basada en investigación, no un participante real de las pruebas. |
+| User Story | Requisito expresado desde la perspectiva de un usuario, con un objetivo, beneficio y criterios de aceptación. |
+| Validación funcional | Comprobación de que las operaciones del producto se comportan según los requisitos. |
+| Validación de usabilidad | Evaluación de la facilidad y efectividad de uso mediante tareas y evidencia de participantes representativos. |
+| Value Object | Objeto de dominio definido por sus valores, no por una identidad independiente. |
+| Wireflow | Representación que combina vistas de baja fidelidad con conexiones y acciones de navegación. |
+| Wireframe | Esquema de baja fidelidad que representa la organización de los elementos de una interfaz. |
+| Worker (WORKER) | Rol de trabajador que puede reportar y consultar incidentes autorizados y asumir la atención de los casos que se le asignan. |
+
 # Bibliografía
+
+Las referencias se organizan conforme a las tres categorías establecidas en el Anexo G del enunciado del curso. Se incluyen cuatro artículos científicos publicados en 2025 y clasificados en revistas Q1 o Q2 según SJR 2025, además de fuentes institucionales, metodológicas y tecnológicas. Los artículos sustentan decisiones y criterios de evaluación; sus resultados no constituyen evidencia de impacto o rendimiento propio de SafeWork.
+
+## Dominio de negocio
+
+CetApp GO. (s. f.-a). *Planes*. https://cetappgo.com/planes/
+
+CetApp GO. (s. f.-b). *Soluciones*. https://cetappgo.com/soluciones/
+
+Congreso de la República del Perú. (2011). *Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/462576-29783
+
+Instituto Nacional de Estadística e Informática. (2025). Los datos más resaltantes del panorama laboral del Perú en 2024. En *Infografía Estadística 2025, N.° 02* (p. 11). https://www.inei.gob.pe/media/difusion/infografias-estadisticas/2025/info02/files/basic-html/page11.html
+
+LAUS. (s. f.-a). *Preguntas frecuentes*. https://www.lausapp.com/preguntas-frecuentes
+
+LAUS. (s. f.-b). *Software de seguridad y salud en el trabajo*. https://www.lausapp.com/
+
+Ministerio de Trabajo y Promoción del Empleo. (2026). *Notificaciones de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales por actividad económica - 2025*. https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025
+
+Muralidhar, G., Vinoth, A., Uniyal, U., & Sen, K. N. (2025). Enhancing construction safety through workplace surveillance and systematic follow-ups. *American Journal of Industrial Medicine, 68*(S1), S98–S105. https://doi.org/10.1002/ajim.23703
+
+Newaz, M. T., Jefferies, M., & Ershadi, M. (2025). A critical analysis of construction incident trends and strategic interventions for enhancing safety. *Safety Science, 187*, Article 106865. https://doi.org/10.1016/j.ssci.2025.106865
+
+Superintendencia Nacional de Fiscalización Laboral. (2024, 2 de junio). *Más de 2 800 inspecciones de accidentes de trabajo realizó la Sunafil entre el 2023 y 2024*. https://www.gob.pe/institucion/sunafil/noticias/964567-mas-de-2-800-inspecciones-de-accidentes-de-trabajo-realizo-la-sunafil-entre-el-2023-y-2024
+
+Work Wallet. (s. f.-a). *Incident reporting*. https://www.work-wallet.com/modules/incident-reporting/
+
+Work Wallet. (s. f.-b). *What is included with Work Wallet's health and safety software?* https://www.work-wallet.com/faqs/what-is-included-with-work-wallets-health-and-safety-software/
+
+## Métodos y técnicas de ingeniería de software
+
+Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
+
+Jošt, G., & Taneski, V. (2025). State-of-the-art cross-platform mobile application development frameworks: A comparative study of market and developer trends. *Informatics, 12*(2), Article 45. https://doi.org/10.3390/informatics12020045
+
+Mahmud, T., Che, M., Ngu, A., & Yang, G. (2025). Why android app testing falls short: Empirical insights from open-source projects and a practitioner survey. *Empirical Software Engineering, 30*, Article 163. https://doi.org/10.1007/s10664-025-10726-x
+
+Nielsen, J. (1994, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+## Lenguajes, frameworks y herramientas
+
+Android Developers. (s. f.). *Jetpack Compose*. https://developer.android.com/compose
+
+Flutter. (s. f.). *Flutter architectural overview*. https://docs.flutter.dev/resources/architectural-overview
+
+NexoraPe. (2026a). *SafeWork Android* [Código fuente; commit d9b0c61]. GitHub. https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/tree/d9b0c61d04a778b46edfd6e192128d7aa45c49b0
+
+NexoraPe. (2026b). *SafeWork backend* [Código fuente; commit 72023e1]. GitHub. https://github.com/NexoraPe-1ACC0238-2620-4945/safework-backend/tree/72023e142c02e2ec327a4d641e0599acc0b3e367
+
+NexoraPe. (2026c). *SafeWork Flutter* [Código fuente; commit cee3c58]. GitHub. https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/tree/cee3c58e7b079e0426c78f1b9a6f5436d3981bee
+
+NexoraPe. (2026d). *SafeWork landing page* [Código fuente; commit 354e5ae]. GitHub. https://github.com/NexoraPe-1ACC0238-2620-4945/safework-landing-page/tree/354e5ae8e4e5595713fdf535eae96913604a05c3
+
+## Verificación de los artículos científicos requeridos
+
+Los cuartiles indicados corresponden a la clasificación SJR de 2025 de las revistas, no a una calificación individual de cada artículo. Se utilizan como evidencia de la selección de literatura reciente conforme al enunciado.
+
+| Artículo | Categoría del enunciado | Revista y cuartil SJR 2025 | Aplicación al proyecto |
+| :--- | :--- | :--- | :--- |
+| Muralidhar et al. (2025) | Dominio de negocio | [American Journal of Industrial Medicine — Q1, Public Health, Environmental and Occupational Health](https://www.scimagojr.com/journalsearch.php?q=28563&tip=sid) | Sustento del seguimiento sistemático de condiciones de riesgo y la coordinación de acciones correctivas. |
+| Newaz et al. (2025) | Dominio de negocio | [Safety Science — Q1, Safety Research](https://www.scimagojr.com/journalsearch.php?q=12332&tip=sid) | Sustento de la conservación de registros para estudiar patrones de incidentes y orientar intervenciones preventivas. |
+| Jošt y Taneski (2025) | Técnicas de desarrollo móvil | [Informatics — Q2, Human-Computer Interaction](https://www.scimagojr.com/journalsearch.php?q=21100897717&tip=sid) | Sustento de la evaluación del ecosistema multiplataforma y la elección de Flutter como segundo cliente. |
+| Mahmud et al. (2025) | Técnicas de desarrollo móvil | [Empirical Software Engineering — Q1, Software](https://www.scimagojr.com/journalsearch.php?q=18650&tip=sid) | Sustento de las pruebas automatizadas, la revisión de integración y la complementariedad de las pruebas manuales. |
 
 # Anexos
