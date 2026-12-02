@@ -167,15 +167,14 @@
     - [3.1.1. Style Guidelines](#311-style-guidelines)
       - [3.1.1.1. General Style Guidelines](#3111-general-style-guidelines)
         - [2.6.3.6.2. Bounded Context Database Design Diagram](#26362-bounded-context-database-design-diagram)
-- [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design-1)
-  - [3.1. Product design](#31-product-design-1)
-    - [3.1.1. Style Guidelines](#311-style-guidelines-1)
-      - [3.1.1.1. General Style Guidelines](#3111-general-style-guidelines-1)
+- [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
+  - [3.1. Product design](#31-product-design)
+    - [3.1.1. Style Guidelines](#311-style-guidelines)
+      - [3.1.1.1. General Style Guidelines](#3111-general-style-guidelines)
     - [3.1.2. Information Architecture](#312-information-architecture)
       - [3.1.2.1. Organization Systems](#3121-organization-systems)
       - [3.1.2.2. Labelling Systems](#3122-labelling-systems)
       - [3.1.2.3. SEO Tags and Meta Tags](#3123-seo-tags-and-meta-tags)
-      - [ASO (App Store Optimization — Google Play Store)](#aso-app-store-optimization--google-play-store)
       - [3.1.2.4. Searching Systems](#3124-searching-systems)
       - [3.1.2.5. Navigation Systems](#3125-navigation-systems)
     - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
@@ -2798,239 +2797,375 @@ Los nombres físicos y restricciones deben verificarse en el esquema MySQL.
 
 ## 3.1. Product design
 
-El diseño de **SafeWork** está orientado a facilitar el registro, la atención y el seguimiento de accidentes e incidentes laborales desde dispositivos móviles. La solución está dirigida principalmente a dos perfiles: **trabajadores**, que necesitan reportar situaciones de riesgo de forma rápida, y **personal de Seguridad y Salud en el Trabajo (SST)**, que debe revisar, asignar, atender y supervisar los casos recibidos.
+El diseño de SafeWork responde a las necesidades de Carla Méndez (personal SST) y José Ramírez (trabajador), identificadas en el capítulo II. Se plantea una experiencia móvil para registrar incidentes en el lugar de trabajo, consultar su evolución y coordinar su atención. Los roles operativos `WORKER` y `EMPLOYER` comparten la estructura de navegación; sus acciones disponibles dependen de su membresía, sus permisos y su participación en cada caso.
 
-La experiencia de usuario se plantea con un enfoque *mobile-first*: pantallas simples, acciones visibles, navegación táctil y formularios breves que permitan operar en fábricas, almacenes y obras de construcción. Asimismo, se consideran las capacidades propias de un teléfono, como cámara, ubicación GPS y notificaciones, además de mecanismos para registrar información cuando la conexión sea limitada. La landing page cumple una función complementaria de presentación del producto y acceso a la aplicación.
+La solución comprende una Landing Page informativa, una aplicación Android nativa desarrollada con Kotlin y Jetpack Compose y una aplicación multiplataforma desarrollada con Flutter y Dart. Los clientes móviles consumen el mismo servicio REST; el backend aplica las reglas de autorización y de transición de estados. La Landing Page comunica la propuesta de valor y no ejecuta las operaciones de negocio ni sustituye a los clientes móviles.
+
+Se adopta un enfoque mobile-first, con jerarquía visual, formularios breves, controles táctiles y retroalimentación ante errores. Se aprovechan la ubicación del dispositivo y la selección de archivos para facilitar el reporte. La versión TB2 requiere conexión a internet para las operaciones de negocio; el almacenamiento local de sesión no equivale a una cola de reportes offline. El ciclo implementado incorpora la asignación y reasignación, los comentarios, la presentación de una resolución y su revisión antes del cierre.
+
+En este capítulo se distingue entre la propuesta de diseño documentada en los artefactos originales y el refinamiento de la experiencia implementada. Los wireframes, mock-ups y diagramas originales se conservan como evidencia de la evolución del diseño. Las capturas de ejecución y los resultados de pruebas de las aplicaciones se presentan en el capítulo IV; no se consideran equivalentes a los artefactos de prototipado.
 
 ### 3.1.1. Style Guidelines
 
-Las guías de estilo establecen criterios comunes para la identidad visual, la legibilidad y la interacción de SafeWork. Su objetivo es lograr consistencia entre la landing page y las distintas pantallas móviles, evitando que el usuario deba aprender patrones diferentes para realizar tareas similares.
+Las guías de estilo establecen criterios de identidad, consistencia, accesibilidad y comportamiento de los componentes. Se busca que la experiencia sea reconocible entre la Landing Page y ambos clientes móviles, sin exigir que todos los productos utilicen la misma tecnología o exactamente los mismos valores de diseño. Android y Flutter emplean componentes Material 3; el sitio estático utiliza HTML, CSS y JavaScript.
 
 #### 3.1.1.1. General Style Guidelines
 
-**Tipografía**
+**Branding y tono de comunicación.** SafeWork utiliza una identidad asociada a la protección y seguridad laboral. El lenguaje visual emplea tonos violetas y neutros, símbolos relacionados con seguridad y componentes de bordes redondeados. El tono es serio, respetuoso, claro y sereno: evita expresiones alarmistas y proporciona instrucciones concretas cuando una operación no puede completarse. La aplicación apoya la gestión interna de incidentes; no sustituye las acciones de emergencia ni garantiza la prevención de accidentes.
 
-SafeWork utiliza una jerarquía tipográfica clara. Se considera **Raleway** para títulos y encabezados, por su apariencia moderna, y **Montserrat** para textos generales, descripciones y etiquetas, por su legibilidad. En las pantallas móviles, las fuentes deben respetar las opciones de tamaño y accesibilidad del dispositivo, conservando una diferenciación visible entre títulos, información y botones.
+**Tipografía.** En Android nativo se utilizan Raleway para encabezados y Montserrat para el cuerpo y las etiquetas. Las fuentes variables se empaquetan con el cliente. En Flutter, Montserrat es la familia base y Raleway se aplica a encabezados y títulos principales. La versión revisada de la Landing Page emplea Arial/Helvetica para el texto general y Georgia/Times New Roman en los énfasis de titulares. Esta diferencia corresponde al diseño web existente y no debe confundirse con la tipografía de los clientes móviles.
 
-**Colores principales**
+| Elemento | Android nativo | Flutter | Landing Page |
+| :--- | :--- | :--- | :--- |
+| Títulos | Raleway, negrita; títulos de 16–22 sp y encabezados de 24–32 sp | Raleway en headlineLarge, headlineMedium y titleLarge | Arial/Helvetica; énfasis en Georgia |
+| Texto general | Montserrat, 12–16 sp | Montserrat, escala Material | Arial/Helvetica, base 16 px |
+| Etiquetas | Montserrat semibold, 11–14 sp | Tema Material 3 | Texto breve y jerarquía semántica |
 
-La identidad visual se organiza alrededor del **violeta `#7B7DC1`**, empleado en acciones principales y elementos de marca; el **violeta secundario `#5A5CA0`**, usado en variaciones de componentes; y el **fondo oscuro `#0D0C22`**, acompañado de blancos y grises claros como `#FFFFFF`, `#E1E3EC` y `#888A9C` para mantener una lectura adecuada. Los mensajes de estado y prioridad de incidentes pueden apoyarse en colores de advertencia, atención y resolución, pero siempre deben mostrar también una etiqueta textual para no depender únicamente del color.
+**Colors.** La paleta siguiente se obtiene de las configuraciones de tema y de la hoja de estilos del código revisado. Los colores se emplean por función visual; las etiquetas textuales deben acompañar los estados y los errores.
 
-| Elemento | Criterio de diseño |
-| :--- | :--- |
-| Encabezados | Jerarquía visual destacada y títulos breves. |
-| Texto descriptivo | Contraste suficiente, tamaño adaptable y párrafos concisos. |
-| Botones principales | Color de marca, texto explícito y zona táctil cómoda. |
-| Tarjetas de incidentes | Número de caso, tipo, fecha, prioridad y estado claramente identificados. |
-| Formularios | Campos agrupados, etiquetas permanentes y validación comprensible. |
-| Mensajes de confirmación | Indicar si el reporte fue enviado, guardado localmente o requiere reintento. |
-| Alertas | Prioridad visual y redacción directa, sin depender solo de íconos. |
+| Uso | Android / Flutter | Landing Page |
+| :--- | :--- | :--- |
+| Acción primaria, modo claro | `#5A5CA0` | `#6056BD` |
+| Acción primaria, modo oscuro | `#BDBFFF` | No se acredita un tema oscuro seleccionable |
+| Fondo claro | `#F7F7FC` | `#FAFAF7` |
+| Fondo oscuro | `#0D0C22` | No aplica al tema general documentado |
+| Superficie clara | `#FFFFFF` | Superficies claras del sitio |
+| Superficie oscura | `#18172F` | No aplica al tema general documentado |
+| Acento de marca original | `#7B7DC1` en Android | Violeta y lavanda `#EEEDFF` |
+| Texto principal web | No aplica | `#19192F` |
+| Error y resolución | Colores semánticos Material y etiquetas de estado | Mensajes y controles con texto |
 
-**Estilo visual e interacción**
+**Spacing y componentes.** Se emplean agrupaciones visuales, separación entre campos y botones y contenedores de lectura clara. Android define formas de 8, 12, 16, 24 y 28 dp. Flutter emplea campos y botones de 14 píxeles lógicos de radio, tarjetas de 20, márgenes laterales de 20 y separación de 16 entre bloques en `PageBody`. Los botones FilledButton tienen tamaño mínimo de 48 × 52 y los OutlinedButton de 48 × 48 píxeles lógicos. En la web, la clase `.button` tiene altura mínima de 54 px (42 px en su variante pequeña); la estructura `.wrap` limita el ancho y se adapta al espacio disponible.
 
-La interfaz prioriza componentes de bordes suaves, espaciado consistente e íconos reconocibles. En el teléfono, la interacción se realiza mediante toques y gestos naturales, por lo que los botones y controles deben mantener superficies táctiles apropiadas y una separación que reduzca las pulsaciones accidentales. Las transiciones deben ser breves y aportar retroalimentación, sin bloquear el registro de un incidente.
+| Componente | Principio de diseño | Aplicación en SafeWork |
+| :--- | :--- | :--- |
+| Encabezado y marca | Identidad y orientación | Identificar el producto y la vista actual. |
+| Botón principal | Jerarquía y acción explícita | Reportar, crear empresa, iniciar trabajo o enviar resolución según contexto. |
+| Campo de formulario | Prevención de errores | Etiqueta, límites y mensaje de validación. |
+| Tarjeta de incidente | Reconocimiento y agrupación | Título, estado y ubicación; detalle y acciones según permisos. |
+| Diálogo | Confirmación y control | Confirmar operaciones delicadas y permitir cancelar. |
+| Indicador de carga | Visibilidad del estado del sistema | Informar que una operación se está procesando. |
+| Estado vacío y error | Recuperación y orientación | Explicar la ausencia de información, el conflicto o la conexión fallida y ofrecer una alternativa cuando corresponda. |
 
-**Accesibilidad y responsividad**
+**Inclusive Design y accesibilidad.** La propuesta considera texto legible, navegación identificable, controles con etiquetas, superficies táctiles apropiadas y mensajes que no dependen exclusivamente del color. La web incluye `lang`, enlace para saltar al contenido, atributos ARIA y estilos `:focus-visible`. Android emplea recursos de texto en inglés y español latinoamericano (`values-b+es+419`); Flutter dispone de locales `en` y `es`, textos bilingües y `Semantics` con región viva para errores. En Flutter el idioma inicial depende de la configuración de localización del dispositivo, con inglés como primer locale soportado; el código no fuerza inglés en todos los dispositivos. Se debe verificar por producto el comportamiento con lector de pantalla, tamaño de letra ampliado, contraste y navegación, sin afirmar una certificación de accesibilidad que no ha sido realizada. La Landing Page tiene inglés como idioma inicial y permite cambiar a español.
 
-Se busca mantener contraste entre fondo y texto, etiquetas claras para lectores de pantalla, indicadores de error comprensibles y compatibilidad con distintos tamaños de pantalla. La landing page adapta su distribución a resoluciones móviles y de escritorio; la aplicación organiza su contenido en vistas verticales, con navegación y controles accesibles al uso con una mano cuando resulte posible.
+**Seguridad y confianza.** La navegación y las acciones de negocio deben respetar la identidad y membresía activa. No se presentan reportes anónimos ni una selección pública de privilegios. Si se deniega el acceso a la ubicación, el usuario puede introducirla manualmente. La evidencia es opcional y se limita a un archivo JPEG, PNG o PDF de hasta 5 MB por incidente. La interfaz debe diferenciar la falta de conexión, un error de validación y una operación no autorizada. No debe comunicar que el reporte fue guardado localmente o sincronizado si el servidor no lo ha confirmado.
 
-**Seguridad y confianza en la experiencia**
-
-Como SafeWork gestiona información sensible sobre incidentes laborales, las pantallas deben mostrar únicamente los datos pertinentes para cada rol. Antes de acceder a cámara, ubicación o notificaciones, la aplicación debe explicar por qué se necesita el permiso y qué ocurrirá si el usuario lo rechaza. Las acciones delicadas, como cerrar o modificar un caso, deben ofrecer confirmación y retroalimentación.
+**Referencias de implementación:** [tema Android](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/app/src/main/java/com/nexorape/safework/core/designsystem/theme/Theme.kt), [tipografía Android](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/app/src/main/java/com/nexorape/safework/core/designsystem/theme/Typography.kt), [componentes y tema Flutter](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/blob/cee3c58e7b079e0426c78f1b9a6f5436d3981bee/lib/core/ui.dart) y [estilos web](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-landing-page/blob/354e5ae8e4e5595713fdf535eae96913604a05c3/styles.css).
 
 ### 3.1.2. Information Architecture
 
-La arquitectura de información de SafeWork permite que el usuario encuentre las opciones relevantes sin recorrer menús innecesarios. Se diferencian dos espacios: la **landing page**, dirigida a visitantes interesados en conocer la solución, y la **aplicación móvil**, destinada al registro y gestión operativa de incidentes.
+La arquitectura de información organiza los contenidos de acuerdo con las necesidades de los visitantes y los usuarios autenticados. En la Landing Page se prioriza el conocimiento de la propuesta; en las aplicaciones se prioriza la pertenencia a una empresa y las tareas de reporte y atención.
 
 #### 3.1.2.1. Organization Systems
 
-**Organización de la landing page**
+Se combinan una organización jerárquica (marca, título, información y acciones), secuencial (registro de cuenta, incorporación y tratamiento del incidente) y por tópicos (módulos de la aplicación). La información sobre eventos puede organizarse cronológicamente y los controles se muestran según el rol y estado del caso.
 
-La información se distribuye en secciones reconocibles: presentación de SafeWork, beneficios, funcionalidades, testimonios, planes, preguntas frecuentes y contacto. Las acciones **«Descargar App»** y **«Probar Demo»** se muestran como vías de acceso destacadas, de acuerdo con las historias de usuario contempladas para la landing.
-
-**Organización de la aplicación móvil**
-
-La navegación se estructura por módulos asociados con las funciones del sistema:
-
-| Módulo | Contenido principal | Perfil destinatario |
+| Producto / esquema | Organización | Ejemplo |
 | :--- | :--- | :--- |
-| Inicio | Resumen y accesos rápidos según rol. | Trabajador y SST. |
-| Reportar incidente | Formulario, descripción, evidencia fotográfica y ubicación. | Trabajador. |
-| Mis reportes | Casos propios, estado, responsable e historial. | Trabajador. |
-| Gestión de casos | Reportes recibidos, prioridad, filtros y asignación. | Personal SST. |
-| Notificaciones | Alertas de cambios de estado y nuevas asignaciones. | Trabajador y SST. |
-| Estadísticas | Indicadores y gráficos de incidentes. | SST o administrador autorizado. |
-| Ayuda | Preguntas frecuentes y asistencia. | Todos los usuarios. |
-| Perfil | Datos personales, preferencias y opciones de cuenta. | Todos los usuarios. |
+| Landing Page / jerárquico y por tópicos | Presentación, problema, aplicación, funcionamiento, público objetivo, descarga, planes, equipo y FAQ | El visitante identifica qué ofrece el producto y cómo acceder. |
+| Landing Page / secuencial | Explicación de uso e instalación | La página conduce hacia la información de descarga. |
+| Aplicaciones / por tópicos | Perfil, Empresa, Incidentes y Avisos | Navegación principal compartida. |
+| Aplicaciones / por audiencia | Acciones disponibles según membresía, rol y participación | El empleador puede asignar y revisar; el responsable puede atender. |
+| Aplicaciones / secuencial | Formulario de reporte y ciclo del incidente | Registro, asignación, atención, resolución y revisión. |
+| Aplicaciones / temporal | Actividades y notificaciones con fecha | Consulta de novedades y antecedentes del caso. |
 
-Esta organización permite que cada perfil visualice primero las tareas más frecuentes. Las funcionalidades disponibles dependen de los permisos del usuario y no solamente de la apariencia de la interfaz.
+| Módulo móvil | Contenido y propósito |
+| :--- | :--- |
+| Profile / Perfil | Información de cuenta, edición de perfil y opciones de sesión. |
+| Company / Empresa | Buscar o crear empresa, solicitar incorporación, consultar estado; para el empleador, gestionar solicitudes y miembros. |
+| Incidents / Incidentes | Listado, nuevo reporte, ubicación, detalle, evidencia y acciones colaborativas según autorización. |
+| Alerts / Avisos | Bandeja de notificaciones del destinatario, consulta y marcado de lectura. |
+
+Las secciones Incidentes y Avisos se habilitan para usuarios con acceso a la empresa; quienes todavía no tienen membresía activa se orientan al proceso de incorporación. No se presentan FAQ, chatbot ni un módulo separado de analítica móvil como funcionalidades comprobadas de ambos clientes. Las propuestas correspondientes permanecen identificadas en el Product Backlog.
 
 #### 3.1.2.2. Labelling Systems
 
-El sistema de etiquetado usa expresiones breves y comprensibles para los trabajadores y responsables de SST. Se evitan términos técnicos en las acciones de uso cotidiano.
+Las etiquetas relacionan cada opción con el objetivo del usuario. Se documentan equivalencias en inglés y español; las traducciones exactas pueden presentar diferencias menores entre clientes.
 
-**Etiquetas principales de la landing:** «Inicio», «Beneficios», «Planes», «Preguntas frecuentes», «Contacto», «Descargar App» y «Probar Demo».
+| Concepto | Inglés | Español |
+| :--- | :--- | :--- |
+| Acceso | Sign in | Iniciar sesión |
+| Registro | Create account | Crear cuenta |
+| Perfil | Profile | Perfil |
+| Organización | Company | Empresa |
+| Solicitud | Request membership / Request to join | Solicitar membresía / acceso |
+| Reportes | Incidents | Incidentes |
+| Nuevo caso | Report an incident / Report incident | Reportar incidente |
+| Datos de reporte | Title, Description, Location | Título, descripción, ubicación |
+| Ubicación opcional del dispositivo | Add current coordinates | Agregar coordenadas actuales |
+| Asignación | Assign incident / Reassign incident | Asignar / reasignar incidente |
+| Atención | Start work | Iniciar trabajo |
+| Resolución | Submit resolution | Enviar resolución |
+| Revisión | Approve and close / Return for correction | Aprobar y cerrar / devolver para corrección |
+| Comunicación | Comment / Add comment | Comentario / añadir comentario |
+| Avisos | Alerts / Notifications | Avisos / notificaciones |
+| Lectura | Mark as read | Marcar como leída |
 
-**Etiquetas principales en la aplicación:** «Iniciar sesión», «Registrarme», «Reportar incidente», «Mis reportes», «Gestión de casos», «Asignar responsable», «Notificaciones», «Ayuda» y «Mi perfil».
+El catálogo de estados se mantiene coherente con el lenguaje ubicuo y el modelo del dominio:
 
-**Etiquetas de estados:** «Abierto», «En proceso» y «Resuelto» o «Cerrado», según el estado definido para cada caso. Es importante mantener un solo catálogo de estados en la interfaz y en el servicio para evitar inconsistencias.
+| Estado de dominio | Etiqueta en inglés | Equivalente en español |
+| :--- | :--- | :--- |
+| `OPEN` | Open | Abierto |
+| `ASSIGNED` | Assigned | Asignado |
+| `IN_PROGRESS` | In progress | En progreso / en atención |
+| `PENDING_REVIEW` | Pending review | Pendiente de revisión |
+| `CLOSED` | Closed | Cerrado |
 
-**Etiquetas de formularios:** «Tipo de incidente», «Descripción», «Fecha», «Ubicación», «Adjuntar foto» y «Enviar reporte». Los mensajes de error deben señalar el campo afectado y la forma de corregirlo; por ejemplo: «Ingresa una descripción del incidente».
-
-La terminología se mantiene coherente con los conceptos documentados en los módulos de incidentes, asignaciones, notificaciones y perfiles de SafeWork.
+La devolución de una resolución regresa el caso a `IN_PROGRESS`; no se representa como un sexto estado. Los errores indican qué corregir y los estados no se comunican exclusivamente mediante color.
 
 #### 3.1.2.3. SEO Tags and Meta Tags
 
-Las técnicas de SEO se aplican principalmente a la **landing page**, ya que es el recurso público que pueden indexar los motores de búsqueda. Las pantallas privadas de la aplicación móvil no requieren indexación SEO; en ellas se priorizan nombres de pantalla, accesibilidad y navegación.
+La Landing Page es el recurso público indexable. El código revisado en el repositorio establece `lang="en"`, codificación UTF-8, título, descripción, viewport, color de tema e icono. Las páginas privadas de los clientes móviles no son páginas web indexables. La documentación distingue los valores presentes de los metadatos propuestos para cumplir las especificaciones del enunciado.
 
-Para la landing se considera un título descriptivo, una metadescripción enfocada en la propuesta de valor y una configuración *viewport* que permita visualizar correctamente el contenido en celulares. Un ejemplo de la estructura esperada es:
+| Elemento | Valor presente o propuesta |
+| :--- | :--- |
+| Title (presente) | SafeWork — Workplace safety from your phone |
+| Description (presente) | SafeWork: an Android app to report, handle and follow up on workplace incidents. A NexoraPe project. |
+| Viewport (presente) | width=device-width, initial-scale=1 |
+| Theme-color (presente) | `#0D0C22` |
+| Keywords (propuesto) | workplace safety, incident reporting, occupational safety, incident management, SafeWork |
+| Author (propuesto) | NexoraPe |
+| Description actualizada (propuesta TB2) | SafeWork connects workers and employers through mobile incident reporting, evidence, assignment, resolution review and in-app notifications. |
 
-```html
-<title>SafeWork | Gestión de incidentes laborales</title>
-<meta name="description" content="SafeWork facilita el reporte y seguimiento de incidentes laborales desde dispositivos móviles, con evidencias, alertas y gestión de casos.">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+Los metadatos Keywords y Author y la descripción actualizada son propuestas de mejora; no se afirma que ya estén publicados. La descripción web y sus instrucciones de descarga todavía se refieren al flujo anterior de registro por invitación. El ajuste de estos elementos debe coordinarse con la revisión del despliegue de la Landing Page en el capítulo IV.
 
-```
-#### ASO (App Store Optimization — Google Play Store)
-* **App Title:** SafeWork — Gestión de Incidentes SST
-* **App Subtitle / Short Description:** Reporte de incidentes laborales, geolocalización y seguimiento preventivo en tiempo real.
-* **Keywords / Search Tags:** seguridad laboral, SST, reporte de incidentes, prevención de riesgos, salud ocupacional, seguridad industrial, gestión de emergencias.
-* **Long Description:** SafeWork digitaliza la gestión de Seguridad y Salud en el Trabajo (SST) conectando a trabajadores operativos y supervisores en tiempo real. Permite reportar incidentes y condiciones inseguras en campo con coordenadas GPS, asignar responsables, dar seguimiento a acciones correctivas y recibir alertas instantáneas para prevenir accidentes laborales.
+**ASO (App Store Optimization).** La siguiente ficha es una propuesta de comunicación para una eventual distribución pública. No implica que la aplicación se encuentre publicada en Google Play o en App Store.
 
+| Elemento | Inglés (propuesta) | Español latinoamericano (propuesta) |
+| :--- | :--- | :--- |
+| App title | SafeWork | SafeWork |
+| App subtitle / short description | Report and follow up on workplace incidents. | Reporta y da seguimiento a incidentes laborales. |
+| App keywords | workplace safety, incidents, evidence, assignment, resolution | seguridad laboral, SST, incidentes, evidencias, asignación, resolución |
+| App description | Report incidents with a location and optional evidence. Join your company, coordinate incident handling, submit and review resolutions, and check in-app notifications. Internet access and appropriate permissions are required. | Reporta incidentes con ubicación y evidencia opcional. Incorpórate a tu empresa, coordina su atención, presenta y revisa resoluciones y consulta avisos dentro de la aplicación. Se requiere conexión y permisos adecuados. |
 
-Además, las imágenes informativas deben contar con texto alternativo y los encabezados deben seguir una jerarquía semántica. Cuando la landing tenga una dirección pública definitiva, se podrán incorporar metadatos de vista previa para redes sociales y la URL canónica correspondiente. El fragmento mostrado define el criterio de diseño; su presencia en el código desplegado debe comprobarse con el repositorio de la landing.
+**Referencia:** [index.html de la Landing Page](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-landing-page/blob/354e5ae8e4e5595713fdf535eae96913604a05c3/index.html).
 
 #### 3.1.2.4. Searching Systems
 
-SafeWork contempla mecanismos de búsqueda destinados a reducir el tiempo de localización de información dentro de la aplicación móvil:
+Los sistemas de búsqueda permiten localizar empresas e incidentes sin recorrer manualmente grandes listas. La funcionalidad debe documentarse por cliente, porque la presencia de un mecanismo en Flutter no acredita por sí sola su implementación equivalente en Android nativo.
 
-- **Búsqueda de reportes:** el personal SST puede introducir palabras clave, nombres o tipos de incidente y visualizar los casos coincidentes.
-- **Filtros de gestión:** los casos se pueden organizar por estado y otros criterios relevantes, como prioridad o fecha, según los datos disponibles.
-- **Búsqueda en preguntas frecuentes:** el usuario puede escribir términos específicos, por ejemplo «GPS», para localizar respuestas de ayuda.
-- **Ausencia de resultados:** cuando no existan coincidencias, la interfaz debe mostrar «No se encontraron resultados» y permitir limpiar el filtro o modificar la búsqueda.
+| Contexto | Android nativo | Flutter |
+| :--- | :--- | :--- |
+| Empresas | Búsqueda por nombre y selección del resultado para solicitar membresía | Búsqueda por nombre y navegación de resultados adicionales |
+| Incidentes | Listado, consulta del detalle y actualización; no se acredita un buscador general equivalente al de Flutter | Campo Search incidents, filtros por los cinco estados y opción Assigned to me |
+| Avisos | Bandeja del usuario y consulta de novedades | Bandeja del usuario, actualización y estado de lectura |
+| FAQ móvil | No acreditada | No acreditada |
 
-Los requisitos de búsqueda se encuentran contemplados en las historias de usuario **US35** y **US37**. La implementación final y sus capturas se documentarán con las evidencias de desarrollo correspondientes.
+En la Landing Page se dispone de navegación por secciones y preguntas frecuentes desplegables; no se afirma la existencia de un buscador de FAQ. En los clientes, cuando no hay resultados, la experiencia debe permitir revisar los criterios de búsqueda o retornar al listado, según las opciones disponibles. Las historias US35, US39 y US37 se mantienen relacionadas con estas capacidades o propuestas, con sus respectivos estados de trazabilidad.
 
 #### 3.1.2.5. Navigation Systems
 
-**Navegación de la landing page:** un menú adaptable permite desplazarse a las secciones de información y acceder a los botones de descarga, demostración o contacto. En pantallas pequeñas se prioriza un menú desplegable y botones táctiles visibles.
+La navegación web usa un encabezado con enlaces a la aplicación, funcionamiento, equipo y planes, además de llamadas a la acción hacia la descarga. Los planes se detallan en páginas independientes y son propuestas comerciales, no suscripciones activas. La página incluye acceso a preguntas frecuentes y un enlace para volver al inicio.
 
-**Navegación de la aplicación móvil:** el ingreso comienza con autenticación y conduce a una pantalla inicial específica para cada rol. El trabajador dispone de acceso prioritario a «Reportar incidente» y «Mis reportes»; el personal SST cuenta con accesos a «Gestión de casos», «Notificaciones» y, cuando corresponda, «Estadísticas». Las funciones secundarias se ubican en secciones de ayuda o perfil.
+En ambos clientes móviles, la autenticación conduce a una estructura principal con navegación inferior: Perfil, Empresa, Incidentes y Avisos. La aplicación orienta a Empresa cuando la membresía no está activa y a Perfil cuando corresponde. Los módulos operativos se habilitan según el acceso a la empresa. El detalle del incidente proporciona acceso contextual a las evidencias, responsable, comentarios, historial y acciones autorizadas. El responsable presenta una resolución desde el detalle; el empleador la revisa y decide aprobar o devolver. El usuario puede regresar al listado y consultar los resultados confirmados por el servidor.
 
-**Navegación contextual:** desde una tarjeta de reporte, el usuario puede abrir el detalle del caso. Si cuenta con permisos, puede asignar responsables o actualizar su estado sin perder el contexto del incidente consultado.
+| Situación | Ruta de navegación |
+| :--- | :--- |
+| Cuenta nueva | Registro → autenticación → Empresa → crear empresa o solicitar membresía. |
+| Usuario activo | Autenticación / restauración de sesión → Perfil → módulo seleccionado. |
+| Reporte | Incidentes → nuevo reporte → confirmación → listado o detalle → evidencia opcional. |
+| Atención | Incidentes → detalle → asignación/reasignación por empleador → inicio por responsable → resolución → revisión. |
+| Aviso | Avisos → consultar mensaje → marcar como leída. |
+| Error de red o sesión | Mostrar error y orientar a actualización, reintento o inicio de sesión según corresponda. |
 
-**Continuidad del proceso:** antes de salir de un formulario con información ingresada, la aplicación debe advertir sobre los datos sin guardar. Cuando se contemple trabajo sin conexión, debe diferenciar claramente entre un registro local pendiente y un reporte sincronizado.
+**Referencias:** [navegación Android](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/app/src/main/java/com/nexorape/safework/core/navigation/SafeWorkNavigation.kt), [navegación Flutter](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/blob/cee3c58e7b079e0426c78f1b9a6f5436d3981bee/lib/app.dart) y [vista de incidentes Flutter](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-flutter/blob/cee3c58e7b079e0426c78f1b9a6f5436d3981bee/lib/incidentmanagement/presentation/incident_page.dart).
 
 ### 3.1.3. Landing Page UI Design
 
-La landing page de SafeWork está orientada a presentar el problema de la gestión manual de incidentes laborales y explicar cómo una aplicación móvil facilita el registro de reportes, la captura de evidencia y la comunicación entre trabajadores y personal SST. El diseño debe ser claro, responsivo y dirigir al visitante hacia una acción concreta.
+El sitio estático presenta la propuesta de SafeWork y orienta al visitante hacia el conocimiento del producto. Su diseño se basa en la jerarquía del contenido, la lectura en escritorio y móvil y llamadas a la acción comprensibles. Los wireframes y mock-ups existentes documentan la propuesta previa; deben contrastarse con las vistas del sitio desplegado. La versión revisada del repositorio tiene un control de descarga deshabilitado mientras no se publique un APK verificable; no se presenta como una descarga operativa. Los testimonios, planes y beneficios mostrados en artefactos de diseño no acreditan clientes reales, transacciones o resultados de impacto.
+
+Repositorio: [safework-landing-page](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-landing-page). Dirección pública indicada en su documentación: [Landing Page SafeWork](https://nexorape-1acc0238-2620-4945.github.io/safework-landing-page/). La comprobación del despliegue y de los enlaces efectivos se documenta en el capítulo IV.
 
 #### 3.1.3.1. Landing Page Wireframe
 
-El wireframe define la distribución inicial de los bloques de contenido antes de aplicar los detalles visuales. Se consideran las siguientes zonas: encabezado con identidad y menú; sección principal con mensaje de valor y llamada a la acción; beneficios relacionados con rapidez, cámara, GPS y notificaciones; presentación de funciones; testimonios; planes; preguntas frecuentes; y contacto.
+Los wireframes originales representan la organización de la página antes de aplicar los estilos definitivos. Se conservan las ocho láminas del repositorio. La propuesta distribuye la presentación, beneficios, funcionamiento, información comercial y contacto mediante bloques reconocibles y una lectura progresiva. En un ancho reducido, el contenido debe adaptarse sin obligar al visitante a desplazarse horizontalmente. El diseño incluye recorridos hacia la información de acceso a la aplicación y hacia las preguntas frecuentes.
 
-En la vista móvil, estos elementos se organizan principalmente en una columna para facilitar el desplazamiento vertical. Los testimonios y planes pueden incorporar tarjetas deslizables; las preguntas frecuentes se presentan en formato acordeón, conforme a las historias de usuario **US03**, **US42** y **US43**.
+![Landing Page Wireframe — lámina 1](assets/Cap-3/Landing-Wireframe-1.png)
 
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-1.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-2.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-3.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-4.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-5.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-6.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-7.png)
-![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-8.png)
+![Landing Page Wireframe — lámina 2](assets/Cap-3/Landing-Wireframe-2.png)
+
+![Landing Page Wireframe — lámina 3](assets/Cap-3/Landing-Wireframe-3.png)
+
+![Landing Page Wireframe — lámina 4](assets/Cap-3/Landing-Wireframe-4.png)
+
+![Landing Page Wireframe — lámina 5](assets/Cap-3/Landing-Wireframe-5.png)
+
+![Landing Page Wireframe — lámina 6](assets/Cap-3/Landing-Wireframe-6.png)
+
+![Landing Page Wireframe — lámina 7](assets/Cap-3/Landing-Wireframe-7.png)
+
+![Landing Page Wireframe — lámina 8](assets/Cap-3/Landing-Wireframe-8.png)
+
+*Nota.* Artefactos originales del equipo. Para la revisión del entregable, se deben identificar las variantes Desktop Web Browser y Mobile Web Browser en el archivo de Figma y comprobar que las ocho láminas sean legibles en el PDF. No se acredita una variante adicional únicamente por el nombre de un archivo.
 
 #### 3.1.3.2. Landing Page Mock-up
 
-El mock-up muestra el resultado visual esperado de la landing, aplicando la identidad de SafeWork: jerarquía tipográfica, paleta de violetas y tonos oscuros, componentes consistentes y botones de acción destacados. La sección principal debe hacer comprensible la propuesta de valor; las tarjetas de funcionalidades y los testimonios deben mantener legibilidad en dispositivos pequeños.
+Los mock-ups representan la propuesta visual de la Landing Page y conservan la jerarquía de los wireframes. Los elementos de marca, las tarjetas y las llamadas a la acción permiten diferenciar información del producto y opciones de navegación. Se preservan las ocho láminas originales como evidencia del proceso de diseño. La versión web implementada utiliza una paleta y familias tipográficas específicas, documentadas en 3.1.1.1; las diferencias respecto al diseño inicial deben identificarse durante la comparación de las vistas implementadas.
 
-Se contemplan acciones como **«Descargar App»**, **«Probar Demo»** y **«Contacto»**, además de la representación visual de las funcionalidades móviles de reporte con cámara, GPS y notificaciones. La visualización de planes debe permitir comparar alternativas sin saturar la pantalla.
+![Landing Page Mock-up — lámina 1](assets/Cap-3/Landing-MockUp-1.png)
 
-<img width="660" height="343" alt="Image" src="assets/Cap-3/Landing-MockUp-1.png" />
-<img width="656" height="473" alt="Image" src="assets/Cap-3/Landing-MockUp-2.png" />
-<img width="661" height="564" alt="Image" src="assets/Cap-3/Landing-MockUp-3.png" />
-<img width="656" height="555" alt="Image" src="assets/Cap-3/Landing-MockUp-4.png" />
-<img width="655" height="316" alt="Image" src="assets/Cap-3/Landing-MockUp-5.png" />
-<img width="659" height="530" alt="Image" src="assets/Cap-3/Landing-MockUp-6.png" />
-<img width="658" height="560" alt="Image" src="assets/Cap-3/Landing-MockUp-7.png" />
-<img width="657" height="210" alt="Image" src="assets/Cap-3/Landing-MockUp-8.png" />
+![Landing Page Mock-up — lámina 2](assets/Cap-3/Landing-MockUp-2.png)
+
+![Landing Page Mock-up — lámina 3](assets/Cap-3/Landing-MockUp-3.png)
+
+![Landing Page Mock-up — lámina 4](assets/Cap-3/Landing-MockUp-4.png)
+
+![Landing Page Mock-up — lámina 5](assets/Cap-3/Landing-MockUp-5.png)
+
+![Landing Page Mock-up — lámina 6](assets/Cap-3/Landing-MockUp-6.png)
+
+![Landing Page Mock-up — lámina 7](assets/Cap-3/Landing-MockUp-7.png)
+
+![Landing Page Mock-up — lámina 8](assets/Cap-3/Landing-MockUp-8.png)
+
+*Nota.* La comparación final Desktop/Mobile requiere revisar las vistas correspondientes en Figma y en el sitio desplegado. El control de descarga, los textos de registro y el alcance de los dos clientes deben ser consistentes con la versión final del producto, sin presentar como activas opciones que no estén habilitadas.
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
-El diseño UX/UI de la aplicación móvil se centra en reducir el tiempo necesario para reportar y gestionar un incidente. Las interacciones están pensadas para usuarios que pueden encontrarse en campo, con atención dividida, condiciones variables de conectividad y necesidad de registrar información de manera inmediata.
-
-La solución comprende flujos diferenciados para **trabajador** y **personal SST**, con funciones de autenticación, registro de incidentes, captura de evidencia, seguimiento de estados, asignaciones, alertas, ayuda, perfil y análisis de información según permisos.
+El diseño móvil se orienta a los objetivos de José Ramírez, que necesita reportar y consultar el avance de un incidente, y Carla Méndez, que necesita organizar la atención y revisar las resoluciones. Ambos clientes comparten los recorridos de autenticación, empresa, gestión de incidentes y notificaciones. El diseño considera rutas exitosas y alternativas de error, sin asumir que la conectividad siempre está disponible.
 
 #### 3.1.4.1. Mobile Applications Wireframes
 
-Los wireframes de SafeWork representan la distribución funcional de sus pantallas principales sin depender todavía de colores, imágenes o efectos visuales. Las vistas prioritarias que deben documentarse son:
+La lámina original de wireframes contiene siete vistas: inicio de sesión, perfil, empresa sin asignar, listado de incidentes, formulario de reporte, detalle para el empleador y notificaciones. Permite reconocer la distribución general de componentes y la navegación inferior de SafeWork. Se conserva como base visual común; el texto del detalle antiguo propone un cierre directo y debe distinguirse del flujo TB2 con revisión de resolución.
 
-| Pantalla | Elementos principales |
-| :--- | :--- |
-| Registro e inicio de sesión | Datos de acceso, recuperación de contraseña y validaciones. |
-| Inicio del trabajador | Acceso rápido a nuevo reporte, casos recientes y notificaciones. |
-| Formulario de reporte | Tipo de incidente, descripción, cámara, ubicación y envío. |
-| Mis reportes | Listado e indicadores de estado de los casos propios. |
-| Detalle de reporte | Información, fotografías, ubicación, responsable e historial. |
-| Inicio de personal SST | Acceso a casos recibidos y reportes prioritarios. |
-| Gestión y asignación | Filtros, búsqueda, detalle del caso y selección de responsable. |
-| Notificaciones y ayuda | Alertas y preguntas frecuentes consultables. |
-| Perfil y configuración | Información personal y preferencias de uso. |
-| Estadísticas | Indicadores y gráficos adaptados al tamaño del dispositivo. |
+![Wireframes originales de las siete vistas móviles de SafeWork](assets/Cap-3/Mobile-Wireframes.png)
 
-En el formulario de incidentes se debe destacar la acción de registrar el caso, facilitar la captura de evidencia y mostrar validaciones inmediatas. En las pantallas de SST, la información debe jerarquizarse según urgencia y estado para agilizar la atención.
+| Vista | Propósito | Refinamiento TB2 |
+| :--- | :--- | :--- |
+| Inicio de sesión | Acceder a la cuenta | Registro autónomo, validaciones y recuperación sujeta a disponibilidad del servicio de correo. |
+| Perfil | Consultar y modificar información de cuenta | Cambio de contraseña, sesión y acceso según membresía. |
+| Empresa | Crear o buscar organización | Solicitud, estado de incorporación y gestión de miembros por empleador. |
+| Incidentes | Consultar reportes | Cinco estados y opciones de consulta según acceso. |
+| Reportar incidente | Registrar título, descripción y ubicación | Coordenadas opcionales; adjuntar evidencia en el detalle del incidente registrado. |
+| Detalle | Consultar información y operar el caso | Asignar, reasignar, iniciar, comentar, enviar resolución, aprobar o devolver e historial. |
+| Notificaciones | Consultar novedades | Distinción entre leídas y no leídas; persistencia de lectura. |
 
-![Mobile App Wireframes - Flujo Trabajador y Supervisor SST](assets/Cap-3/Mobile-Wireframes.png)
+Los cambios requieren actualizar las vistas de Figma correspondientes, incluidas las variantes de membresía pendiente, incidente pendiente de revisión y devolución. La lámina original no sustituye estas variantes ni acredita por sí sola su prototipado para los dos clientes.
 
 #### 3.1.4.2. Mobile Applications Wireflow Diagrams
 
-Los wireflows muestran cómo se relacionan las pantallas con las acciones que realiza el usuario. En SafeWork se distinguen el proceso de creación de un reporte y el proceso de revisión y asignación de casos.
+Los wireflows vinculan las vistas de baja fidelidad con las acciones del usuario. La documentación original contiene los siguientes diagramas de recorrido; se conservan para mostrar la evolución del diseño. Son diagramas de flujo funcional, no wireflows completos con todas las vistas conectadas.
 
-**Recorrido de registro de incidentes (trabajador):**
+**Recorrido original de registro de incidentes — trabajador**
 
-![Flujo Trabajador](assets/Cap-3/Worker-Incident.png)
+![Recorrido original de reporte del trabajador](assets/Cap-3/Worker-Incident.png)
 
-**Recorrido de atención (personal SST):**
+El recorrido propone agregar foto y ubicación y guardar un reporte pendiente de sincronización si no hay conexión. En TB2 la ubicación textual es obligatoria, las coordenadas y la evidencia son opcionales y no se implementó la sincronización offline. El flujo refinado contempla revisar la conexión, comprobar si una solicitud llegó al servidor y reintentar cuando corresponda.
 
-![Supervisor SST](assets/Cap-3/SST-Atention.png)
+**Recorrido original de atención — personal SST**
 
-Estos diagramas describen el recorrido funcional. Para completar el entregable de wireflow, se deben acompañar con las **pantallas conectadas visualmente** mediante flechas y puntos de interacción dentro de la herramienta de diseño.
+![Recorrido original de atención SST](assets/Cap-3/SST-Atention.png)
+
+El recorrido original presenta la asignación y actualización genérica del estado. La versión TB2 separa las responsabilidades del empleador y del responsable: asignación, inicio, resolución, revisión y cierre o devolución.
+
+**Refinamiento de los wireflows para Android y Flutter**
+
+| User goal | Persona | Secuencia de wireframes que debe conectarse | Ruta alternativa |
+| :--- | :--- | :--- | :--- |
+| WF01 — Acceder y gestionar la cuenta | Carla / José | Inicio de sesión → registro cuando corresponda → Perfil o Empresa | Campos inválidos, credenciales incorrectas, sesión expirada. |
+| WF02 — Incorporarse a una empresa | Carla / José | Empresa → crear o buscar → solicitud → estado pendiente → aprobación → acceso activo | Sin resultados, rechazo de solicitud o acceso no activo. |
+| WF03 — Reportar y atender un incidente | Carla / José | Incidentes → formulario → detalle y evidencia opcional → asignación → atención → resolución → revisión → historial | Validación, permiso GPS denegado, conexión fallida, devolución de resolución. |
+| WF04 — Consultar novedades | Carla / José | Avisos → listado → mensaje → marcado de lectura → actualización | Bandeja vacía o error de consulta; la entrega push depende de configuración externa. |
+
+Estas secuencias describen el diseño refinado para ambas aplicaciones. Para cumplir la evidencia formal del enunciado, cada wireflow debe vincular los wireframes reales en Lucidchart/Overflow y exportarse como imagen legible. Los diagramas de texto anteriores y la tabla no acreditan por sí solos dicha exportación.
 
 #### 3.1.4.3. Mobile Applications Mock-ups
 
-Los mock-ups desarrollan la apariencia final de las pantallas móviles con la identidad de SafeWork. Los componentes deben mantener consistencia en colores, tipografía, espaciado, botones, campos y tarjetas informativas.
+Los mock-ups originales aplican los estilos de marca a las siete vistas principales. Se observa el uso de violeta, superficies claras, botones destacados, tarjetas, etiquetas de estado y una barra inferior de navegación. Los ejemplos de nombres, reportes y avisos ilustran el diseño; no constituyen evidencia de usuarios reales ni registros productivos.
 
-En el **inicio del trabajador**, el botón «Reportar incidente» debe ser la acción más visible. En **Mis reportes**, cada tarjeta muestra información útil para reconocer el caso y su estado. En la **gestión SST**, el diseño prioriza la búsqueda, los filtros, la urgencia y las acciones de asignación. Los permisos de cámara y ubicación deben explicarse con mensajes claros, y las alertas deben diferenciar los cambios de estado de las nuevas asignaciones.
+![Mock-ups originales de las siete vistas móviles de SafeWork](assets/Cap-3/Mobile-Mockups.png)
 
-**Evidencia de diseño:** insertar los mock-ups de las pantallas móviles principales y, de ser posible, una comparación entre vistas de trabajador y SST. Cada imagen debe incluir una descripción breve de su función.
+El refinamiento TB2 mantiene la estructura visual del conjunto y extiende el detalle de incidentes con evidencia, asignación y reasignación de responsable, comentarios, envío de resolución, devolución, aprobación e historial. También contempla estados de membresía y lectura de notificaciones. Las variantes que deben incorporarse al archivo de diseño para ambos clientes incluyen:
 
-![Mobile App Mockups - Flujo Trabajador y Supervisor SST](assets/Cap-3/Mobile-Mockups.png)
+| Grupo de mock-ups | Variantes de diseño relevantes |
+| :--- | :--- |
+| Identidad y cuenta | Registro, inicio de sesión, perfil y cambio de contraseña. |
+| Empresa | Búsqueda, creación, solicitud pendiente, aprobación y listado de miembros. |
+| Incidentes | Listado, formulario, detalle, evidencia adjunta, asignación, atención, resolución, revisión y cierre. |
+| Notificaciones | Bandeja vacía, avisos no leídos y leídos. |
+| Estados de interacción | Carga, error de validación, error de conexión, permiso de ubicación denegado y confirmación de acciones. |
+
+La implementación nativa y multiplataforma comparte los principales patrones de interacción y la identidad de marca, pero no se afirma que todas las variantes del archivo de Figma estén actualizadas ni que la disposición sea idéntica en ambos clientes. Las capturas reales de Android y Flutter del capítulo IV permitirán comparar el diseño con las vistas ejecutadas.
 
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
-Los diagramas de flujo de usuario detallan las decisiones, validaciones y resultados que pueden presentarse durante la ejecución de una tarea. Su finalidad es comprobar que el proceso sea entendible y contemple tanto rutas exitosas como situaciones de error.
+Los user flows describen las decisiones, validaciones y resultados de una tarea, incluyendo happy paths y unhappy paths. Se conservan los dos diagramas anteriores como antecedentes; no constituyen la definición vigente del proceso de negocio.
 
-**Flujo del trabajador al reportar un incidente:**
+**Flujo original del trabajador al reportar un incidente**
 
-![Supervisor SST](assets/Cap-3/Worker-Report.png)
+![User flow original de reporte](assets/Cap-3/Worker-Report.png)
 
+**Flujo original del personal SST al gestionar un reporte**
 
-**Flujo del personal SST al gestionar un reporte:**
+![User flow original de gestión SST](assets/Cap-3/SST-Report.png)
 
-![Supervisor SST](assets/Cap-3/SST-Report.png)
+La ruta de guardado y sincronización offline del primer diagrama queda fuera del alcance implementado. El segundo diagrama debe incorporar la autorización por rol y la revisión de resolución antes de cerrar. En TB2 se establecen los siguientes cuatro recorridos refinados, comunes a Android y Flutter, con trazabilidad hacia las historias de usuario del capítulo II.
 
-Estos flujos son la base para revisar la lógica de uso y definir casos de prueba; la validación de cada comportamiento se documentará en la etapa de implementación.
+**UF01 — Autenticación y perfil.** User goal: ingresar con una cuenta propia y administrar sus datos. Personas: Carla y José. Historias relacionadas: US04, US08, US19 y US30; recuperación US07 condicionada a correo.
+
+| Paso | Happy path | Unhappy path |
+| :--- | :--- | :--- |
+| 1 | Abrir la aplicación y registrar una cuenta si es necesario. | Mostrar validaciones ante datos inválidos. |
+| 2 | Iniciar sesión con credenciales válidas. | Informar credenciales incorrectas o falta de conexión; no habilitar acciones protegidas. |
+| 3 | Mostrar Perfil o Empresa según la membresía. | Ante sesión expirada, volver a autenticación. |
+| 4 | Consultar o editar perfil y gestionar contraseña o sesión. | Informar errores de actualización sin presentar una operación fallida como exitosa. |
+
+**UF02 — Gestión de empresas y membresías.** User goal: incorporarse a una organización y habilitar las operaciones correspondientes. Personas: Carla y José. Historias relacionadas: US04, US06 y US19, según el refinamiento de identidad y pertenencia.
+
+| Paso | Happy path | Unhappy path |
+| :--- | :--- | :--- |
+| 1 | Acceder a Empresa. Crear una organización o buscar una existente. | Sin coincidencias, revisar la búsqueda; ante conflicto, actualizar. |
+| 2 | El trabajador solicita membresía. | Evitar solicitudes pendientes duplicadas; informar estado. |
+| 3 | El empleador revisa y aprueba la solicitud. | Si la rechaza, el trabajador permanece sin acceso operativo. |
+| 4 | Actualizar el perfil o iniciar sesión nuevamente si la aplicación lo solicita. | Si la membresía no está activa, mantener restringidos Incidentes y Avisos. |
+
+**UF03 — Gestión colaborativa de incidentes.** User goal: reportar un incidente, coordinar su atención y verificar su resolución. Personas: Carla y José. Historias relacionadas: US09, US10, US12, US13, US14, US15, US16, US23, US24, US25, US26, US27 y US36.
+
+| Paso | Happy path | Unhappy path |
+| :--- | :--- | :--- |
+| 1 | Abrir Incidentes y completar título, descripción y ubicación. | Si faltan datos, corregir el formulario. Si no hay GPS, escribir la ubicación. |
+| 2 | Enviar el reporte y confirmar registro `OPEN`; adjuntar evidencia opcional en el detalle. | Ante falta de conexión, no prometer guardado offline; comprobar si el reporte se registró antes de reintentar. Rechazar archivo inválido o superior a 5 MB. |
+| 3 | El empleador asigna un miembro activo de la empresa; estado `ASSIGNED`. | Si no tiene permiso o no hay un miembro elegible, no efectuar la asignación. |
+| 4 | El responsable inicia el trabajo; estado `IN_PROGRESS`. | Si cambió el responsable o estado, actualizar el caso antes de continuar. |
+| 5 | Los participantes autorizados pueden comentar y consultar el historial. El empleador puede reasignar un incidente asignado o en atención, retornando a `ASSIGNED`. | Una persona sin autorización no puede ejecutar las acciones protegidas. |
+| 6 | El responsable envía la resolución; estado `PENDING_REVIEW`. | Si el texto no es válido o el estado no permite la operación, corregir o actualizar. |
+| 7 | El empleador aprueba y cierra; estado `CLOSED`. | Si devuelve la resolución con motivo, el estado retorna a `IN_PROGRESS` y el responsable puede corregir y presentar una nueva resolución. |
+| 8 | Consultar el historial y las acciones registradas. | Si la consulta falla, actualizar sin modificar el estado del caso. |
+
+**UF04 — Notificaciones.** User goal: reconocer las novedades correspondientes a su cuenta y mantener el control de lectura. Personas: Carla y José. Historias relacionadas: US22, US21 y US38 (estas dos últimas condicionadas a la configuración de entrega push).
+
+| Paso | Happy path | Unhappy path |
+| :--- | :--- | :--- |
+| 1 | Acceder a Avisos con membresía activa. | Si no hay notificaciones, mostrar el estado vacío. |
+| 2 | Consultar el asunto y contenido del aviso correspondiente. | Ante error de red, permitir actualizar o reintentar. |
+| 3 | Marcar el aviso como leído. | Si falla la actualización, no afirmar que el servidor guardó la lectura. |
+| 4 | Consultar nuevamente la bandeja o reiniciar sesión para comprobar la persistencia. | Si push está deshabilitado o no configurado, distinguirlo de la bandeja in-app. |
+
+Las tablas establecen las decisiones de los recorridos actuales. Para la entrega se deben incorporar en esta sección las exportaciones de los cuatro User Flows TB2 elaborados por el equipo, con los mock-ups conectados, identificando sus variantes Android y Flutter. Las imágenes de recorridos históricos no reemplazan esa evidencia y las tablas no acreditan que se haya completado la edición en Lucidchart/Overflow.
 
 #### 3.1.4.5. Mobile Applications Prototyping
 
-El prototipado interactivo de SafeWork tiene como finalidad comprobar que los usuarios puedan completar las tareas esenciales con una secuencia clara de acciones. Para el rol trabajador se considera el flujo **iniciar sesión → reportar incidente → adjuntar evidencia → enviar → consultar estado**. Para el rol SST se contempla **iniciar sesión → revisar reportes → filtrar → asignar → actualizar estado**.
+El prototipo interactivo permite revisar la comprensión de las pantallas, la jerarquía de acciones y el recorrido de los usuarios antes de la ejecución del producto. El equipo conserva el enlace de prototipado registrado en el informe y sus dos imágenes de referencia:
 
-Durante la evaluación del prototipo se prestará atención al número de interacciones necesarias, facilidad de comprensión de botones, visibilidad de errores y mensajes de confirmación. También se revisarán escenarios de permisos denegados y conectividad limitada, debido a su importancia en el uso de la aplicación dentro de entornos laborales.
+[Prototipo interactivo de SafeWork en Figma](https://www.figma.com/proto/FyzOR1mBeB2Ze4Kcf4yHao/Sin-t%C3%ADtulo?node-id=0-1&t=Sl1BBBYcVKjYmMzM-1)
 
-[**Evidencia de prototipado**](https://www.figma.com/proto/FyzOR1mBeB2Ze4Kcf4yHao/Sin-t%C3%ADtulo?node-id=0-1&t=Sl1BBBYcVKjYmMzM-1)
-![Prototyping](assets/Cap-3/Proto.png)
-![Prototyping](assets/Cap-3/Proto1.png)
+![Evidencia original de prototipado, vista 1](assets/Cap-3/Proto.png)
+
+![Evidencia original de prototipado, vista 2](assets/Cap-3/Proto1.png)
+
+El prototipo debe permitir comprobar los objetivos de los cuatro recorridos refinados, incluyendo la incorporación a una empresa, el reporte, la atención y revisión de incidentes y la consulta de notificaciones. Los criterios de evaluación son la comprensión de las acciones, la continuidad de la navegación, la visibilidad del estado, la recuperación ante errores y el éxito al completar las tareas. Estos criterios se relacionan con las hipótesis H01–H04 del capítulo I y con las sesiones de validación del capítulo IV.
+
+| Producto | Evidencia disponible en el informe | Evidencia por completar o confirmar |
+| :--- | :--- | :--- |
+| Landing Page | Wireframes y mock-ups originales | Prototipo navegable en escritorio y móvil; confirmar evidencia de navegación en video. |
+| Android nativo | Enlace y láminas del prototipo móvil original | Confirmar que las variantes TB2 estén conectadas y registrar el enlace, captura y duración del video de navegación. |
+| Flutter | Diseño móvil común como referencia | Identificar explícitamente la aplicación Flutter en el prototipo y registrar su recorrido, captura y video. |
+
+El enlace Figma y las imágenes se conservan sin afirmar que se ha comprobado la versión interactiva publicada ni que existan videos específicos para cada cliente. Las pruebas funcionales en dispositivos corresponden al producto implementado, no al prototipo. Se deberá incorporar el enlace al video de navegación alojado en el servicio indicado por el docente, junto con los tiempos y las capturas correspondientes a cada producto.
+
 ---
+
 
 # Capítulo IV: Software Construction, Validation & Deployment
 
