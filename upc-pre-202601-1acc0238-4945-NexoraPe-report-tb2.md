@@ -2271,12 +2271,12 @@ El desarrollo de **SafeWork** se ejecutó a lo largo de **cuatro Sprints** aline
 
 | User Story | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `US01` | `T1.1` | Maquetar sección *Hero* con título, subtítulo y botón CTA principal. | `[Integrante 1]` | 4h | Done |
-| `US02` | `T1.2` | Desarrollar sección de propuesta de valor diferenciada por perfil (Trabajador / Empleador). | `[Integrante 2]` | 4h | Done |
-| `US03` | `T1.3` | Implementar tarjetas de funcionalidades principales (reporte GPS, alertas, seguimiento). | `[Integrante 2]` | 5h | Done |
-| `US31` | `T1.4` | Aplicar *media queries* y diseño responsivo para dispositivos móviles, tablets y desktop. | `[Integrante 1]` | 6h | Done |
-| `US41` | `T1.5` | Programar validación en JavaScript para el formulario de contacto empresarial. | `[Integrante 3]` | 4h | Done |
-| `US42`–`US43` | `T1.6` | Construir acordeón de preguntas frecuentes (FAQ), *footer* y despliegue web. | `[Integrante 4]` | 4h | Done |
+| `US01` | `T1.1` | Maquetar sección *Hero* con título, subtítulo y botón CTA principal. | `Daniel Ruiz` | 4h | Done |
+| `US02` | `T1.2` | Desarrollar sección de propuesta de valor diferenciada por perfil (Trabajador / Empleador). | `Carlos Mansilla` | 4h | Done |
+| `US03` | `T1.3` | Implementar tarjetas de funcionalidades principales (reporte GPS, alertas, seguimiento). | `Carlos Mansilla` | 5h | Done |
+| `US31` | `T1.4` | Aplicar *media queries* y diseño responsivo para dispositivos móviles, tablets y desktop. | `Daniel Ruiz` | 6h | Done |
+| `US41` | `T1.5` | Programar validación en JavaScript para el formulario de contacto empresarial. | `Carlos Mansilla` | 4h | Done |
+| `US42`–`US43` | `T1.6` | Construir acordeón de preguntas frecuentes (FAQ), *footer* y despliegue web. | `Daniel Ruiz` | 4h | Done |
 
 #### 4.2.1.4. Development Evidence
 
@@ -2343,18 +2343,15 @@ En este primer Sprint la Landing Page operó como portal informativo estático s
 
 #### 4.2.2.3. Sprint Backlog
 
-* **Tablero de Seguimiento (Trello / Jira):** `[Insertar URL pública del tablero del Sprint 2]`
-
-![Sprint 2 Board](assets/Cap-4/Sprint2-Board.png)
 
 | Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `TS01` | `T2.1` | Estructurar proyecto Spring Boot bajo DDD/Hexagonal y conectar base de datos MySQL. | `[Integrante 1]` | 8h | Done |
-| `TS02` | `T2.2` | Implementar autenticación sin estado con Spring Security y tokens JWT (`IAM`). | `[Integrante 1]` | 8h | Done |
-| `TS03` | `T2.3` | Desarrollar endpoints REST de Incidentes, Asignaciones y Notificaciones *in-app*. | `[Integrante 2]` | 10h | Done |
-| `TS04` | `T2.4` | Configurar despliegue continuo del Backend en Render y habilitar Swagger UI. | `[Integrante 2]` | 5h | Done |
-| `US04`–`US07` | `T2.5` | Desarrollar pantallas de Login y Registro en Jetpack Compose con persistencia de sesión. | `[Integrante 3]` | 8h | Done |
-| `US11`–`US18` | `T2.6` | Implementar creación de incidentes con geolocalización y listado desde API REST en Android. | `[Integrante 4]` | 10h | Done |
+| `TS01` | `T2.1` | Estructurar proyecto Spring Boot bajo DDD/Hexagonal y conectar base de datos MySQL. | `Daniel Ruiz` | 8h | Done |
+| `TS02` | `T2.2` | Implementar autenticación sin estado con Spring Security y tokens JWT (`IAM`). | `Daniel Ruiz` | 8h | Done |
+| `TS03` | `T2.3` | Desarrollar endpoints REST de Incidentes, Asignaciones y Notificaciones *in-app*. | `Carlos Mansilla` | 10h | Done |
+| `TS04` | `T2.4` | Configurar despliegue continuo del Backend en Render y habilitar Swagger UI. | `Carlos Mansilla` | 5h | Done |
+| `US04`–`US07` | `T2.5` | Desarrollar pantallas de Login y Registro en Jetpack Compose con persistencia de sesión. | `Carlos Mansilla` | 8h | Done |
+| `US11`–`US18` | `T2.6` | Implementar creación de incidentes con geolocalización y listado desde API REST en Android. | `Daniel Ruiz` | 10h | Done |
 
 #### 4.2.2.4. Development Evidence
 
@@ -2390,8 +2387,20 @@ Feature: Autenticación y reporte de incidentes desde Android hacia Backend API
 
 #### 4.2.2.6. Execution Evidence
 
-![Android App Sprint 2 - Login y Home](assets/Cap-4/Sprint2-Android-Auth.png)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/Sprint2-Android-Report.png)
+*Flujo - Crear Usuario
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/1.jpeg)
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/2.jpeg)
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/3.jpeg)
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/4.jpeg)
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/5.jpeg)
+![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/6.jpeg)
+
+*Flujo - Asignar Incidente
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/1)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/2)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/3)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/4)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/5)
 
 #### 4.2.2.7. Services Documentation
 
@@ -2484,10 +2493,10 @@ Mobile Repo
 
 | Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `[Integrante 1]` | 10h | Done |
-| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `[Integrante 2]` | 8h | Done |
-| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `[Integrante 3]` | 6h | Done |
-| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `[Integrante 4]` | 8h | Done |
+| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `Daniel Ruiz` | 10h | Done |
+| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `Carlos Mansilla` | 8h | Done |
+| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `Carlos Mansilla` | 6h | Done |
+| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `Daniel Ruiz` | 8h | Done |
 
 #### 4.2.3.4. Development Evidence
 
@@ -2516,9 +2525,12 @@ Feature: Gestión completa de incidentes en Android y autenticación inicial en 
 
 #### 4.2.3.6. Execution Evidence
 
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev1.png)
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev2.png)
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev3.png)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/1.jpeg)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/2.jpeg)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/3.jpeg)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/4jpeg)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/5.jpeg)
+
 
 
 #### 4.2.3.7. Services Documentation
@@ -2529,8 +2541,6 @@ Se mantuvo la integración contra el contrato REST desplegado en `https://safewo
 
 * **APK Android Nativo v3.0.0 (100 %):** Generado y probado en dispositivos físicos Android.
 * **Build Flutter v3.0.0-alpha (25 %):** Compilado y validado en emulador y dispositivo físico.
-
-![Sprint 3 Build & Execution](assets/Cap-4/Sprint3-Deployment.png)
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -2563,10 +2573,10 @@ Mobile Repo
 
 | Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `US11`–`US18` | `T4.1` | Desarrollar formulario de reporte de incidentes con captura GPS y validación en Flutter. | `[Integrante 1]` | 10h | Done |
-| `US19`–`US26` | `T4.2` | Implementar gestión de asignaciones, cambio de estado y cierre de incidentes en Flutter. | `[Integrante 2]` | 10h | Done |
-| `US27`–`US30` | `T4.3` | Desarrollar centro de notificaciones *in-app*, marcado de lectura y perfil en Flutter. | `[Integrante 3]` | 8h | Done |
-| `US32`–`US40` | `T4.4` | Refinar manejo de errores HTTP, estados vacíos/carga y generar APK final Flutter (100 %). | `[Integrante 4]` | 8h | Done |
+| `US11`–`US18` | `T4.1` | Desarrollar formulario de reporte de incidentes con captura GPS y validación en Flutter. | `Daniel Ruiz` | 10h | Done |
+| `US19`–`US26` | `T4.2` | Implementar gestión de asignaciones, cambio de estado y cierre de incidentes en Flutter. | `Carlos Mansilla` | 10h | Done |
+| `US27`–`US30` | `T4.3` | Desarrollar centro de notificaciones *in-app*, marcado de lectura y perfil en Flutter. | `Carlos Mansilla` | 8h | Done |
+| `US32`–`US40` | `T4.4` | Refinar manejo de errores HTTP, estados vacíos/carga y generar APK final Flutter (100 %). | `Daniel Ruiz` | 8h | Done |
 
 #### 4.2.4.4. Development Evidence
 
@@ -2591,11 +2601,15 @@ Feature: Flujo integral de gestión de seguridad laboral en la aplicación Flutt
 
 #### 4.2.4.6. Execution Evidence
 
-* **Video Demostrativo Final (Flutter 100 % + Backend en Producción):** `[Insertar enlace al video demo final]`
 
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev1.png)
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev2.png)
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/ev3.png)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/1.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/2.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/3.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/4.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/5.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/6.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/7.jpeg)
+![Android App 100% - Resolucion Incidente](assets/Cap-4/flujo4-resolucionIncidente/8.jpeg)
 
 #### 4.2.4.7. Services Documentation
 
