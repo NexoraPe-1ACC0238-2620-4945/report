@@ -1,0 +1,7 @@
+digraph G {
+graph [bgcolor="white",pad="0.15",rankdir=TB,nodesep="0.22",ranksep="0.4",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Identity and Access Management (IAM) — persistencia -3"];
+node [shape=plain,fontname="DejaVu Sans"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.65];
+administration_audits [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>administration_audits</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">id : binary(16) NOT NULL<BR ALIGN="LEFT"/>action : varchar(40) NOT NULL<BR ALIGN="LEFT"/>actor_id : bigint NOT NULL<BR ALIGN="LEFT"/>occurred_at : datetime(6) NOT NULL<BR ALIGN="LEFT"/>target_user_id : bigint NOT NULL</TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">PRIMARY KEY (id)</TD></TR></TABLE>>];
+operator_recovery_records [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#42617a"><TR><TD BGCOLOR="#dce9f2"><B>operator_recovery_records</B></TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">id : binary(16) NOT NULL<BR ALIGN="LEFT"/>action : varchar(40) NOT NULL<BR ALIGN="LEFT"/>occurred_at : datetime(6) NOT NULL<BR ALIGN="LEFT"/>operator_name : varchar(120) NOT NULL<BR ALIGN="LEFT"/>target_user_id : bigint NOT NULL</TD></TR><TR><TD ALIGN="LEFT" BORDER="1" SIDES="T">PRIMARY KEY (id)</TD></TR></TABLE>>];
+}

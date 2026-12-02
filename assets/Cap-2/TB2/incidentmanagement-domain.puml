@@ -1,0 +1,74 @@
+@startuml
+skinparam classAttributeIconSize 0
+left to right direction
+class Incident {
+  -user: User
+  -company: Company
+  -title: String
+  -description: String
+  -location: String
+  -status: IncidentStatus
+  -documentUrl: String
+  -version: long
+  -assignment: Assignment
+  +getStatus(): String
+  +getCompanyId(): Long
+  +getUserId(): Long
+  +assignTo(User user): void
+  +startProgress(): void
+  +reassignTo(User user): void
+  +submitResolution(): void
+  +returnResolution(): void
+  +close(): void
+  -checkedText(String value, int maximum): String
+  +updateDocumentUrl(String documentUrl): void
+}
+class Assignment {
+  -incident: Incident
+  -user: User
+  -priority: AssignmentPriority
+  -completionDate: Date
+  +getIncidentId(): Long
+  +getUserId(): Long
+  +getPriority(): String
+  +reassignTo(User user): void
+  +complete(): void
+  +updatePriority(AssignmentPriority priority): void
+}
+class IncidentActivity {
+  -id: Long
+  -incidentId: Long
+  -actorId: Long
+  -actorName: String
+  -eventType: String
+  -details: String
+  -relatedUserId: Long
+  -previousUserId: Long
+  -occurredAt: Instant
+}
+class IncidentEvidence {
+  -incidentId: Long
+  -filename: String
+  -contentType: String
+  -content: byte[]
+  -uploadedAt: Instant
+  -uploadedBy: Long
+}
+enum IncidentStatus {
+  OPEN
+  ASSIGNED
+  IN_PROGRESS
+  CLOSED
+  PENDING_REVIEW
+}
+enum AssignmentPriority {
+  LOW
+  MEDIUM
+  HIGH
+}
+Incident "1" --> "0..1" Assignment : asignación
+Incident ..> IncidentStatus : tipo
+Assignment ..> AssignmentPriority : tipo
+IncidentActivity "0..*" --> "1" Incident : incidentId
+IncidentEvidence "0..1" --> "1" Incident : incidentId
+@enduml

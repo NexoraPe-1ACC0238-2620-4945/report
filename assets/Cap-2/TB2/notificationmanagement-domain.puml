@@ -1,0 +1,33 @@
+@startuml
+skinparam classAttributeIconSize 0
+left to right direction
+class Notification {
+  -id: UUID
+  -recipientId: String
+  -subject: String
+  -body: String
+  -status: NotificationStatus
+  -createdAt: Instant
+  -readAt: Instant
+  -pushAttempts: int
+  -nextPushAt: Instant
+  -pushCompletedAt: Instant
+  -companyId: Long
+  +finishPush(boolean sent): void
+  +retryPush(): void
+  +markAsRead(): void
+  +markAsSent(): void
+}
+class PushDevice {
+  -id: String
+  -token: String
+  -userId: Long
+  -sessionId: UUID
+  -registeredAt: Instant
+}
+enum NotificationStatus {
+  PENDING
+  SENT
+}
+Notification ..> NotificationStatus : tipo
+@enduml

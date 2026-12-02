@@ -1,0 +1,15 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=TB,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Identity and Access Management (IAM) — componentes Flutter"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+v [label="auth_view_model.dart / account_security_view_model.dart"];
+u [label="company_use_cases.dart / identity_use_cases.dart / account_security_use_cases.dart"];
+d [label="company_repository.dart / identity_repository.dart"];
+i [label="http_company_repository.dart / secure_session_store.dart"];
+b [label="Backend REST"];
+v -> u [label="ejecuta caso de uso"];
+u -> d [label="contrato/modelo"];
+i -> d [label="implementa / transforma"];
+u -> i [label="invoca adaptador"];
+i -> b [label="HTTPS / JSON"];
+}

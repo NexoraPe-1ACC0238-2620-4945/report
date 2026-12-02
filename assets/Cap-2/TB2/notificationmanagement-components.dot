@@ -1,0 +1,16 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=TB,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Notification Management — componentes backend"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+m [label="Android / Flutter"];
+r [label="Interface Layer\nNotificationController\nPushDeviceController"];
+a [label="Application Layer\nNotificationEventListener\nPushDeviceService\nPushDeliveryService\nNotificationAssembler"];
+d [label="Domain Layer\nNotification / PushDevice / NotificationStatus"];
+p [label="Infrastructure Layer\nRepositorios JPA y adaptadores"];
+db [label="MySQL"];
+m -> r [label="HTTPS / JSON"];
+r -> a [label="solicitud"];
+a -> d [label="reglas"];
+a -> p [label="persistencia / servicios"];
+p -> db [label="JDBC"];
+}

@@ -1,0 +1,15 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=LR,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="C4 — Despliegue de SafeWork"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+a [label="Dispositivo Android\nAPK nativo"];
+f [label="Dispositivo Android\nAPK Flutter"];
+r [label="Render\nServicio Spring Boot"];
+m [label="Aiven\nMySQL 8.4"];
+l [label="Alojamiento estático\nLanding Page (host por acreditar)"];
+v [label="Navegador"];
+a -> r [label="HTTPS"];
+f -> r [label="HTTPS"];
+r -> m [label="JDBC / TLS"];
+v -> l [label="HTTPS"];
+}

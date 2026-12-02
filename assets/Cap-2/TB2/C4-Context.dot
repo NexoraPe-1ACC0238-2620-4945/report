@@ -1,0 +1,12 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=LR,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="C4 — Contexto del sistema"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+w [label="Trabajador\nPerson"];
+e [label="Empleador / SST\nPerson"];
+v [label="Visitante\nPerson"];
+sys [label="SafeWork\nSoftware System\nGestión de incidentes SST"];
+w -> sys [label="reporta / atiende / consulta"];
+e -> sys [label="gestiona / revisa"];
+v -> sys [label="conoce propuesta"];
+}

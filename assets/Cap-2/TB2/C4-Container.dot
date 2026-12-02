@@ -1,0 +1,18 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=LR,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="C4 — Contenedores de SafeWork"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+w [label="Trabajador / empleador"];
+v [label="Visitante"];
+a [label="Android nativo\nKotlin + Compose"];
+f [label="Flutter\nDart"];
+l [label="Landing Page\nHTML / CSS / JS"];
+b [label="API REST\nSpring Boot / Java"];
+m [label="MySQL 8.4\nPersistencia"];
+w -> a [label="utiliza"];
+w -> f [label="utiliza"];
+v -> l [label="navega"];
+a -> b [label="HTTPS / JSON"];
+f -> b [label="HTTPS / JSON"];
+b -> m [label="JPA / JDBC"];
+}

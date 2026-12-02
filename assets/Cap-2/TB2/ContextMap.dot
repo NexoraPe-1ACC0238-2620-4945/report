@@ -1,0 +1,11 @@
+digraph G {
+graph [bgcolor="white",pad="0.16",rankdir=LR,nodesep="0.28",ranksep="0.45",fontname="DejaVu Sans",fontsize=14,labelloc="t",label="Context Map — TB2"];
+node [shape=box,style="rounded,filled",fillcolor="#edf3f8",color="#42617a",fontname="DejaVu Sans",fontsize=11,margin="0.12,0.09"];
+edge [color="#526779",fontname="DejaVu Sans",fontsize=9,arrowsize=0.7];
+iam [label="IAM\nGeneric Subdomain"];
+inc [label="Incident Management\nCore Domain"];
+noti [label="Notification Management\nSupporting Subdomain"];
+iam -> inc [label="identidad y permisos"];
+iam -> noti [label="identidad y empresa"];
+inc -> noti [label="eventos internos"];
+}
