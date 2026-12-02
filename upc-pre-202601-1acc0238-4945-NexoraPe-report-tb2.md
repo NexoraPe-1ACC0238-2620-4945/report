@@ -1,67 +1,56 @@
-<p align="center">
-COURSE PROJECT
+ <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Logo UPC" width="65"></p>
 
-<p align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png"></img><br>
-    <strong>Universidad Peruana de Ciencias Aplicadas</strong><br>
-    <br>
-    <strong>Facultad de Ingeniería</strong><br>
-    <strong>Carrera de Ingeniería de Software</strong><br>
-    <strong>Ciclo 2026-2</strong>
-</p>
+<p align="center"><strong>Universidad Peruana de Ciencias Aplicadas</strong></p>
+<p align="center"><strong>Carrera de Ingeniería de Software</strong></p>
 
-<p align="center">
-  <strong>Código del curso: </strong>1ACC0238<br>
-  <strong>Curso: </strong>Aplicaciones para Dispositivos Móviles
-</p>
+<br>
 
-<p align="center">
-  <strong>NRC: 4945</strong>
-</p>
+<p align="center"><strong>1ACC0238</strong></p>
+<p align="center"><strong>Aplicaciones para Dispositivos Móviles</strong></p>
+<p align="center">NRC</p>
+<p align="center"><strong>4945</strong></p>
 
-<p align="center">
-    <strong>Profesor: </strong>Mayta Guillermo, Jorge Luis
-</p>
+<h2 align="center">Informe del Trabajo Final</h2>
 
-<p align="center">
-    <strong>Informe del Trabajo Final</strong>
-</p>
+<p align="center">Docente</p>
+<p align="center"><strong>Mayta Guillermo, Jorge Luis</strong></p>
 
-<p align="center">
-    <strong>Nombre del startup: </strong> NexoraPe
-</p>
+<br>
 
-<p align="center">
-    <strong>Nombre del producto:</strong> SafeWork
-</p>
+<p align="center">Equipo</p>
+<p align="center"><strong>NexoraPe</strong></p>
+<p align="center">Proyecto</p>
+<p align="center"><strong>SafeWork</strong></p>
 
-<div>
-    <h3 align="center">Integrantes del equipo:</h3>
-    </div>
-<div>
-     <table align="center">
-        <tr>
-            <th style="text-align:center;">Nombre</th>
-            <th style="text-align:center;">Código</th>
-        </tr>
-        <tr>
-            <td>Mansilla Rivero, Carlos Marcelo</td>
-            <td>u202414510</td>
-        </tr>
-        <tr>
-            <td>Ruiz Huisa, Daniel Elias </td>
-            <td>u202210764</td>
-        </tr>
-        <tr>
-            <td>Uribe Linares, Francisco </td>
-            <td>u20211b686</td>
-        </tr>
-    </table>
-</div>
+<br>
 
-<p align="center">
-    <strong>Septiembre, 2026</strong>
-</p>
+<p align="center"><strong>Integrantes</strong></p>
+
+<table align="center" style="border: none;">
+  <tr>
+    <th style="border: none;">Código</th>
+    <th style="border: none;">Apellidos y nombres</th>
+  </tr>
+  <tr>
+    <td style="border: none;">u202414510</td>
+    <td style="border: none;">Mansilla Rivero, Carlos Marcelo</td>
+  </tr>
+  <tr>
+    <td style="border: none;">u202210764</td>
+    <td style="border: none;">Ruiz Huisa, Daniel Elias</td>
+  </tr>
+  <tr>
+    <td style="border: none;">u20211b686</td>
+    <td style="border: none;">Uribe Linares, Francisco</td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center"><strong>Período 202620</strong></p>
+<p align="center"><strong>Diciembre 2026</strong></p>
+
+<div style="page-break-after: always;"></div>
 
 ---
 
@@ -546,7 +535,7 @@ El equipo desarrolla SafeWork, una solución digital orientada al reporte, segui
 
 ## 1.2. Solution Profile
 
-SafeWork es una solución móvil para la gestión de incidentes laborales que centraliza la comunicación entre trabajadores operativos y responsables de Seguridad y Salud en el Trabajo (SST). El producto cuenta con dos clientes móviles: una aplicación nativa Android desarrollada en Kotlin y Jetpack Compose, y una aplicación multiplataforma desarrollada en Flutter y Dart, cuya ejecución en Android ha sido validada. Ambos consumen la misma API REST desarrollada en Java y Spring Boot, desplegada en Render, con persistencia en MySQL alojado en Aiven.
+SafeWork es una solución móvil para la gestión de incidentes laborales que centraliza la comunicación entre trabajadores operativos y responsables de Seguridad y Salud en el Trabajo (SST). El producto cuenta con dos clientes móviles: una aplicación nativa Android desarrollada en Kotlin y Jetpack Compose, y una aplicación multiplataforma desarrollada en Flutter y Dart, cuya ejecución en Android ha sido validada. Ambos consumen la misma API REST desarrollada en Java y Spring Boot, desplegada en Render, con persistencia en MySQL alojado en Aiven. La Landing Page presenta el modelo de negocio y la propuesta de valor del producto; las aplicaciones móviles soportan las operaciones de los usuarios y el backend centraliza las reglas de negocio, la autorización y el almacenamiento compartido.
 
 La solución permite registrar cuentas sin códigos de invitación, crear empresas, solicitar y aprobar membresías, reportar incidentes con ubicación manual o GPS, adjuntar y descargar evidencia, asignar y reasignar responsables, registrar comentarios, enviar resoluciones para revisión y consultar el historial de actividad. Las notificaciones dentro de la aplicación informan al usuario sobre los eventos que le corresponden y conservan su estado de lectura.
 
@@ -562,7 +551,7 @@ SafeWork requiere conectividad con la API para sus operaciones de negocio. La re
 
 En empresas de los sectores industrial, logístico y de construcción, la gestión de incidentes laborales mediante formularios físicos, hojas de cálculo y canales informales puede dificultar el registro oportuno, la conservación de evidencias y la coordinación de acciones correctivas. Cuando la información se distribuye entre distintos medios, resulta más difícil identificar quién está atendiendo un caso y cuál es su estado.
 
-La Superintendencia Nacional de Fiscalización Laboral (SUNAFIL, 2024) informó que realizó 2,818 inspecciones relacionadas con accidentes de trabajo entre 2023 y 2024, de las cuales 381 correspondieron a accidentes mortales. Estos datos evidencian la importancia de la prevención y la gestión de la seguridad laboral; por sí solos no demuestran que los accidentes hayan sido ocasionados por la falta de digitalización ([SUNAFIL, 2024](https://www.gob.pe/institucion/sunafil/noticias/964567-mas-de-2-800-inspecciones-de-accidentes-de-trabajo-realizo-la-sunafil-entre-el-2023-y-2024)).
+En una nota publicada el 2 de junio de 2024, la Superintendencia Nacional de Fiscalización Laboral ([SUNAFIL, 2024](https://www.gob.pe/institucion/sunafil/noticias/964567-mas-de-2-800-inspecciones-de-accidentes-de-trabajo-realizo-la-sunafil-entre-el-2023-y-2024)) informó que, desde 2023 hasta la fecha de publicación, había realizado 2 818 inspecciones relacionadas con accidentes de trabajo, entre ellas casos de accidentes mortales (381 según la nota). El primer valor representa inspecciones, no el total nacional de accidentes; el segundo corresponde a casos mortales informados en ese contexto, no a un recuento nacional de fallecidos. La cifra tampoco abarca todo el año 2024. Estos datos contextualizan la importancia de la prevención, pero no demuestran que los accidentes hayan sido ocasionados por la falta de digitalización.
 
 **¿Cuándo ocurre el problema? (When)**
 
@@ -586,7 +575,7 @@ En un proceso manual, el trabajador comunica el incidente verbalmente o completa
 
 **¿Cuán grande es el impacto de este problema? (How much)**
 
-El impacto potencial comprende consecuencias humanas, operativas y económicas: afectación de la salud de los trabajadores, interrupciones de las actividades, esfuerzo administrativo y dificultades para revisar las acciones preventivas. El Ministerio de Trabajo y Promoción del Empleo (MTPE) publica estadísticas nacionales de notificaciones de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales, desagregadas por actividad económica. Estas fuentes permiten contextualizar la magnitud de la problemática y orientar la selección de los sectores objetivo ([MTPE, estadísticas anuales 2025](https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025)).
+El impacto potencial comprende consecuencias humanas, operativas y económicas: afectación de la salud de los trabajadores, interrupciones de las actividades, esfuerzo administrativo y dificultades para revisar las acciones preventivas. El Ministerio de Trabajo y Promoción del Empleo (MTPE) publica estadísticas nacionales de notificaciones de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales, desagregadas por actividad económica. Estas fuentes permiten contextualizar la magnitud de la problemática y orientar la selección de los sectores objetivo ([MTPE, 2026](https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025)).
 
 La [Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/462576-29783), establece el marco legal de prevención de riesgos laborales en el Perú. SafeWork busca contribuir a la organización de información y al seguimiento de incidentes dentro de ese contexto. La reducción efectiva del tiempo de atención, de costos o de accidentes deberá evaluarse mediante estudios de uso y seguimiento; no se presenta como un resultado demostrado de la implementación académica.
 
@@ -594,9 +583,11 @@ La [Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo](https://www.gob.pe/i
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-> Hemos identificado que los procesos manuales de reporte de incidentes laborales, basados en papel, hojas de cálculo y mensajería informal, pueden dificultar la conservación de evidencia, la trazabilidad y la coordinación de acciones correctivas en empresas industriales, logísticas y de construcción del Perú. ¿Cómo podríamos diseñar SafeWork como una solución móvil disponible mediante clientes Android nativo y Flutter, que permita a trabajadores y responsables SST reportar, asignar, atender, revisar y cerrar incidentes de manera coordinada, reduciendo el tiempo de registro y mejorando la trazabilidad de los casos?
+El equipo formula un único Problem Statement para SafeWork, según el enfoque *Brand New Initiative* de Lean UX, considerando ambos segmentos objetivo (Gothelf & Seiden, 2021).
 
-Los indicadores propuestos para evaluar esta hipótesis son el tiempo promedio de registro, la proporción de usuarios que completan la tarea sin asistencia y el porcentaje de casos de prueba cuyo ciclo de atención puede ser reconstruido a partir del historial registrado.
+> En el dominio de la seguridad y salud en el trabajo, los procesos de reporte y atención de incidentes en empresas industriales, logísticas y de construcción del Perú suelen involucrar a trabajadores operativos y responsables SST que necesitan registrar hechos, preservar evidencias, coordinar responsables y consultar avances. La brecha que buscamos resolver se presenta cuando el papel, las hojas de cálculo o los canales informales utilizados por estas organizaciones no permiten reconstruir de forma consistente el seguimiento de un incidente, o cuando las alternativas existentes no se ajustan al recorrido móvil requerido por ambos perfiles. SafeWork propone cubrir esta brecha mediante dos aplicaciones móviles (Android nativo y Flutter) conectadas a una API REST compartida, con incorporación de miembros por empresa, reporte de incidentes, gestión colaborativa de la atención y notificaciones in-app; una Landing Page comunica la propuesta de valor. Nuestro enfoque inicial se dirige a trabajadores operativos y responsables SST de empresas peruanas de los sectores indicados, con dispositivos Android compatibles y conectividad a internet. Consideraremos exitosa la propuesta cuando al menos el 80 % de los usuarios de prueba registre un incidente en menos de dos minutos sin asistencia, el 100 % de los casos seleccionados para validar el ciclo de atención conserve un historial reconstruible, y al menos el 80 % de los participantes complete sin asistencia las tareas de incorporación a una empresa y consulta de notificaciones correspondientes a su rol.
+
+Los indicadores anteriores son criterios de éxito propuestos, no resultados de investigación ya obtenidos. La comparación con alternativas se desarrolla en la sección 2.1; la investigación y validación de usuarios se documentan por separado en los capítulos II y IV.
 
 #### 1.2.2.2. Lean UX Assumptions
 
@@ -610,6 +601,8 @@ Los siguientes supuestos orientan el diseño y la evaluación de SafeWork. Las m
 ##### Business Outcome Assumptions
 
 * **Reducción de tiempos y costos:** se plantea reducir en al menos 50 % el tiempo administrativo dedicado a consolidar reportes y evidencias, respecto de un proceso manual comparable. Esta meta requiere una medición de referencia y una validación posterior.
+* **Incorporación a organizaciones:** se espera que al menos el 80 % de las parejas de participantes (trabajador y empleador) complete el proceso de solicitud y aprobación de membresía sin asistencia durante la validación de usuarios.
+* **Trazabilidad y consulta:** se espera que todos los casos de la muestra del ciclo completo puedan reconstruirse y que al menos el 80 % de los participantes identifique y consulte correctamente una notificación de su caso.
 * **Retención por valor preventivo:** se plantea que las organizaciones que perciban mejoras en la trazabilidad y atención de incidentes mantendrán el uso de la solución. Se propone una retención superior al 70 % a seis meses como hipótesis comercial, no como resultado de suscripciones existentes.
 
 ##### User Assumptions
@@ -621,6 +614,7 @@ Los siguientes supuestos orientan el diseño y la evaluación de SafeWork. Las m
 
 * **Reporte oportuno:** los trabajadores podrían registrar incidentes con menor esfuerzo si disponen de un formulario móvil con descripción, ubicación y evidencia opcional. Se propone que el registro pueda completarse en menos de dos minutos sin asistencia.
 * **Control y trazabilidad:** los responsables SST podrían coordinar mejor la atención si pueden identificar al responsable, revisar comentarios, consultar el historial y recibir notificaciones dentro de la aplicación.
+* **Incorporación autónoma:** los trabajadores y empleadores esperan incorporarse a su empresa mediante un recorrido comprensible, sin compartir credenciales ni depender de una selección pública de privilegios.
 * **Revisión de resoluciones:** la separación entre la presentación de una resolución y su aprobación permitiría verificar las acciones realizadas antes del cierre del caso.
 
 ##### Feature Assumptions
@@ -632,13 +626,16 @@ Los siguientes supuestos orientan el diseño y la evaluación de SafeWork. Las m
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-* **Hipótesis 1 — Eficiencia del reporte.** Creemos que, al permitir a los trabajadores reportar incidentes desde los clientes móviles de SafeWork mediante formularios claros, ubicación manual o GPS y evidencia opcional, reduciremos el esfuerzo de registro. **Sabremos que** hemos tenido éxito cuando al menos el 80 % de los usuarios de prueba complete el registro en menos de dos minutos sin asistencia. Como indicador complementario se propone medir una reducción del 40 % del tiempo de registro respecto de un procedimiento manual comparable.
+Se formula una hipótesis por cada Feature Assumption, siguiendo la estructura de Lean UX: resultado de negocio esperado, persona, beneficio o resultado del usuario y funcionalidad que lo posibilita (Gothelf & Seiden, 2021).
 
-* **Hipótesis 2 — Trazabilidad de la atención.** Creemos que, al permitir la asignación y reasignación de responsables, el inicio de atención, el envío de resoluciones y la revisión por el empleador, mejoraremos el control de los casos. **Sabremos que** hemos tenido éxito cuando el 100 % de los casos seleccionados para una prueba controlada del ciclo completo pueda reconstruirse mediante los estados `OPEN` → `ASSIGNED` → `IN_PROGRESS` → `PENDING_REVIEW` → `CLOSED`, incluyendo las devoluciones a atención cuando corresponda.
+| Hypothesis ID / Feature Assumption | Hypothesis Statement | Criterio de éxito y forma de medición |
+| :--- | :--- | :--- |
+| H01 — Núcleo móvil | Creemos que lograremos reducir el esfuerzo y tiempo de registro de incidentes si los trabajadores operativos pueden comunicar un incidente de manera autónoma mediante el formulario de reporte con ubicación manual o GPS y evidencia opcional, disponible en Android nativo y Flutter. | Al menos el 80 % de los participantes que realice la tarea deberá completar un reporte válido en menos de dos minutos sin asistencia. Se registrarán el resultado, tiempo y necesidad de ayuda por participante. Como indicador complementario, se plantea una reducción del 40 % respecto a un procedimiento manual comparable, si se dispone de una medición de referencia. |
+| H02 — Identidad y acceso | Creemos que lograremos facilitar la incorporación de miembros a las organizaciones si los trabajadores y empleadores pueden establecer su pertenencia a una empresa sin depender de la elección pública de privilegios, mediante el registro autónomo, la creación de empresas y las solicitudes de membresía con aprobación del empleador. | Al menos el 80 % de las parejas de prueba completará sin asistencia la solicitud y aprobación de una membresía. Como criterio técnico complementario, los casos de acceso no autorizado incluidos en la prueba deberán rechazarse. |
+| H03 — Gestión colaborativa | Creemos que lograremos mejorar la trazabilidad de la atención si trabajadores designados como responsables y empleadores pueden coordinar las acciones correctivas y revisar las resoluciones antes del cierre, mediante la asignación, reasignación, comentarios, envío de resolución, devolución, aprobación e historial del incidente. | El 100 % de los casos seleccionados para probar el ciclo completo deberá conservar evidencia de las transiciones `OPEN` → `ASSIGNED` → `IN_PROGRESS` → `PENDING_REVIEW` → `CLOSED`, incluyendo las devoluciones a atención cuando se ejecuten. Se contrastará el historial con las acciones realizadas. |
+| H04 — Notificaciones in-app | Creemos que lograremos mejorar la visibilidad de los avances del caso si trabajadores y empleadores pueden reconocer las novedades relevantes y distinguir las notificaciones pendientes de lectura, mediante una bandeja in-app con estado de lectura persistente y consulta del detalle del incidente. | Al menos el 80 % de los participantes deberá identificar correctamente una notificación correspondiente a su caso, consultar el estado actualizado y marcarla como leída sin asistencia. Se verificará además la persistencia del estado de lectura al volver a iniciar sesión. |
 
-* **Hipótesis 3 — Consulta de información.** Creemos que, al ofrecer una bandeja de notificaciones in-app y un historial de actividad, facilitaremos que trabajadores y empleadores comprendan la evolución de los incidentes. **Sabremos que** hemos tenido éxito cuando al menos el 80 % de los participantes de una validación de usabilidad identifique correctamente el estado actual y la última actividad de un caso de prueba sin asistencia, y pueda consultar y marcar como leída una notificación correspondiente.
-
-Las pruebas funcionales de la versión final comprobaron los mecanismos de registro, asignación, resolución, revisión y notificaciones en ambos clientes. Los umbrales de tiempo, éxito con usuarios representativos y retención requieren evidencia específica antes de declararse alcanzados.
+Las cuatro hipótesis establecen metas de evaluación y no resultados alcanzados. Las 46 comprobaciones funcionales satisfactorias comunicadas por el equipo respaldan el funcionamiento de los recorridos principales en ambos clientes móviles. No acreditan por sí solas los porcentajes de éxito de usuarios representativos, los tiempos de registro, los beneficios económicos o la retención comercial. Los resultados que cuenten con evidencia se contrastarán con estos criterios en las secciones de validación y conclusiones.
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -663,7 +660,7 @@ Las pruebas funcionales de la versión final comprobaron los mecanismos de regis
     </td>
     <td width="33%" valign="top">
       <b>2. Business Outcomes</b><br><br>
-      Se plantea reducir el tiempo de registro en al menos 40 % respecto al procedimiento manual y el esfuerzo administrativo de consolidación en al menos 50 %. Se propone una retención superior al 70 % durante los primeros seis meses de adopción. Estas son metas por validar.
+      Se busca reducir el tiempo de registro en al menos 40 % respecto de un procedimiento manual comparable y el esfuerzo administrativo de consolidación en al menos 50 %; facilitar la incorporación autónoma de miembros (80 % de parejas de prueba); preservar la trazabilidad del ciclo de atención (100 % de casos seleccionados) y facilitar la consulta de novedades (80 % de participantes). La retención superior al 70 % en seis meses es una hipótesis comercial de largo plazo. Todas son metas por validar.
     </td>
   </tr>
   <tr>
@@ -683,14 +680,15 @@ Las pruebas funcionales de la versión final comprobaron los mecanismos de regis
     <td valign="top">
       <b>6. Hypotheses</b><br><br>
       <ul>
-        <li>Al menos 80 % de usuarios de prueba registra un incidente en menos de dos minutos sin asistencia.</li>
-        <li>El 100 % de los casos seleccionados para probar el ciclo completo conserva trazabilidad de sus transiciones.</li>
-        <li>Al menos 80 % de participantes identifica el estado y la última actividad de un caso y consulta su notificación sin asistencia.</li>
+        <li>H01: Al menos 80 % de participantes registra un incidente en menos de dos minutos sin asistencia.</li>
+        <li>H02: Al menos 80 % de parejas de prueba completa la solicitud y aprobación de membresía sin asistencia.</li>
+        <li>H03: El 100 % de los casos seleccionados para probar el ciclo completo conserva trazabilidad de sus transiciones.</li>
+        <li>H04: Al menos 80 % de participantes identifica una notificación de su caso, consulta el estado y la marca como leída sin asistencia.</li>
       </ul>
     </td>
     <td valign="top">
       <b>7. What's the most important thing we need to learn first?</b><br><br>
-      ¿Pueden los trabajadores registrar incidentes de manera autónoma y pueden los responsables y empleadores coordinar su atención y revisión, con información suficiente para comprender el estado y las acciones realizadas?
+      ¿Pueden trabajadores y empleadores incorporarse a una empresa, registrar incidentes y coordinar su atención de manera autónoma, conservando información suficiente para comprender el estado, las acciones realizadas y las notificaciones del caso?
     </td>
     <td valign="top">
       <b>8. Least Work / Experiments</b><br><br>
@@ -707,6 +705,8 @@ Las pruebas funcionales de la versión final comprobaron los mecanismos de regis
 ## 1.3. Segmentos objetivo
 
 SafeWork se orienta inicialmente a empresas peruanas de los sectores industrial, logístico y de construcción, donde los trabajadores y responsables SST requieren coordinar el registro y la atención de incidentes. La selección toma como referencia las estadísticas publicadas por el [MTPE](https://www.gob.pe/institucion/mtpe/informes-publicaciones/7764293-notificaciones-de-accidentes-de-trabajo-incidentes-peligrosos-y-enfermedades-ocupacionales-por-actividad-economica-2025), los reportes de fiscalización de SUNAFIL y el marco de la Ley N.° 29783.
+
+Como sustento demográfico general, el Instituto Nacional de Estadística e Informática ([INEI, 2025](https://www.inei.gob.pe/media/difusion/infografias-estadisticas/2025/info02/files/basic-html/page11.html)), a partir de la Encuesta Permanente de Empleo Nacional (EPEN), informó que en 2024 la población ocupada del Perú fue de 17,3 millones de personas: el 47,5 % tenía entre 25 y 44 años y el 42,2 % contaba con secundaria completa. Estos datos nacionales permiten contextualizar la selección de población laboral adulta y la necesidad de una experiencia comprensible para distintos niveles de formación. No corresponden exclusivamente a trabajadores operativos ni responsables SST de los sectores elegidos; el perfil específico de cada segmento se contrasta con las entrevistas del capítulo II.
 
 Los perfiles demográficos siguientes constituyen segmentos propuestos para la investigación y el diseño del producto. Sus rangos de edad, ubicación, formación y nivel socioeconómico no representan estimaciones estadísticas de toda la población laboral peruana. La versión académica se ha validado en Android; la utilización de Flutter no acredita por sí sola una versión iOS probada.
 
