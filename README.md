@@ -204,6 +204,7 @@ COURSE PROJECT
       - [3.1.2.1. Organization Systems](#3121-organization-systems)
       - [3.1.2.2. Labelling Systems](#3122-labelling-systems)
       - [3.1.2.3. SEO Tags and Meta Tags](#3123-seo-tags-and-meta-tags)
+      - [ASO (App Store Optimization — Google Play Store)](#aso-app-store-optimization--google-play-store)
       - [3.1.2.4. Searching Systems](#3124-searching-systems)
       - [3.1.2.5. Navigation Systems](#3125-navigation-systems)
     - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
@@ -215,6 +216,7 @@ COURSE PROJECT
       - [3.1.4.3. Mobile Applications Mock-ups](#3143-mobile-applications-mock-ups)
       - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
       - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
+  - [](#-1)
 - [Capítulo IV: Product Implementation \& Validation](#capítulo-iv-product-implementation--validation)
   - [4.1. Software Configuration Management](#41-software-configuration-management)
     - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
@@ -1977,7 +1979,14 @@ Para la landing se considera un título descriptivo, una metadescripción enfoca
 <title>SafeWork | Gestión de incidentes laborales</title>
 <meta name="description" content="SafeWork facilita el reporte y seguimiento de incidentes laborales desde dispositivos móviles, con evidencias, alertas y gestión de casos.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 ```
+#### ASO (App Store Optimization — Google Play Store)
+* **App Title:** SafeWork — Gestión de Incidentes SST
+* **App Subtitle / Short Description:** Reporte de incidentes laborales, geolocalización y seguimiento preventivo en tiempo real.
+* **Keywords / Search Tags:** seguridad laboral, SST, reporte de incidentes, prevención de riesgos, salud ocupacional, seguridad industrial, gestión de emergencias.
+* **Long Description:** SafeWork digitaliza la gestión de Seguridad y Salud en el Trabajo (SST) conectando a trabajadores operativos y supervisores en tiempo real. Permite reportar incidentes y condiciones inseguras en campo con coordenadas GPS, asignar responsables, dar seguimiento a acciones correctivas y recibir alertas instantáneas para prevenir accidentes laborales.
+
 
 Además, las imágenes informativas deben contar con texto alternativo y los encabezados deben seguir una jerarquía semántica. Cuando la landing tenga una dirección pública definitiva, se podrán incorporar metadatos de vista previa para redes sociales y la URL canónica correspondiente. El fragmento mostrado define el criterio de diseño; su presencia en el código desplegado debe comprobarse con el repositorio de la landing.
 
@@ -2012,7 +2021,14 @@ El wireframe define la distribución inicial de los bloques de contenido antes d
 
 En la vista móvil, estos elementos se organizan principalmente en una columna para facilitar el desplazamiento vertical. Los testimonios y planes pueden incorporar tarjetas deslizables; las preguntas frecuentes se presentan en formato acordeón, conforme a las historias de usuario **US03**, **US42** y **US43**.
 
-**Evidencia de diseño:** incorporar aquí las imágenes del wireframe de la landing page en sus tamaños de escritorio y móvil, con su respectiva figura y enlace al archivo de diseño.
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-1.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-2.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-3.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-4.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-5.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-6.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-7.png)
+![Landing Page Wireframes - Desktop y Mobile](assets/Cap-3/Landing-Wireframe-8.png)
 
 #### 3.1.3.2. Landing Page Mock-up
 
@@ -2020,7 +2036,14 @@ El mock-up muestra el resultado visual esperado de la landing, aplicando la iden
 
 Se contemplan acciones como **«Descargar App»**, **«Probar Demo»** y **«Contacto»**, además de la representación visual de las funcionalidades móviles de reporte con cámara, GPS y notificaciones. La visualización de planes debe permitir comparar alternativas sin saturar la pantalla.
 
-**Evidencia de diseño:** incorporar aquí las capturas del mock-up de la landing page en sus versiones de escritorio y móvil. Si existe una URL pública del diseño o de la landing, agregarla junto con las capturas correspondientes.
+<img width="660" height="343" alt="Image" src="assets/Cap-3/Landing-MockUp-1.png" />
+<img width="656" height="473" alt="Image" src="assets/Cap-3/Landing-MockUp-2.png" />
+<img width="661" height="564" alt="Image" src="assets/Cap-3/Landing-MockUp-3.png" />
+<img width="656" height="555" alt="Image" src="assets/Cap-3/Landing-MockUp-4.png" />
+<img width="655" height="316" alt="Image" src="assets/Cap-3/Landing-MockUp-5.png" />
+<img width="659" height="530" alt="Image" src="assets/Cap-3/Landing-MockUp-6.png" />
+<img width="658" height="560" alt="Image" src="assets/Cap-3/Landing-MockUp-7.png" />
+<img width="657" height="210" alt="Image" src="assets/Cap-3/Landing-MockUp-8.png" />
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
@@ -2047,7 +2070,7 @@ Los wireframes de SafeWork representan la distribución funcional de sus pantall
 
 En el formulario de incidentes se debe destacar la acción de registrar el caso, facilitar la captura de evidencia y mostrar validaciones inmediatas. En las pantallas de SST, la información debe jerarquizarse según urgencia y estado para agilizar la atención.
 
-**Evidencia de diseño:** insertar aquí los wireframes móviles por pantalla, con sus nombres, figuras y enlace al proyecto de diseño. Las capturas deben mostrar una disposición propia de teléfono.
+![Mobile App Wireframes - Flujo Trabajador y Supervisor SST](assets/Cap-3/Mobile-Wireframes.png)
 
 #### 3.1.4.2. Mobile Applications Wireflow Diagrams
 
@@ -2055,34 +2078,11 @@ Los wireflows muestran cómo se relacionan las pantallas con las acciones que re
 
 **Recorrido de registro de incidentes (trabajador):**
 
-```mermaid
-flowchart TD
-    A[Inicio de sesión] --> B[Inicio del trabajador]
-    B --> C[Reportar incidente]
-    C --> D[Completar formulario]
-    D --> E[Agregar foto y ubicación]
-    E --> F{¿Datos válidos?}
-    F -->|No| D
-    F -->|Sí| G{¿Hay conexión?}
-    G -->|Sí| H[Enviar reporte]
-    G -->|No| I[Guardar como pendiente de sincronización]
-    H --> J[Confirmación y número de caso]
-    I --> K[Confirmación de guardado local]
-    J --> L[Mis reportes]
-```
+![Flujo Trabajador](assets/Cap-3/Worker-Incident.png)
 
 **Recorrido de atención (personal SST):**
 
-```mermaid
-flowchart TD
-    A[Inicio de sesión SST] --> B[Gestión de casos]
-    B --> C[Buscar o filtrar reportes]
-    C --> D[Consultar detalle]
-    D --> E[Asignar responsable]
-    E --> F[Actualizar estado]
-    F --> G[Registrar seguimiento]
-    G --> H[Consultar historial del caso]
-```
+![Supervisor SST](assets/Cap-3/SST-Atention.png)
 
 Estos diagramas describen el recorrido funcional. Para completar el entregable de wireflow, se deben acompañar con las **pantallas conectadas visualmente** mediante flechas y puntos de interacción dentro de la herramienta de diseño.
 
@@ -2094,46 +2094,20 @@ En el **inicio del trabajador**, el botón «Reportar incidente» debe ser la ac
 
 **Evidencia de diseño:** insertar los mock-ups de las pantallas móviles principales y, de ser posible, una comparación entre vistas de trabajador y SST. Cada imagen debe incluir una descripción breve de su función.
 
+![Mobile App Mockups - Flujo Trabajador y Supervisor SST](assets/Cap-3/Mobile-Mockups.png)
+
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
 Los diagramas de flujo de usuario detallan las decisiones, validaciones y resultados que pueden presentarse durante la ejecución de una tarea. Su finalidad es comprobar que el proceso sea entendible y contemple tanto rutas exitosas como situaciones de error.
 
 **Flujo del trabajador al reportar un incidente:**
 
-```mermaid
-flowchart TD
-    A[Usuario ingresa a SafeWork] --> B{¿Sesión válida?}
-    B -->|No| C[Autenticarse]
-    C --> D[Inicio]
-    B -->|Sí| D
-    D --> E[Seleccionar Reportar incidente]
-    E --> F[Ingresar datos y adjuntar evidencia]
-    F --> G{¿Campos requeridos completos?}
-    G -->|No| H[Mostrar validación]
-    H --> F
-    G -->|Sí| I{¿Existe conexión?}
-    I -->|Sí| J[Enviar y confirmar recepción]
-    I -->|No| K[Guardar pendiente local]
-    J --> L[Consultar estado del reporte]
-    K --> M[Sincronizar cuando haya conexión]
-    M --> L
-```
+![Supervisor SST](assets/Cap-3/Worker-Report.png)
+
 
 **Flujo del personal SST al gestionar un reporte:**
 
-```mermaid
-flowchart TD
-    A[Personal SST inicia sesión] --> B[Abre Gestión de casos]
-    B --> C[Selecciona reporte]
-    C --> D[Revisa detalle y evidencias]
-    D --> E{¿Corresponde asignar?}
-    E -->|Sí| F[Selecciona responsable]
-    E -->|No| G[Continúa revisión]
-    F --> H[Actualiza estado y registra seguimiento]
-    G --> H
-    H --> I[Guarda los cambios]
-    I --> J[Genera actualización o notificación]
-```
+![Supervisor SST](assets/Cap-3/SST-Report.png)
 
 Estos flujos son la base para revisar la lógica de uso y definir casos de prueba; la validación de cada comportamiento se documentará en la etapa de implementación.
 
@@ -2143,8 +2117,9 @@ El prototipado interactivo de SafeWork tiene como finalidad comprobar que los us
 
 Durante la evaluación del prototipo se prestará atención al número de interacciones necesarias, facilidad de comprensión de botones, visibilidad de errores y mensajes de confirmación. También se revisarán escenarios de permisos denegados y conectividad limitada, debido a su importancia en el uso de la aplicación dentro de entornos laborales.
 
-**Evidencia de prototipado:** incorporar el enlace compartible del prototipo interactivo, capturas de sus conexiones y resultados de las pruebas de navegación cuando estén disponibles. El prototipo debe corresponder a pantallas móviles y reflejar los recorridos descritos.
-
+[**Evidencia de prototipado**](https://www.figma.com/proto/FyzOR1mBeB2Ze4Kcf4yHao/Sin-t%C3%ADtulo?node-id=0-1&t=Sl1BBBYcVKjYmMzM-1)
+![Prototyping](assets/Cap-3/Proto.png)
+![Prototyping](assets/Cap-3/Proto1.png)
 ---
 
 # Capítulo IV: Product Implementation & Validation
