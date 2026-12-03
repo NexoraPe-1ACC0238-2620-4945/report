@@ -3864,6 +3864,8 @@ Las compilaciones y comprobaciones funcionales reportadas demuestran el recorrid
 
 La validación técnica de SafeWork comprende comprobaciones funcionales de ambos clientes, con 23 operaciones satisfactorias reportadas por aplicación. El alcance y los resultados se describen en 4.2.4.5 y 4.3. Los registros históricos de validación en Android físico están disponibles en [IAM device validation](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/docs/iam-device-validation.md) y [Incident handling and notifications](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/blob/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/docs/francisco-device-validation.md).
 
+[Video de Validacion del Producto](https://nexorape-1acc0238-2620-4945.github.io/safework-landing-page/assets/video3.mp4)
+
 # Video About the product
 
 La Landing Page contiene un recurso audiovisual denominado About the Product, integrado mediante el elemento HTML `video` del sitio. El recurso presenta la comunicación audiovisual del producto como antecedente de la propuesta de valor.
