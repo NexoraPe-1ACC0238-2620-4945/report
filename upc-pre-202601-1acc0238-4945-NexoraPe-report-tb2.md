@@ -3432,11 +3432,11 @@ Los escenarios describen condiciones observables; las pruebas ejecutables se enc
 ![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/6.jpeg)
 
 *Flujo - Asignar Incidente
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/1)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/2)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/3)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/4)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/5)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/1.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/2.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/3.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/4.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/5.jpeg)
 
 La evidencia técnica de instalación y operaciones en dispositivo físico se registra en los documentos enlazados en 4.2.2.5. Las capturas originales del informe muestran el contexto de diseño de las pantallas; el registro técnico identifica la compilación y las respuestas HTTP de la ejecución.
 
