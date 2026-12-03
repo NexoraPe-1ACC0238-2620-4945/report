@@ -311,14 +311,17 @@ La rama AV2 conserva además la revisión del 14 de noviembre registrada en `74b
       - [4.2.2.3. Sprint Backlog 2](#4223-sprint-backlog-2)
       - [4.2.2.4. Development Evidence for Sprint Review](#4224-development-evidence-for-sprint-review)
       - [4.2.2.5. Testing Suite Evidence for Sprint Review](#4225-testing-suite-evidence-for-sprint-review)
+      - [4.2.2.6. Execution Evidence for Sprint Review](#4226-execution-evidence-for-sprint-review)
       - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
     - [4.2.3. Sprint 3 (AV2)](#423-sprint-3-av2)
       - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
       - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
       - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
       - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
       - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
       - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
       - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
@@ -3416,6 +3419,7 @@ Feature: Reporte de incidentes desde Android
     When registra un título, una descripción y una ubicación válidos
     Then el servidor crea el incidente con estado OPEN
 ```
+#### 4.2.2.6. Execution Evidence for Sprint Review
 
 Los escenarios describen condiciones observables; las pruebas ejecutables se encuentran en los repositorios.
 
@@ -3483,6 +3487,7 @@ Las contribuciones de los integrantes se relacionan con los cambios atribuibles 
 | Daniel Ruiz | Revisión documental de AV2 | 74b6a0a (report) |
 | Francisco Uribe | Aportes técnicos documentados en TB1 | 4f4fea9, 8af3f12 (TB1) |
 
+#### 4.2.3.3. Sprint Backlog 3
 | Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `[Integrante 1]` | 10h | Done |
@@ -3490,15 +3495,8 @@ Las contribuciones de los integrantes se relacionan con los cambios atribuibles 
 | `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `[Integrante 3]` | 6h | Done |
 | `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `[Integrante 4]` | 8h | Done |
 
-La siguiente tabla relaciona las actividades del incremento con las historias del capítulo II.
 
-| Story ID | Task ID | Descripción | Responsable documentado | Estado |
-| :--- | :--- | :--- | :--- | :--- |
-| US06 | T3.1 | Registro autónomo, búsqueda, creación y solicitud de membresía | Carlos Mansilla | Implementado |
-| US04, US05 | T3.2 | Adaptar sesión al estado de membresía | Carlos Mansilla | Implementado |
-| TS04 | T3.3 | Conectar Aiven mediante TLS | Carlos Mansilla | Implementado |
-| TS03 | T3.4 | Directorio de miembros autorizados | Carlos Mansilla | Implementado |
-| TS01 | T3.5 | Preparación del cliente Flutter | Equipo | Código inicial registrado el 25/11 |
+
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
@@ -3527,10 +3525,12 @@ Feature: Incorporación a una empresa
 
 [Pruebas Android de IAM](https://github.com/NexoraPe-1ACC0238-2620-4945/safework-mobile/tree/d9b0c61d04a778b46edfd6e192128d7aa45c49b0/app/src/test/java/com/nexorape/safework/iam). Los escenarios describen el alcance del incremento.
 
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
 ![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/1.jpeg)
 ![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/2.jpeg)
 ![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/3.jpeg)
-![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/4jpeg)
+![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/4.jpeg)
 ![Android App 100% - Asignaciones y Notificaciones](assets/Cap-4/flujo2-crearEmpresa/5.jpeg)
 
 
@@ -3873,6 +3873,8 @@ La Landing Page contiene un recurso audiovisual denominado About the Product, in
 # Video About the team
 
 El desarrollo de SafeWork reúne las contribuciones del equipo NexoraPe en investigación, diseño de la experiencia, arquitectura de dominio, implementación de servicios REST, desarrollo Android y Flutter, pruebas y documentación. La relación de las actividades y competencias desarrolladas se presenta en Student Outcome, el registro de versiones y Project Report Collaboration Insights.
+
+[Video del equipo alojado en la Landing Page](https://nexorape-1acc0238-2620-4945.github.io/safework-landing-page/assets/video1.mp4) · [Landing Page](https://nexorape-1acc0238-2620-4945.github.io/safework-landing-page/).
 
 
 # Glosario
