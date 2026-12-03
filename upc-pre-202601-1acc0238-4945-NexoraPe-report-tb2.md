@@ -3488,15 +3488,16 @@ Las contribuciones de los integrantes se relacionan con los cambios atribuibles 
 | Francisco Uribe | Aportes técnicos documentados en TB1 | 4f4fea9, 8af3f12 (TB1) |
 
 #### 4.2.3.3. Sprint Backlog 3
-| Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `[Integrante 1]` | 10h | Done |
-| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `[Integrante 2]` | 8h | Done |
-| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `[Integrante 3]` | 6h | Done |
-| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `[Integrante 4]` | 8h | Done |
 
+La siguiente tabla presenta las tareas técnicas correspondientes al tercer sprint, orientadas a la incorporación autónoma de empresas, la gestión de membresías, la seguridad de la conexión y la preparación del cliente multiplataforma.
 
-
+| Story ID | Task ID | Descripción de la tarea técnica | Responsable | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| US06 | T3.1 | Registro autónomo, búsqueda y creación de empresas, y solicitud de membresía. | Carlos Mansilla | Done |
+| US04, US05 | T3.2 | Adaptación de la sesión al estado de membresía. | Carlos Mansilla | Done |
+| TS04 | T3.3 | Configuración de la conexión segura a Aiven mediante TLS. | Carlos Mansilla | Done |
+| TS03 | T3.4 | Implementación del directorio de miembros autorizados. | Carlos Mansilla | Done |
+| TS01 | T3.5 | Preparación del cliente multiplataforma Flutter. | Equipo | Código inicial registrado el 25/11 |
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
