@@ -353,8 +353,7 @@ La rama AV2 conserva además la revisión del 14 de noviembre registrada en `74b
 - [Anexos](#anexos)
   - [Anexo A. Trazabilidad de los productos de software](#anexo-a-trazabilidad-de-los-productos-de-software)
   - [Anexo B. Evidencia técnica y entorno de pruebas](#anexo-b-evidencia-técnica-y-entorno-de-pruebas)
-  - [Anexo C. Antecedentes visuales del diseño móvil](#anexo-c-antecedentes-visuales-del-diseño-móvil)
-  - [Anexo D. Términos y condiciones de uso de SafeWork](#anexo-d-términos-y-condiciones-de-uso-de-safework)
+  - [Anexo C. Términos y condiciones de uso de SafeWork](#anexo-c-términos-y-condiciones-de-uso-de-safework)
 
 <div style="page-break-after: always;"></div>
 
@@ -3432,11 +3431,11 @@ Los escenarios describen condiciones observables; las pruebas ejecutables se enc
 ![Android App Sprint 2 - Login y Home](assets/Cap-4/flujo1-crearUsuario/6.jpeg)
 
 *Flujo - Asignar Incidente
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/1)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/2)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/3)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/4)
-![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/5)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/1.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/2.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/3.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/4.jpeg)
+![Android App Sprint 2 - Reporte de Incidente](assets/Cap-4/flujo2-crearEmpresa/5.jpeg)
 
 La evidencia técnica de instalación y operaciones en dispositivo físico se registra en los documentos enlazados en 4.2.2.5. Las capturas originales del informe muestran el contexto de diseño de las pantallas; el registro técnico identifica la compilación y las respuestas HTTP de la ejecución.
 
@@ -3490,10 +3489,10 @@ Las contribuciones de los integrantes se relacionan con los cambios atribuibles 
 #### 4.2.3.3. Sprint Backlog 3
 | Story / Task | Task ID | Descripción de la Tarea Técnica | Responsable | Estimación (h) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `[Integrante 1]` | 10h | Done |
-| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `[Integrante 2]` | 8h | Done |
-| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `[Integrante 3]` | 6h | Done |
-| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `[Integrante 4]` | 8h | Done |
+| `US19`–`US26` | `T3.1` | Completar vistas de supervisor, asignación de responsables y cierre de incidentes en Android. | `Carlos Mansilla` | 10h | Done |
+| `US27`–`US30` | `T3.2` | Implementar bandeja de notificaciones *in-app*, lectura de alertas y perfil en Android (100 %). | `Carlos Mansilla` | 8h | Done |
+| `SP01` | `T3.3` | Configurar arquitectura base en Flutter, gestor de estado y cliente HTTP conectado a Render. | `Daniel Ruiz` | 6h | Done |
+| `US04`–`US07` | `T3.4` | Implementar módulos de Login, Registro y navegación base por rol en Flutter (25 %). | `Daniel Ruiz` | 8h | Done |
 
 
 
@@ -4057,19 +4056,9 @@ La documentación de requisitos, diseño y construcción pertenece al [repositor
 
 <div style="page-break-after: always;"></div>
 
-## Anexo C. Antecedentes visuales del diseño móvil
 
-Las siguientes representaciones se conservan como antecedentes del diseño del equipo; no son capturas de ejecución del flujo final TB2. En particular, la vista de detalle refleja el cierre directo de la versión anterior.
 
-![Vista de detalle histórica](assets/Cap-4/ev1.png)
-
-![Vista de listado histórica](assets/Cap-4/ev2.png)
-
-![Vista de autenticación histórica](assets/Cap-4/ev3.png)
-
-<div style="page-break-after: always;"></div>
-
-## Anexo D. Términos y condiciones de uso de SafeWork
+## Anexo C. Términos y condiciones de uso de SafeWork
 
 **Naturaleza del servicio.** SafeWork es una solución académica de apoyo a la gestión interna de incidentes de trabajo. No es un canal de emergencia ni sustituye la notificación oficial, atención médica, investigación de accidentes u obligaciones previstas por la normativa SST. En caso de peligro inmediato, el usuario debe seguir los protocolos de emergencia de su organización.
 
